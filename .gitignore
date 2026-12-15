@@ -1,0 +1,11 @@
+# Mac system files
+.DS_Store
+
+# Packages installed by npm (tools/brd)
+node_modules/
+
+# Python's compiled files
+__pycache__/
+
+# Word's lock files, made while a document is open
+~$*

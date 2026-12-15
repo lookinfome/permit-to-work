@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1010" viewBox="0 0 1600 1010" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<pattern id="gs" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M 12 0 L 0 0 0 12" fill="none" stroke="#e2e4e8" stroke-width="0.6"/></pattern>
+<pattern id="gl" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="url(#gs)"/><path d="M 60 0 L 0 0 0 60" fill="none" stroke="#cdd1d6" stroke-width="0.9"/></pattern>
+<marker id="m-flow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker><marker id="m-back" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#DC2626"/></marker><marker id="m-notify" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D97706"/></marker><marker id="m-data" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15803D"/></marker><marker id="m-depends" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1E293B"/></marker><marker id="m-startup" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6B7280"/></marker><marker id="m-relation" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker>
+</defs>
+<rect width="1600" height="1010" fill="#fbfbfb"/>
+<rect width="1600" height="1010" fill="url(#gl)"/>
+<text x="45" y="56" font-size="22" font-weight="700" fill="#111827">Setup · what makes the app ready to use</text>
+<text x="45" y="82" font-size="13" fill="#6b7280">Master data set up before go-live, and what the app uses each one for</text>
+<rect x="600" y="380" width="400" height="180" rx="8" fill="#DCE7FD" stroke="#1D4ED8" stroke-width="2.6"/>
+<text x="800.0" y="468.0" text-anchor="middle" font-size="20" font-weight="700" fill="#111827">Permit-to-work app</text>
+<text x="800.0" y="490.0" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">ready when all setup is in place</text>
+<rect x="455" y="130" width="210" height="80" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="560.0" y="165.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Permit types</text>
+<text x="560.0" y="182.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">cold, hot, containment, electrical</text>
+<rect x="695" y="130" width="210" height="80" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="800.0" y="165.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Checklists</text>
+<text x="800.0" y="182.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">Yes / No / NA, per type</text>
+<rect x="935" y="130" width="210" height="80" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="1040.0" y="165.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Disciplines</text>
+<text x="1040.0" y="182.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">trades and isolation types</text>
+<polyline points="560,210 560,300 660,300 660,380" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="610" y="292" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">kind of work</text>
+<polyline points="800,210 800,380" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="808" y="255" text-anchor="start" font-size="11.5" font-weight="600" fill="#15803D">questions to answer</text>
+<polyline points="1040,210 1040,300 940,300 940,380" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="1048" y="255" text-anchor="start" font-size="11.5" font-weight="600" fill="#15803D">who isolates what</text>
+<rect x="40" y="280" width="280" height="80" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="180.0" y="315.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Users and roles</text>
+<text x="180.0" y="332.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">8 HSG250 roles, per site</text>
+<rect x="40" y="430" width="280" height="80" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="180.0" y="465.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Authorisations</text>
+<text x="180.0" y="482.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">role, scope, valid until</text>
+<rect x="40" y="580" width="280" height="80" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="180.0" y="615.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Sites and areas</text>
+<text x="180.0" y="632.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">each with an area authority</text>
+<polyline points="320,320 460,320 460,410 600,410" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="390" y="312" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">who may sign what</text>
+<polyline points="320,470 600,470" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="460" y="462" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">who is authorised</text>
+<polyline points="320,620 460,620 460,530 600,530" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="390" y="612" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">where work happens</text>
+<rect x="1280" y="280" width="280" height="80" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="1420.0" y="314.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Functional locations</text>
+<text x="1420.0" y="333.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">and equipment</text>
+<rect x="1280" y="430" width="280" height="80" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="1420.0" y="465.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Hazards and controls</text>
+<text x="1420.0" y="482.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">controls ranked by hierarchy</text>
+<rect x="1280" y="580" width="280" height="80" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="1420.0" y="615.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Isolation methods</text>
+<text x="1420.0" y="632.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">positive, proved, non-proved</text>
+<polyline points="1280,320 1140,320 1140,410 1000,410" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="1210" y="312" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">what is worked on</text>
+<polyline points="1280,470 1000,470" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="1140" y="462" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">risk assessment</text>
+<polyline points="1280,620 1140,620 1140,530 1000,530" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="1210" y="612" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">how to isolate</text>
+<rect x="455" y="730" width="210" height="80" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="560.0" y="765.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Reason lists</text>
+<text x="560.0" y="782.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">suspend, revert, scratch</text>
+<rect x="695" y="730" width="210" height="80" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="800.0" y="765.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Notification rules</text>
+<text x="800.0" y="782.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">change → roles told</text>
+<rect x="935" y="730" width="210" height="80" rx="8" fill="#F2EEFD" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="1040.0" y="765.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Work orders</text>
+<text x="1040.0" y="782.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">synced from the source</text>
+<polyline points="560,730 560,645 660,645 660,560" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="610" y="637" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">why it moved</text>
+<polyline points="800,730 800,560" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="808" y="690" text-anchor="start" font-size="11.5" font-weight="600" fill="#15803D">who is told</text>
+<polyline points="1040,730 1040,645 940,645 940,560" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="990" y="637" text-anchor="middle" font-size="11.5" font-weight="600" fill="#15803D">planned work</text>
+<rect x="45" y="860" width="1510" height="116" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="65" y="886" text-anchor="start" font-size="12" font-weight="700" fill="#111827">Legend</text>
+<rect x="65.0" y="901" width="38" height="22" rx="4" fill="#DCE7FD" stroke="#1D4ED8" stroke-width="2.6"/>
+<text x="119.0" y="916" text-anchor="start" font-size="12" font-weight="400" fill="#374151">The system we build</text>
+<rect x="432.5" y="901" width="38" height="22" rx="4" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="486.5" y="916" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Setup (master) data</text>
+<rect x="800.0" y="901" width="38" height="22" rx="4" fill="#F2EEFD" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="854.0" y="916" text-anchor="start" font-size="12" font-weight="400" fill="#374151">From an outside system</text>
+<line x1="65.0" y1="948" x2="109.0" y2="948" stroke="#15803D" stroke-width="1.8" marker-end="url(#m-data)"/>
+<text x="119.0" y="952" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Provides data the app uses</text>
+</svg>

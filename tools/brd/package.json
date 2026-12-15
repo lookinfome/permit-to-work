@@ -1,0 +1,8 @@
+{
+  "name": "permit-to-work-brd",
+  "private": true,
+  "description": "Builds the permit-to-work BRD in Word",
+  "dependencies": {
+    "docx": "9.16.2"
+  }
+}

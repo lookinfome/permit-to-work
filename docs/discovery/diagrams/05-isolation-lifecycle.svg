@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="960" viewBox="0 0 1680 960" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<pattern id="gs" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M 12 0 L 0 0 0 12" fill="none" stroke="#e2e4e8" stroke-width="0.6"/></pattern>
+<pattern id="gl" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="url(#gs)"/><path d="M 60 0 L 0 0 0 60" fill="none" stroke="#cdd1d6" stroke-width="0.9"/></pattern>
+<marker id="m-flow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker><marker id="m-back" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#DC2626"/></marker><marker id="m-notify" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D97706"/></marker><marker id="m-data" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15803D"/></marker><marker id="m-depends" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1E293B"/></marker><marker id="m-startup" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6B7280"/></marker><marker id="m-relation" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker>
+</defs>
+<rect width="1680" height="960" fill="#fbfbfb"/>
+<rect width="1680" height="960" fill="url(#gl)"/>
+<text x="45" y="56" font-size="22" font-weight="700" fill="#111827">Isolation certificate lifecycle · statuses and moves</text>
+<text x="45" y="82" font-size="13" fill="#6b7280">Our design, from HSG253 Fig 3, §75–86, §184–188, §203–204 and OSHA 1910.147(d)–(f)</text>
+<rect x="60" y="290" width="170" height="100" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="145.0" y="335.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Draft</text>
+<text x="145.0" y="352.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">scheme and points</text>
+<rect x="290" y="290" width="170" height="100" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="375.0" y="335.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Approved</text>
+<text x="375.0" y="352.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">isolating authority</text>
+<rect x="520" y="290" width="170" height="100" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="605.0" y="335.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Isolating</text>
+<text x="605.0" y="352.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">apply, drain, vent</text>
+<rect x="750" y="290" width="170" height="100" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="835.0" y="335.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">In force</text>
+<text x="835.0" y="352.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">proved, protecting</text>
+<rect x="980" y="290" width="170" height="100" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="1065.0" y="335.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">De-isolating</text>
+<text x="1065.0" y="352.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">remove in sequence</text>
+<rect x="1210" y="290" width="170" height="100" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="1295.0" y="335.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Reinstated</text>
+<text x="1295.0" y="352.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">area authority</text>
+<rect x="1440" y="290" width="170" height="100" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="1525.0" y="335.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Closed</text>
+<text x="1525.0" y="352.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">record complete</text>
+<polyline points="230,326.0 290,326.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="260.0" y="319.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">approve</text>
+<polyline points="460,326.0 520,326.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="490.0" y="319.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">start</text>
+<polyline points="690,326.0 750,326.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="720.0" y="319.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">prove</text>
+<polyline points="920,326.0 980,326.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="950.0" y="319.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">release</text>
+<polyline points="1150,326.0 1210,326.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1180.0" y="319.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">reinstate</text>
+<polyline points="1380,326.0 1440,326.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1410.0" y="319.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">close</text>
+<polyline points="290,354.0 230,354.0" fill="none" stroke="#DC2626" stroke-width="1.8" marker-end="url(#m-back)"/>
+<text x="260.0" y="371.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#DC2626">rework</text>
+<polyline points="520,354.0 460,354.0" fill="none" stroke="#DC2626" stroke-width="1.8" marker-end="url(#m-back)"/>
+<text x="490.0" y="371.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#DC2626">undo</text>
+<polyline points="750,354.0 690,354.0" fill="none" stroke="#DC2626" stroke-width="1.8" marker-end="url(#m-back)"/>
+<text x="720.0" y="371.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#DC2626">re-prove</text>
+<rect x="750" y="130" width="170" height="70" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="835.0" y="160.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Sanction to test</text>
+<text x="835.0" y="177.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">temporary removal</text>
+<polyline points="810,290 810,200" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="803" y="250" text-anchor="end" font-size="11.5" font-weight="600" fill="#2563EB">test</text>
+<polyline points="860,200 860,290" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="867" y="250" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">re-isolate</text>
+<rect x="60" y="520" width="400" height="80" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="260.0" y="555.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Cancelled</text>
+<text x="260.0" y="572.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">only before any point is applied</text>
+<polyline points="145.0,390 145.0,520" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="152.0" y="459.0" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">cancel</text>
+<polyline points="375.0,390 375.0,520" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="382.0" y="459.0" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">cancel</text>
+<rect x="750" y="520" width="170" height="80" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="835.0" y="555.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Long-term</text>
+<text x="835.0" y="572.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">on the register</text>
+<polyline points="810,390 810,520" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="803" y="459.0" text-anchor="end" font-size="11.5" font-weight="600" fill="#2563EB">keep</text>
+<polyline points="860,520 860,390" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="867" y="459.0" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">back in use</text>
+<polyline points="920,560 1065,560 1065,390" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="990" y="552" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">release</text>
+<rect x="980" y="130" width="170" height="70" rx="8" fill="#FEF4E6" stroke="#D97706" stroke-width="1.6"/>
+<text x="1065.0" y="160.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">On hold</text>
+<text x="1065.0" y="177.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">flag · leak found</text>
+<polyline points="1040,290 1040,200" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1033" y="250" text-anchor="end" font-size="11.5" font-weight="600" fill="#2563EB">hold</text>
+<polyline points="1090,200 1090,290" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1097" y="250" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">clear hold</text>
+<rect x="60" y="650" width="1550" height="130" rx="8" fill="#FEF4E6" stroke="#D97706" stroke-width="1.6"/>
+<text x="835.0" y="692.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Release needs every linked permit handed back or cancelled · test needs every linked live permit suspended first</text>
+<text x="835.0" y="709.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">In force needs every isolation point applied, locked or tagged, and verified · reinstated needs every point removed</text>
+<text x="835.0" y="726.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Re-prove suspends every linked live permit first · long-term isolations are reviewed on a schedule</text>
+<text x="835.0" y="743.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">On hold: the certificate stays De-isolating, and no point comes off until a safe removal method is recorded</text>
+<rect x="45" y="820" width="1590" height="116" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="65" y="846" text-anchor="start" font-size="12" font-weight="700" fill="#111827">Legend</text>
+<rect x="65.0" y="861" width="38" height="22" rx="4" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="119.0" y="876" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Status</text>
+<rect x="452.5" y="861" width="38" height="22" rx="4" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="506.5" y="876" text-anchor="start" font-size="12" font-weight="400" fill="#374151">End status</text>
+<rect x="840.0" y="861" width="38" height="22" rx="4" fill="#FEF4E6" stroke="#D97706" stroke-width="1.6"/>
+<text x="894.0" y="876" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Rule note or flag</text>
+<line x1="65.0" y1="908" x2="109.0" y2="908" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="119.0" y="912" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Next step</text>
+<line x1="452.5" y1="908" x2="496.5" y2="908" stroke="#DC2626" stroke-width="1.8" marker-end="url(#m-back)"/>
+<text x="506.5" y="912" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Goes back (revert)</text>
+</svg>

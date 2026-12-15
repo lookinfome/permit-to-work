@@ -1,0 +1,156 @@
+# Permit-to-work
+
+An app that controls hazardous work at an industrial site. It makes sure a job starts only when the right people have signed, and the equipment has been made safe. "Permit-to-work" is a working name ([DEC-010](docs/decisions/decision-log.md#dec-010)).
+
+> **A demonstration project, built only from public guidance.** It is not a certified safety system and must not be used to control real work. Every company, site and person in it is made up.
+
+New to the project? Read this page, then take [the 15-minute path](#the-15-minute-path).
+
+## Where the project is
+
+```
+Discovery ✓ ──▶ BRD ◀ now ──▶ FSD ──▶ TSD ──▶ Build ──▶ Present
+```
+
+Each step starts only after the one before it is approved. Planning documents come first; the code starts at Build.
+
+| | |
+|---|---|
+| Stage | BRD: discovery's first round done (12–13 Dec 2026); the questions for the BRD (15 Dec) and for the FSD (16 Dec 2026) settled |
+| Settled | [26 decisions](docs/decisions/decision-log.md), including the business goals, the v1 permit types and the five questions for the FSD |
+| Still open | [1 question](docs/decisions/open-questions.md): the demo data, needed before the build |
+| Now | [BRD v0.2](docs/specs/permit-to-work-brd.docx): in review, for approval (Word) |
+| Next | FSD → TSD → build, each after the one before is approved. No code exists yet |
+| Prepared by | Vivek Kumar · updated 16 Dec 2026 |
+
+## The app in one picture
+
+```
+SETUP · master data, ready before go-live
+┌─────────────┬──────────────────────┬──────────────────┬──────────────────┐
+│ People      │ Places               │ Risk             │ Rules            │
+│ users       │ sites, areas         │ hazards          │ permit types     │
+│ roles       │ functional locations │ control measures │ checklists       │
+│ competence  │ equipment            │                  │ disciplines      │
+└─────────────┴──────────────────────┼──────────────────┴──────────────────┘
+                                     │ picked while creating
+                                     ▼
+WORK · work items, each with its own lifecycle
+┌──────────────────────────────────────────────────────────────────────────┐
+│ Work pack                                                                │
+│   └── Permit ◀──── cross-referenced ────▶ Isolation certificate(s)       │
+│         ├── risk assessment (hazards → controls)                         │
+│         └── checklists (Yes / No / NA, by permit type)                   │
+└────────────────────────────────────┬─────────────────────────────────────┘
+                                     │
+                                     ▼
+CONTROL · oversight
+┌──────────────────────────────────────────────────────────────────────────┐
+│ live board by location · shift handover · monitoring · audit · records   │
+└──────────────────────────────────────────────────────────────────────────┘
+```
+
+Work orders come in from a maintenance system, and most permits start from one. The phase 1 scope is in the [phase plan](docs/decisions/phase-plan.md); work packs, the live board and monitoring come later.
+
+## What's in this repository
+
+```
+permit-to-work/
+├── README.md          this page: what it is, where it stands, how to read it
+├── CONTRIBUTING.md    the ground rules for changing anything here
+├── docs/
+│   ├── discovery/     what was learned: six pages, read in order, and their diagrams
+│   ├── decisions/     decision log, phase plan, open questions
+│   ├── specs/         project documents in Word: the BRD now, then the FSD and TSD
+│   └── resources/     the sources register, with the link to every source
+└── tools/             builders for the diagrams and the BRD
+```
+
+The code gets its own folder when the build starts.
+
+## Reading order
+
+### The 15-minute path
+
+| # | Read | You will know |
+|---|---|---|
+| 1 | This page | What the app is and where the project stands |
+| 2 | [Purpose](docs/discovery/1-purpose.md) | Why permits exist, and the words used here |
+| 3 | [Gates](docs/discovery/5-gates.md) | How permits and isolations hold each other: the core logic |
+| 4 | [Phase plan](docs/decisions/phase-plan.md) | What is built first, and what comes later |
+| 5 | [Open questions](docs/decisions/open-questions.md) | What is still to be settled |
+
+### The full path
+
+| # | Read | You will know |
+|---|---|---|
+| 1 | [Purpose](docs/discovery/1-purpose.md) | Why permits exist, what goes wrong without them, and the words used here |
+| 2 | [Setup and planning](docs/discovery/2-setup-and-planning.md) | What data the app needs, what it connects to, and how work orders arrive |
+| 3 | [Permit](docs/discovery/3-permit.md) | A permit's statuses and moves, the issue gate, and going back |
+| 4 | [Isolation certificate](docs/discovery/4-isolation.md) | How equipment is made safe, and how that is recorded |
+| 5 | [Gates](docs/discovery/5-gates.md) | How permits and isolations hold each other. This is the core logic |
+| 6 | [Roles and rules](docs/discovery/6-roles-and-rules.md) | Who does what, who is told, and the remaining rules |
+| 7 | [Decision log](docs/decisions/decision-log.md) | What was chosen, why, and what was dropped |
+| 8 | [Phase plan](docs/decisions/phase-plan.md) | What is built now, next and later |
+| 9 | [Open questions](docs/decisions/open-questions.md) | What is not settled yet |
+| 10 | [BRD](docs/specs/permit-to-work-brd.docx) (Word) | Why the app is built and what it must do: goals, scope, users, requirements and rules |
+
+Keep [Sources](docs/resources/sources.md) open beside them: it has the link to every document the rules come from.
+
+## How to read the references
+
+| You see | It means |
+|---|---|
+| S1 §26 | Source 1, paragraph 26. Click the number for its entry and link |
+| DEC-013 | A decision. Click it for the reason and the options dropped |
+| OQ-1 | An open question |
+| P, C, I, N, W, CS with a number | A permit move, certificate move, interlock, notification rule, work order rule, or case study |
+| our design | Our own choice: no public source gives this exact rule or name |
+
+Source facts and our own design sit on the same page, so each rule can be read next to what it is based on.
+
+## Diagrams
+
+| # | Shows | Full size | Explained in |
+|---|---|---|---|
+| 1 | Setup data, and what the app uses it for | [PNG](docs/discovery/diagrams/01-setup-readiness.png) · [SVG](docs/discovery/diagrams/01-setup-readiness.svg) | [Setup and planning](docs/discovery/2-setup-and-planning.md#setup) |
+| 2 | People and systems around the app | [PNG](docs/discovery/diagrams/02-system-context.png) · [SVG](docs/discovery/diagrams/02-system-context.svg) | [Setup and planning](docs/discovery/2-setup-and-planning.md#context) |
+| 3 | From work request to permit | [PNG](docs/discovery/diagrams/03-work-planning.png) · [SVG](docs/discovery/diagrams/03-work-planning.svg) | [Setup and planning](docs/discovery/2-setup-and-planning.md#planning) |
+| 4 | Permit statuses, moves and the issue gate | [PNG](docs/discovery/diagrams/04-permit-lifecycle.png) · [SVG](docs/discovery/diagrams/04-permit-lifecycle.svg) | [Permit](docs/discovery/3-permit.md) |
+| 5 | Isolation certificate statuses and moves | [PNG](docs/discovery/diagrams/05-isolation-lifecycle.png) · [SVG](docs/discovery/diagrams/05-isolation-lifecycle.svg) | [Isolation certificate](docs/discovery/4-isolation.md) |
+| 6 | Main records and their links | [PNG](docs/discovery/diagrams/06-data-relations.png) · [SVG](docs/discovery/diagrams/06-data-relations.svg) | [Gates](docs/discovery/5-gates.md#how-permits-and-isolations-relate) |
+| 7 | Which moves wait for the other side | [PNG](docs/discovery/diagrams/07-permit-isolation-gates.png) · [SVG](docs/discovery/diagrams/07-permit-isolation-gates.svg) | [Gates](docs/discovery/5-gates.md#how-they-hold-each-other) |
+| 8 | Two permits holding one certificate | [PNG](docs/discovery/diagrams/08-shared-isolation.png) · [SVG](docs/discovery/diagrams/08-shared-isolation.svg) | [Gates](docs/discovery/5-gates.md#shared-isolation-two-permits-one-certificate) |
+
+All eight are built by [build.py](docs/discovery/diagrams/build.py), with the drawing tool in [tools/diagrams.py](tools/diagrams.py). See [How to rebuild](#how-to-rebuild).
+
+## How we work
+
+- **Public sources only.** Every rule names its source and paragraph, such as S1 §26. Anything without a public source is marked **our design**.
+- **A new source is registered first:** it gets the next S-number in the [sources register](docs/resources/sources.md) before a page uses it.
+- **HSE guidance is Crown copyright.** It is paraphrased and cited by paragraph, never copied, and its PDFs are linked, not stored here.
+- **Nothing proprietary, and made-up names only:** no real product, company, site or person.
+- **Questions become decisions.** An open question (OQ) is settled by a decision (DEC) in the [decision log](docs/decisions/decision-log.md), and the pages it affects change in the same commit.
+- **Documents move Draft → In review → Approved,** and each step of the flow starts after the one before it is approved.
+
+The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## How to rebuild
+
+| What | You need | Run from the repository root |
+|---|---|---|
+| The eight diagrams (SVG and PNG) | Python 3.9 or later, and Google Chrome for the PNGs | `python3 docs/discovery/diagrams/build.py` |
+| The BRD (Word) | Node.js and npm | `cd tools/brd && npm install && node build-brd.js` |
+
+The BRD's text lives in [tools/brd/build-brd.js](tools/brd/build-brd.js), so a new version is an edit there, then a build. The diagrams work the same way, from [build.py](docs/discovery/diagrams/build.py).
+
+## Where to help next
+
+- **The current step:** the review of [BRD v0.2](docs/specs/permit-to-work-brd.docx). The FSD starts after it is approved.
+- **The one open question:** [the demo data](docs/decisions/open-questions.md#oq-8), to settle before the build.
+- **Found a rule without a source, a wrong paragraph number or a broken link?** Open an issue.
+
+## License and credits
+
+- **No license yet.** The default copyright applies, so all rights are reserved, and GitHub's terms let others view and fork this repository. A license will be chosen before the first code or the first outside contribution, whichever comes first.
+- **HSE guidance** (HSG250, HSG253) is Crown copyright. This project cites it by paragraph and links to it, and never reproduces it. Every other source is linked from the [sources register](docs/resources/sources.md).

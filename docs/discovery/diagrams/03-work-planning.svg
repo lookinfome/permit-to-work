@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="800" viewBox="0 0 1760 800" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<pattern id="gs" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M 12 0 L 0 0 0 12" fill="none" stroke="#e2e4e8" stroke-width="0.6"/></pattern>
+<pattern id="gl" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="url(#gs)"/><path d="M 60 0 L 0 0 0 60" fill="none" stroke="#cdd1d6" stroke-width="0.9"/></pattern>
+<marker id="m-flow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker><marker id="m-back" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#DC2626"/></marker><marker id="m-notify" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D97706"/></marker><marker id="m-data" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15803D"/></marker><marker id="m-depends" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1E293B"/></marker><marker id="m-startup" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6B7280"/></marker><marker id="m-relation" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker>
+</defs>
+<rect width="1760" height="800" fill="#fbfbfb"/>
+<rect width="1760" height="800" fill="url(#gl)"/>
+<text x="45" y="56" font-size="22" font-weight="700" fill="#111827">Planning · where a permit sits</text>
+<text x="45" y="82" font-size="13" fill="#6b7280">From work request to work under a permit · after HSG250 §52–56, redrawn in our own words</text>
+<rect x="60" y="210" width="150" height="100" rx="8" fill="#F2EEFD" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="135.0" y="254.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Work request</text>
+<text x="135.0" y="273.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">or work order</text>
+<rect x="270" y="210" width="150" height="100" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="345.0" y="246.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Define the</text>
+<text x="345.0" y="265.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">task</text>
+<text x="345.0" y="282.0" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">scope, competence</text>
+<rect x="480" y="210" width="150" height="100" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="555.0" y="246.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Categorise</text>
+<text x="555.0" y="265.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">the task</text>
+<text x="555.0" y="282.0" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">what assessment</text>
+<polygon points="770,200 850,260 770,320 690,260" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="770" y="257" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Needs a</text>
+<text x="770" y="273" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">permit?</text>
+<rect x="910" y="210" width="150" height="100" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="985.0" y="246.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Task risk</text>
+<text x="985.0" y="265.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">assessment</text>
+<text x="985.0" y="282.0" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">new, or review old</text>
+<polygon points="1200,200 1280,260 1200,320 1120,260" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="1200" y="257" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Safe to</text>
+<text x="1200" y="273" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">proceed?</text>
+<rect x="1340" y="210" width="150" height="100" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="1415.0" y="246.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Prepare the</text>
+<text x="1415.0" y="265.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">permit</text>
+<text x="1415.0" y="282.0" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">controls, isolations</text>
+<rect x="1550" y="210" width="150" height="100" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="1625.0" y="254.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Issue, accept,</text>
+<text x="1625.0" y="273.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">do the work</text>
+<polyline points="210,260.0 270,260.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="240.0" y="253.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">requested</text>
+<polyline points="420,260.0 480,260.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="450.0" y="253.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">defined</text>
+<polyline points="630,260 690,260" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="660" y="253" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">category</text>
+<polyline points="850,260 910,260" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="880" y="253" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">yes</text>
+<polyline points="1060,260 1120,260" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1090" y="253" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">assessed</text>
+<polyline points="1280,260 1340,260" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1310" y="253" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">yes</text>
+<polyline points="1490,260.0 1550,260.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1520.0" y="253.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">ready</text>
+<rect x="695" y="425" width="150" height="90" rx="8" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="770.0" y="456.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Routine</text>
+<text x="770.0" y="475.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">procedure</text>
+<text x="770.0" y="492.0" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">no permit needed</text>
+<polyline points="770,320 770,425" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="778" y="378" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">no</text>
+<rect x="1125" y="425" width="150" height="90" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="1200.0" y="456.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">Stop, or</text>
+<text x="1200.0" y="475.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111827">redefine</text>
+<text x="1200.0" y="492.0" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">risk not acceptable</text>
+<polyline points="1200,320 1200,425" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1208" y="378" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">no</text>
+<polyline points="1200,515 1200,560 345,560 345,310" fill="none" stroke="#DC2626" stroke-width="1.8" marker-end="url(#m-back)"/>
+<text x="770" y="552" text-anchor="middle" font-size="11.5" font-weight="600" fill="#DC2626">redefine the task and assess again</text>
+<rect x="45" y="630" width="1670" height="116" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="65" y="656" text-anchor="start" font-size="12" font-weight="700" fill="#111827">Legend</text>
+<rect x="65.0" y="671" width="38" height="22" rx="4" fill="#F2EEFD" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="119.0" y="686" text-anchor="start" font-size="12" font-weight="400" fill="#374151">From the source system</text>
+<rect x="472.5" y="671" width="38" height="22" rx="4" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="526.5" y="686" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Step</text>
+<polygon points="899.0,670 918.0,682 899.0,694 880.0,682" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="934.0" y="686" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Decision</text>
+<rect x="1287.5" y="671" width="38" height="22" rx="4" fill="#E9F7EF" stroke="#15803D" stroke-width="1.6"/>
+<text x="1341.5" y="686" text-anchor="start" font-size="12" font-weight="400" fill="#374151">End of this flow</text>
+<line x1="65.0" y1="718" x2="109.0" y2="718" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="119.0" y="722" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Next step</text>
+<line x1="472.5" y1="718" x2="516.5" y2="718" stroke="#DC2626" stroke-width="1.8" marker-end="url(#m-back)"/>
+<text x="526.5" y="722" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Goes back</text>
+</svg>
