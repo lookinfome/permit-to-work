@@ -92,16 +92,16 @@ function cover() {
     table([2400, W - 2400], ["Item", "Detail"], [
       ["Document", "BRD"],
       ["App", "Permit-to-work (working name)"],
-      ["Version", "0.2"],
-      ["Status", "In review  (stages: Draft → In review → Approved)"],
-      ["Date", "16 Dec 2026"],
+      ["Version", "1.0"],
+      ["Status", "Approved  (stages: Draft → In review → Approved)"],
+      ["Date", "18 Dec 2026"],
       ["Based on", "Discovery round 1 and the decision log v0.5 (DEC-001 to DEC-026)"],
       ["Prepared by", AUTHOR],
       ["Owner", AUTHOR],
-      ["Approved by", "[Name] · [Date]"],
+      ["Approved by", `${AUTHOR} · 18 Dec 2026`],
     ], { boldFirst: true }),
     heading2("Change history"),
-    table([1200, 1800, 4626, 1400], ["Version", "Date", "What changed", "By"], [["0.1", "15 Dec 2026", "First draft", AUTHOR], ["0.2", "16 Dec 2026", "The five questions for the FSD settled (DEC-022 to DEC-026): BR-03, BR-04 and BR-14 updated; BR-17, BR-18 and RL-13 to RL-16 added; scope, users, risks and glossary updated", AUTHOR]]),
+    table([1200, 1800, 4626, 1400], ["Version", "Date", "What changed", "By"], [["0.1", "15 Dec 2026", "First draft", AUTHOR], ["0.2", "16 Dec 2026", "The five questions for the FSD settled (DEC-022 to DEC-026): BR-03, BR-04 and BR-14 updated; BR-17, BR-18 and RL-13 to RL-16 added; scope, users, risks and glossary updated", AUTHOR], ["1.0", "18 Dec 2026", "Approved by the owner. No change to the content of 0.2", AUTHOR]]),
     heading2("How to read the references"),
     para([{ text: "S-numbers", bold: true }, " point to the sources register (docs/resources/sources.md), with the paragraph: S1 §26 is HSG250, paragraph 26. ",
           { text: "DEC-numbers", bold: true }, " point to the decision log (docs/decisions/decision-log.md), and ",
@@ -237,8 +237,8 @@ const brd = [
   ], { boldFirst: true }),
 
   heading1("Approval"),
-  para("The FSD starts only after this BRD is approved."),
-  table([1800, 2400, 2826, 2000], ["Role", "Name", "Decision", "Date"], [["Owner", AUTHOR, "Approved  ·  Changes needed", "[Date]"]], { boldFirst: true }),
+  para("Approved on 18 Dec 2026. The FSD builds on this version."),
+  table([1800, 2400, 2826, 2000], ["Role", "Name", "Decision", "Date"], [["Owner", AUTHOR, "Approved", "18 Dec 2026"]], { boldFirst: true }),
 ];
 
 const document = new Document({
@@ -255,7 +255,7 @@ const document = new Document({
   sections: [{
     properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 1440, bottom: 1440, left: 1440, right: 1440 } } },
     footers: { default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.RIGHT,
-      children: [new TextRun({ children: [`BRD · ${APP} · v0.2 · Page `, PageNumber.CURRENT, " of ", PageNumber.TOTAL_PAGES], color: MUTED, size: 17 })] })] }) },
+      children: [new TextRun({ children: [`BRD · ${APP} · v1.0 · Page `, PageNumber.CURRENT, " of ", PageNumber.TOTAL_PAGES], color: MUTED, size: 17 })] })] }) },
     children: brd,
   }],
 });

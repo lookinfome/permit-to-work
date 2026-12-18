@@ -1,0 +1,8 @@
+{
+  "name": "permit-to-work-fsd",
+  "private": true,
+  "description": "Builds the permit-to-work FSD in Word",
+  "dependencies": {
+    "docx": "9.16.2"
+  }
+}

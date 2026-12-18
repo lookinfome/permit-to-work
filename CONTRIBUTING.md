@@ -57,10 +57,11 @@ Role titles follow HSG250 Table 1 ([DEC-003](docs/decisions/decision-log.md#dec-
 - The project documents (BRD, then FSD and TSD) are Word files in [docs/specs/](docs/specs/), kept lean, and built by the tools in [tools/](tools/).
 - Each one moves Draft → In review → Approved, and closes with an approval table. Each step of the flow starts only after the document before it is approved.
 - Diagrams are built as SVG with a 2× PNG. Each has a legend that explains every colour and line it uses.
+- The [project board](docs/boards/project-board.png) changes in the same commit as the work it shows: edit the status at the top of [docs/boards/build.py](docs/boards/build.py), then build again.
 
 ## Rebuilding and checking
 
-- How to rebuild the diagrams and the BRD is in the README, under [How to rebuild](README.md#how-to-rebuild).
+- How to rebuild the diagrams, the board, the BRD and the FSD is in the README, under [How to rebuild](README.md#how-to-rebuild).
 - Before a commit, check that every link resolves and that the counts in the README still match.
 - Commit messages say what changed, with the IDs involved, for example: "FSD questions settled (DEC-022 to DEC-026); BRD v0.2".
 

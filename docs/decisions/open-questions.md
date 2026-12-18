@@ -23,7 +23,7 @@ What discovery has not settled yet. Each suggestion is a starting point, not a d
 
 ## Settled
 
-Questions 1–7 were answered on 13 Dec 2026, 8–9 on 15 Dec 2026, and 10–14 on 16 Dec 2026.
+Questions 1–7 were answered on 13 Dec 2026, 8–9 on 15 Dec 2026, 10–14 on 16 Dec 2026, and 15 on 18 Dec 2026.
 
 | # | Question | Answer | Decision |
 |---|---|---|---|
@@ -41,6 +41,7 @@ Questions 1–7 were answered on 13 Dec 2026, 8–9 on 15 Dec 2026, and 10–14 
 | 12 | Where does a permit go when its isolation changes? (was OQ-3) | A Live permit is suspended by the issuing authority first. For a test or re-prove, an Issued permit goes back one step; for a changed plan, Issued and Authorised permits go back to Prepared | [DEC-024] |
 | 13 | What does v1 check before someone signs? (was OQ-6) | A valid authorisation: role, scope and valid-until date, recorded with evidence. Expiry blocks new signatures only | [DEC-025] |
 | 14 | How is the risk on a permit scored? (was OQ-7) | Per hazard, likelihood × severity on a 5 × 5 grid, before and after controls. Remaining High blocks preparation; Medium needs an ALARP note | [DEC-026] |
+| 15 | Who approves an isolation scheme? (was the FSD's Q-01) | A second isolating authority authorised for that discipline, never the person who wrote it | [DEC-029] |
 
 [C13]: ../discovery/4-isolation.md#moves "Certificate move C13"
 [DEC-011]: decision-log.md#dec-011 "The demo site is an onshore refinery"
@@ -58,4 +59,5 @@ Questions 1–7 were answered on 13 Dec 2026, 8–9 on 15 Dec 2026, and 10–14 
 [DEC-024]: decision-log.md#dec-024 "One rule for isolation changes"
 [DEC-025]: decision-log.md#dec-025 "An authorisation is a role, a scope and a valid-until date"
 [DEC-026]: decision-log.md#dec-026 "Risk is scored per hazard on a 5 × 5 grid"
+[DEC-029]: decision-log.md#dec-029 "A second person approves an isolation scheme"
 [S2]: ../resources/sources.md#s2 "HSG253 · Safe isolation"

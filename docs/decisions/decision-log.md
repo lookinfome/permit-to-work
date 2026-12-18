@@ -7,9 +7,9 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | Document control | |
 |---|---|
 | App | Permit-to-work (working name) |
-| Version | 0.5 |
+| Version | 0.7 |
 | Status | Draft (stages: Draft → In review → Approved) |
-| Date | 16 Dec 2026 |
+| Date | 18 Dec 2026 |
 | Prepared by | Vivek Kumar |
 | Owner | Vivek Kumar |
 | Approved by | [Name] · [Date] |
@@ -21,6 +21,8 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | 0.3 | 15 Dec 2026 | Moved from Word to Markdown so that pages can link to one decision. References updated; no decision changed | Vivek Kumar |
 | 0.4 | 15 Dec 2026 | [DEC-020] and [DEC-021]: business goals, users and v1 permit types, for the BRD | Vivek Kumar |
 | 0.5 | 16 Dec 2026 | [DEC-022] to [DEC-026]: the five questions to settle before the FSD | Vivek Kumar |
+| 0.6 | 18 Dec 2026 | [DEC-027] and [DEC-028]: devices in v1, and the shape of the FSD | Vivek Kumar |
+| 0.7 | 18 Dec 2026 | [DEC-029]: a second person approves an isolation scheme, from the FSD's first open question | Vivek Kumar |
 
 ## At a glance
 
@@ -52,6 +54,9 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | [DEC-024] | One rule for isolation changes that affect linked permits | Gates | 16 Dec 2026 |
 | [DEC-025] | An authorisation is a role, a scope and a valid-until date | Roles | 16 Dec 2026 |
 | [DEC-026] | Risk is scored per hazard on a 5 × 5 grid | Risk | 16 Dec 2026 |
+| [DEC-027] | Desktop first, with a layout that adapts to smaller screens | Screens | 18 Dec 2026 |
+| [DEC-028] | The FSD runs about 12 pages, with wireframes for the core screens only | Documents | 18 Dec 2026 |
+| [DEC-029] | A second person approves an isolation scheme | Isolation | 18 Dec 2026 |
 
 ## Decisions
 
@@ -449,6 +454,39 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 - A hazard picked from the library brings its usual controls and scores, which the issuing authority reviews for this job ([S1] Fig 2).
 - Each control is tagged with its level in the hierarchy ([S6]). The app warns, without blocking, when a hazard that started High is controlled by PPE alone (our design).
 
+### DEC-027
+
+**v1 is designed for desktop first, with a layout that adapts to smaller screens; there are no separate tablet screens**
+
+| | |
+|---|---|
+| Status | Accepted, 18 Dec 2026 |
+| Options considered | Desktop only · desktop first, with an adaptive layout · separate tablet screens for people at the worksite |
+| Why | One set of screens keeps the FSD and the build small for a demonstration (our design). An adaptive layout still lets the performing and area authorities open a permit on a tablet. Screens made for the worksite fit better with the fallback for when the system is down (capability 28), which comes later |
+| Consequence | The FSD describes each screen once, for desktop, and says what folds away on a narrow screen. Its non-functional needs name the smallest width supported |
+
+### DEC-028
+
+**The FSD runs about 12 pages, longer than the usual 3–6, and has wireframes for the core screens only**
+
+| | |
+|---|---|
+| Status | Accepted, 18 Dec 2026 |
+| Options considered | Keep to 6 pages, with the screen field lists in an appendix · about 12 pages · wireframes for every screen · field tables only |
+| Why | Phase 1 has 11 capabilities ([DEC-019], [DEC-023]); their flows, screens and rules don't fit in 6 pages without losing detail the TSD needs (our design). A wireframe shows a layout that a table can't, but setup screens are plain lists and forms that a field table describes well enough |
+| Consequence | The FSD covers phase 1 in full. Wireframes, built as PNGs, are drawn for the core screens named in the FSD, such as the permit and the isolation certificate. Every other screen gets a field table |
+
+### DEC-029
+
+**An isolation scheme is approved by a second person: an isolating authority authorised for that discipline who did not write it**
+
+| | |
+|---|---|
+| Status | Accepted, 18 Dec 2026 |
+| Options considered | The writer may approve their own scheme · a second isolating authority of the discipline approves it |
+| Why | The guidance asks for the scheme to be checked by a competent person of the discipline ([S2] §77, §84). Making that a second person is our design: a check by someone other than the writer catches more mistakes, and it follows the same idea as the permit, where the authoriser isn't the issuing authority who prepared it |
+| Consequence | Certificate move C1 (Draft → Approved) refuses the person who wrote the scheme. A site needs at least two isolating authorities for each discipline it isolates, and the demo data ([OQ-8]) has them. The FSD's question Q-01 is closed |
+
 [CS3]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS3"
 [CS4]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS4"
 [CS5]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS5"
@@ -478,6 +516,9 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 [DEC-024]: #dec-024 "One rule for isolation changes"
 [DEC-025]: #dec-025 "An authorisation is a role, a scope and a valid-until date"
 [DEC-026]: #dec-026 "Risk is scored per hazard on a 5 × 5 grid"
+[DEC-027]: #dec-027 "Desktop first, with an adaptive layout"
+[DEC-028]: #dec-028 "The FSD runs about 12 pages, with wireframes for the core screens"
+[DEC-029]: #dec-029 "A second person approves an isolation scheme"
 [HSG250]: ../resources/sources.md#s1 "Open the source entry"
 [HSG253]: ../resources/sources.md#s2 "Open the source entry"
 [I3]: ../discovery/5-gates.md#interlocks "Interlock I3"

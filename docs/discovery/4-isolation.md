@@ -25,7 +25,7 @@ Phase 1 leaves out **Sanction to test** and **Long-term** (capabilities 16 and 1
 | Status | What it means | Source |
 |---|---|---|
 | Draft | The isolating authority writes the scheme: points, method, order, and the plan for removing them | [S2] §75–77, Fig 3 stages 1–3 |
-| Approved | A competent person of the discipline has checked the scheme | [S2] §77, §84 |
+| Approved | A competent person of the discipline, other than the writer, has checked the scheme | [S2] §77, §84; [DEC-029] |
 | Isolating | Points are being applied; the system is drained, vented and purged | [S2] Fig 3 stages 4–5 |
 | In force | Every point applied, locked or tagged, and verified. The isolation is protecting the work | [S2] Fig 3 stage 6; [S9] (d)(6) |
 | Sanction to test | Some points lifted for a test, with nobody working on the equipment | [S2] §85; [S9] (f)(1) |
@@ -39,7 +39,7 @@ Phase 1 leaves out **Sanction to test** and **Long-term** (capabilities 16 and 1
 
 | # | From → To | Action | Who | Conditions | Source |
 |---|---|---|---|---|---|
-| C1 | Draft → Approved | approve | Competent person of the discipline | Scheme complete, including the removal plan | [S2] §77, §84 |
+| C1 | Draft → Approved | approve | Competent person of the discipline, other than the writer ([DEC-029]) | Scheme complete, including the removal plan | [S2] §77, §84 |
 | C2 | Approved → Isolating | start | Isolating authority | none | [S2] Fig 3 stage 4 |
 | C3 | Isolating → In force | prove | Isolating authority | Every point Applied and Verified | [S2] Fig 3 stage 6; [S9] (d)(6) |
 | C4 | In force → Sanction to test | test | Isolating authority, with the issuing authority | No linked permit Live; linked Issued permits go back one step automatically ([I3]). Never where lifting points would let the hazardous fluid back in | [S2] §85; [S9] (f)(1); [DEC-024] |
@@ -92,6 +92,7 @@ It is planned for later: capability 18 in the [phase plan](../decisions/phase-pl
 [DEC-015]: ../decisions/decision-log.md#dec-015 "A certificate can be cancelled only before any point is applied"
 [DEC-018]: ../decisions/decision-log.md#dec-018 "A leak during de-isolation puts the certificate on hold"
 [DEC-024]: ../decisions/decision-log.md#dec-024 "One rule for isolation changes"
+[DEC-029]: ../decisions/decision-log.md#dec-029 "A second person approves an isolation scheme"
 [I3]: 5-gates.md#interlocks "Interlock I3"
 [I4]: 5-gates.md#interlocks "Interlock I4"
 [I5]: 5-gates.md#interlocks "Interlock I5"
