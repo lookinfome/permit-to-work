@@ -19,7 +19,7 @@ const ROOT = path.join(__dirname, "..", "..");
 const OUT = process.argv[2] || path.join(ROOT, "docs", "specs");
 const FIGURES = path.join(ROOT, "docs", "specs", "figures");
 const AUTHOR = "Vivek Kumar"; // shown in "Prepared by", the change history and the file properties
-const VERSION = "0.4";
+const VERSION = "0.5";
 const DATE = "19 Dec 2026";
 const APP = "Permit-to-work";
 
@@ -136,7 +136,7 @@ function cover() {
       ["Version", VERSION],
       ["Status", "In review  (stages: Draft → In review → Approved)"],
       ["Date", DATE],
-      ["Based on", "BRD v1.1 (approved; v1.0 on 18 Dec 2026, v1.1 on 19 Dec 2026) and the decision log v0.8 (DEC-001 to DEC-031)"],
+      ["Based on", "BRD v1.1 (approved; v1.0 on 18 Dec 2026, v1.1 on 19 Dec 2026) and the decision log v0.9 (DEC-001 to DEC-033)"],
       ["Prepared by", AUTHOR],
       ["Owner", AUTHOR],
       ["Approved by", "[Name] · [Date]"],
@@ -145,8 +145,9 @@ function cover() {
     table([1200, 1800, 4626, 1400], ["Version", "Date", "What changed", "By"], [
       ["0.1", "18 Dec 2026", "The outline of every section, and section 2 (roles and permissions) written in full as a sample", AUTHOR],
       ["0.2", "18 Dec 2026", "Q-01 settled (DEC-029): a second isolating authority approves a scheme. Notes in 2.3 and 2.5 updated", AUTHOR],
-      ["0.3", DATE, "Full draft for review: sections 1 and 3 to 9 and both appendices written; 50 functional requirements, four flows and four wireframes. The outline's five flows became four: extension and suspension share Figure 3. Q-02 and Q-03 carry suggestions", AUTHOR],
-      ["0.4", DATE, "The owner's first review changes. Each signature asks for a 6-digit signing PIN, not the password (DEC-030): 2.4, 2.5, FR-10 and FR-41 changed; FR-51, FR-52, screen S-14, three messages and AC-22 added. On screens, isolation certificates are listed as Isolations, and “certificate” is never used alone (DEC-031): a note in 5.1, S-04, S-08, S-09, the wireframes, messages, notifications and checklist question A.1-6", AUTHOR],
+      ["0.3", "18 Dec 2026", "Full draft for review: sections 1 and 3 to 9 and both appendices written; 50 functional requirements, four flows and four wireframes. The outline's five flows became four: extension and suspension share Figure 3. Q-02 and Q-03 carry suggestions", AUTHOR],
+      ["0.4", "19 Dec 2026", "The owner's first review changes. Each signature asks for a 6-digit signing PIN, not the password (DEC-030): 2.4, 2.5, FR-10 and FR-41 changed; FR-51, FR-52, screen S-14, three messages and AC-22 added. On screens, isolation certificates are listed as Isolations, and “certificate” is never used alone (DEC-031): a note in 5.1, S-04, S-08, S-09, the wireframes, messages, notifications and checklist question A.1-6", AUTHOR],
+      ["0.5", DATE, "Q-02 and Q-03 settled as suggested: screens designed for 1280 CSS pixels and up, usable down to 320 (DEC-032), and WCAG 2.2 level AA (DEC-033). Sections 5.4, 8 and 10 updated", AUTHOR],
     ]),
     heading2("How to read the references"),
     para([{ text: "BR, RL", bold: true }, " point to the BRD's business requirements and rules, and ", { text: "FR", bold: true }, " to this document's functional requirements (section 3). ",
@@ -417,7 +418,7 @@ const screens = [
   heading2("5.4  On a narrow screen"),
   bullet("The menu folds into a button, and side panels move above the content."),
   bullet("List tables turn into one card per row. Data tables that need rows and columns to make sense (risk, points, the matrices) scroll sideways inside their own box, which WCAG 2.2's reflow rule allows (S13)."),
-  bullet("Nothing is dropped: every action on a wide screen is there on a narrow one. The smallest width supported is Q-02."),
+  bullet("Nothing is dropped: every action on a wide screen is there on a narrow one. The smallest width supported is 320 CSS pixels (DEC-032)."),
 ];
 
 const validations = [
@@ -526,8 +527,8 @@ const nonFunctional = [
     ["Record", "The history is only added to: nothing is edited or deleted, and a correction is a new entry with who, when and why", "BR-12; goal G-04"],
     ["Changes after issue", "An issued permit never changes silently: a change is flagged and the people on it are told", "S1 §51; W4"],
     ["Time", "One clock per site, in the site's time zone. Expiry is checked at least once a minute (our design)", "DEC-016"],
-    ["Screens", "Suggestion for Q-02: designed for 1280 CSS pixels wide and up, and usable down to 320, the width WCAG 2.2 uses for reflow", "DEC-027; S13"],
-    ["Accessibility", "Suggestion for Q-03: WCAG 2.2 level AA, the current W3C Recommendation. WCAG 3.0 is still a draft", "S13"],
+    ["Screens", "Designed for 1280 CSS pixels wide and up, and usable down to 320, the width WCAG 2.2 uses for reflow: the same as 1280 zoomed to 400%", "DEC-027, DEC-032; S13 1.4.10"],
+    ["Accessibility", "WCAG 2.2 level AA, the current W3C Recommendation; WCAG 3.0 is still a draft. Colour is never the only signal: permit types and statuses also show their names", "DEC-033; S13 1.4.1"],
     ["Browsers", "Current versions of Chrome, Edge, Firefox and Safari", "Our design"],
     ["Speed", "With the demo data, a screen opens in about 2 seconds or less (a demo target, our estimate)", "Our design"],
     ["Availability", "A demonstration: no uptime target. No fallback for downtime in v1; the site keeps paper until a later phase (capability 28)", "BRD section 7; S1 §51"],
@@ -569,8 +570,8 @@ const questions = [
   heading1("10  Open questions"),
   table([800, 5426, 1400, 1400], ["#", "Question", "Owner", "Status"], [
     ["Q-01", "Can the isolating authority who wrote a scheme also approve it (C1), or must a second person of the discipline approve it? Settled: a second person approves it (DEC-029)", AUTHOR, "Closed, 18 Dec 2026"],
-    ["Q-02", "What is the smallest screen width supported (DEC-027)? Suggestion: designed for 1280 CSS pixels and up, usable down to 320, the width WCAG 2.2 uses for reflow (S13)", AUTHOR, "Open, with this review"],
-    ["Q-03", "Which accessibility level does v1 aim for? Suggestion: WCAG 2.2 level AA (S13)", AUTHOR, "Open, with this review"],
+    ["Q-02", "What is the smallest screen width supported (DEC-027)? Settled: designed for 1280 CSS pixels and up, usable down to 320, the width WCAG 2.2 uses for reflow (DEC-032)", AUTHOR, "Closed, 19 Dec 2026"],
+    ["Q-03", "Which accessibility level does v1 aim for? Settled: WCAG 2.2 level AA (DEC-033)", AUTHOR, "Closed, 19 Dec 2026"],
     ["OQ-8", "The demo data, including each permit type's gas test window, maximum time and reminder times (DEC-022, DEC-023). Tracked in the open questions page", AUTHOR, "Open, by 28 Dec"],
   ], { boldFirst: true }),
 ];

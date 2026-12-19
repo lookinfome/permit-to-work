@@ -59,7 +59,6 @@ WIN = ("Signed off!", "BRD v1.0", "18 Dec 2026")
 BLOCKERS = []  # (what, why) · empty: "none right now"
 DECIDE_SOON = [  # (what, when)
     ("Demo data: what the demo site starts with", "by 28 Dec"),
-    ("Smallest screen and accessibility level", "with the FSD review"),
     ("Code license", "before the first line of code"),
 ]
 LATER_NOTE = "Later: a product name (today a working name)"

@@ -194,10 +194,10 @@ Decided in [DEC-002](../decisions/decision-log.md#dec-002).
 | | |
 |---|---|
 | Open | [Recommendation](https://www.w3.org/TR/WCAG22/) · [Understanding Success Criterion 1.4.10 Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow) |
-| Used for | The accessibility level suggested for v1 (level AA), and the smallest screen width: content reflows at 320 CSS pixels, while data tables that need two dimensions may scroll sideways (1.4.10) |
+| Used for | The accessibility level for v1, level AA ([DEC-033](../decisions/decision-log.md#dec-033)), and the smallest screen width ([DEC-032](../decisions/decision-log.md#dec-032)): content reflows at 320 CSS pixels, the same as 1280 zoomed to 400%, while data tables that need two dimensions may scroll sideways (1.4.10) |
 | Type | Primary, web standard (W3C Recommendation). WCAG 3.0 is still a draft, so 2.2 is the current one |
-| Cited on | FSD sections 5.4 and 8 |
-| Link check | Opens, 18 Dec 2026 |
+| Cited on | [Decision log](../decisions/decision-log.md#dec-032) (DEC-032, DEC-033) · FSD sections 5.4 and 8 |
+| Link check | Opens, 19 Dec 2026 |
 
 ### S14
 

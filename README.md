@@ -21,9 +21,9 @@ Each step starts only after the one before it is approved. Planning documents co
 | | |
 |---|---|
 | Stage | FSD: the BRD was approved on 18 Dec 2026, and the full FSD draft is in review, in the shape set by [DEC-027](docs/decisions/decision-log.md#dec-027) and [DEC-028](docs/decisions/decision-log.md#dec-028) |
-| Settled | [31 decisions](docs/decisions/decision-log.md), including the business goals, the v1 permit types, the five questions for the FSD, the FSD's shape, who approves an isolation scheme, the signing PIN and the screen name for isolations |
+| Settled | [33 decisions](docs/decisions/decision-log.md), including the business goals, the v1 permit types, the five questions for the FSD, the FSD's shape, who approves an isolation scheme, the signing PIN, the screen name for isolations, the smallest screen width and the accessibility level |
 | Still open | [1 question](docs/decisions/open-questions.md): the demo data, needed before the build |
-| Now | [FSD v0.4](docs/specs/permit-to-work-fsd.docx) (Word), the full draft in review, with the owner's first changes: a 6-digit signing PIN at each signature ([DEC-030](docs/decisions/decision-log.md#dec-030)), and isolation certificates listed as Isolations on screens ([DEC-031](docs/decisions/decision-log.md#dec-031)). It has 52 functional requirements, four flows, four wireframes, every check with its message, and 22 acceptance criteria. Two of its questions carry suggestions: the smallest screen width (Q-02) and the accessibility level (Q-03). It builds on the approved [BRD v1.1](docs/specs/permit-to-work-brd.docx) |
+| Now | [FSD v0.5](docs/specs/permit-to-work-fsd.docx) (Word), the full draft in review, with the owner's first changes: a 6-digit signing PIN at each signature ([DEC-030](docs/decisions/decision-log.md#dec-030)), and isolation certificates listed as Isolations on screens ([DEC-031](docs/decisions/decision-log.md#dec-031)). It has 52 functional requirements, four flows, four wireframes, every check with its message, and 22 acceptance criteria. Its own questions are settled: screens designed for 1280 CSS pixels and up, usable down to 320 ([DEC-032](docs/decisions/decision-log.md#dec-032)), and WCAG 2.2 level AA ([DEC-033](docs/decisions/decision-log.md#dec-033)). It builds on the approved [BRD v1.1](docs/specs/permit-to-work-brd.docx) |
 | Next | FSD approval → TSD → build, each after the one before is approved. No code exists yet |
 | Targets | FSD draft ✓ 18 Dec 2026 (target 24 Dec) · FSD signed off and demo data agreed by 28 Dec 2026 · TSD signed off by 4 Jan 2027. The build's dates are set after the TSD |
 | Board | [The project board](docs/boards/project-board.png), shown above: where we stand, what is being worked on, the next target, blockers and the timeline, on one hand-drawn board |
@@ -102,7 +102,7 @@ The code gets its own folder when the build starts.
 | 8 | [Phase plan](docs/decisions/phase-plan.md) | What is built now, next and later |
 | 9 | [Open questions](docs/decisions/open-questions.md) | What is not settled yet |
 | 10 | [BRD](docs/specs/permit-to-work-brd.docx) (Word) | Why the app is built and what it must do: goals, scope, users, requirements and rules |
-| 11 | [FSD](docs/specs/permit-to-work-fsd.docx) (Word) | How the app behaves: roles, flows, screens and rules. v0.4 is the full draft, in review |
+| 11 | [FSD](docs/specs/permit-to-work-fsd.docx) (Word) | How the app behaves: roles, flows, screens and rules. v0.5 is the full draft, in review |
 
 Keep [Sources](docs/resources/sources.md) open beside them: it has the link to every document the rules come from.
 

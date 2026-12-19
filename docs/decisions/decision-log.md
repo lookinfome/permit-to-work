@@ -7,7 +7,7 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | Document control | |
 |---|---|
 | App | Permit-to-work (working name) |
-| Version | 0.8 |
+| Version | 0.9 |
 | Status | Draft (stages: Draft → In review → Approved) |
 | Date | 19 Dec 2026 |
 | Prepared by | Vivek Kumar |
@@ -24,6 +24,7 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | 0.6 | 18 Dec 2026 | [DEC-027] and [DEC-028]: devices in v1, and the shape of the FSD | Vivek Kumar |
 | 0.7 | 18 Dec 2026 | [DEC-029]: a second person approves an isolation scheme, from the FSD's first open question | Vivek Kumar |
 | 0.8 | 19 Dec 2026 | [DEC-030] and [DEC-031], from the owner's review of FSD v0.3: a signing PIN at each signature, and the screen name for isolation certificates | Vivek Kumar |
+| 0.9 | 19 Dec 2026 | [DEC-032] and [DEC-033]: the FSD's questions Q-02 (smallest screen width) and Q-03 (accessibility level), settled as suggested | Vivek Kumar |
 
 ## At a glance
 
@@ -60,6 +61,8 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | [DEC-029] | A second person approves an isolation scheme | Isolation | 18 Dec 2026 |
 | [DEC-030] | Each signature asks for a personal 6-digit signing PIN | Roles | 19 Dec 2026 |
 | [DEC-031] | On screens, isolation certificates are listed as "Isolations" | Screens | 19 Dec 2026 |
+| [DEC-032] | Screens are designed for 1280 CSS pixels and up, usable down to 320 | Screens | 19 Dec 2026 |
+| [DEC-033] | v1 aims for WCAG 2.2 level AA | Screens | 19 Dec 2026 |
 
 ## Decisions
 
@@ -512,6 +515,28 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 | Why | A permit-to-work system can use many kinds of certificate, such as confined space entry, excavation, radiation and diving, and the same word can mean different documents at different sites, so the guidance asks for names that can't be confused ([HSG250] App 2 ¶1, ¶5–11). A menu called "Certificates" would clash as soon as a second kind of certificate, or uploaded attachments, arrive. Each record keeps the public term, isolation certificate ([HSG250] App 2 ¶8; [S2]), which safety staff and auditors know. Calling the record "Isolation" too was dropped: it would lose that term, and an isolation is also a single point on the plant |
 | Consequence | The menu and the list (S-08) are called Isolations. One record (S-09) is an isolation certificate, and its lines are isolation points, never just "isolations". Uploaded files, when they come, are attachments. The FSD's screens, wireframes, messages and notifications follow this. Its text keeps "certificate" as the short form of isolation certificate, and the certificate move numbers (C1 to C13) stay |
 
+### DEC-032
+
+**Screens are designed for 1280 CSS pixels wide and up, and stay usable down to 320**
+
+| | |
+|---|---|
+| Status | Accepted, 19 Dec 2026 |
+| Options considered | Desktop only, 1280 and up · 1280 and up, usable down to 320 · phones first |
+| Why | [DEC-027] set desktop first, with a layout that adapts. WCAG 2.2's reflow rule asks that content works at 320 CSS pixels wide without scrolling in two directions, which is the same as a 1280-pixel screen zoomed to 400% ([S13] 1.4.10, note 1). Designing for 1280 and reflowing at 320 covers both a desktop and a person who zooms in. Data tables that need rows and columns may still scroll sideways ([S13] 1.4.10, note 2). Picking 1280 as the design width is our design |
+| Consequence | The FSD's narrow-screen rules (5.4) hold down to 320: the menu folds, panels stack, and the risk table, the isolation points and the matrices scroll sideways in their own box. The FSD's question Q-02 is closed |
+
+### DEC-033
+
+**v1 aims for WCAG 2.2 level AA**
+
+| | |
+|---|---|
+| Status | Accepted, 19 Dec 2026 |
+| Options considered | Level A · level AA · level AAA |
+| Why | WCAG 2.2 is the current W3C Recommendation; WCAG 3.0 is still a draft ([S13]). Level A leaves out rules v1 needs, such as reflow ([S13] 1.4.10), which [DEC-032] relies on, and text contrast of at least 4.5:1 ([S13] 1.4.3); both are level AA. W3C advises against requiring level AAA for whole sites, because some content can't meet every AAA rule ([S13] 5.2.1) |
+| Consequence | Every screen is checked against level AA in the build; how is for the TSD. Colour is never the only signal: permit types and statuses also show their names ([S13] 1.4.1). The FSD's question Q-03 is closed |
+
 [CS3]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS3"
 [CS4]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS4"
 [CS5]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS5"
@@ -546,6 +571,8 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 [DEC-029]: #dec-029 "A second person approves an isolation scheme"
 [DEC-030]: #dec-030 "A personal 6-digit signing PIN at each signature"
 [DEC-031]: #dec-031 "Isolation certificates are listed as Isolations on screens"
+[DEC-032]: #dec-032 "Designed for 1280 CSS pixels and up, usable down to 320"
+[DEC-033]: #dec-033 "v1 aims for WCAG 2.2 level AA"
 [HSG250]: ../resources/sources.md#s1 "Open the source entry"
 [HSG253]: ../resources/sources.md#s2 "Open the source entry"
 [I3]: ../discovery/5-gates.md#interlocks "Interlock I3"
@@ -566,6 +593,7 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 [S9]: ../resources/sources.md#s9 "OSHA 1910.147 · Lockout/tagout"
 [S10]: ../resources/sources.md#s10 "OSHA 1910.146 · Confined spaces"
 [S11]: ../resources/sources.md#s11 "OSHA 1910.252 · Hot work"
+[S13]: ../resources/sources.md#s13 "W3C · WCAG 2.2"
 [S14]: ../resources/sources.md#s14 "NIST SP 800-63B-4 · Authentication"
 [S15]: ../resources/sources.md#s15 "21 CFR 11.200 · Electronic signatures"
 [W1]: ../discovery/2-setup-and-planning.md#work-orders "Work order rule W1"
