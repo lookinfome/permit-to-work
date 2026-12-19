@@ -22,9 +22,13 @@ Every public source behind the app, with its link. The other pages refer to them
 | [S10](#s10) | OSHA, *29 CFR 1910.146 Permit-required confined spaces* | [Page](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.146) · [Copy at Cornell Law School](https://www.law.cornell.edu/cfr/text/29/1910.146) | Primary |
 | [S11](#s11) | OSHA, *29 CFR 1910.252 Welding, cutting and brazing: general requirements* | [Page](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.252) · [Copy at Cornell Law School](https://www.law.cornell.edu/cfr/text/29/1910.252) | Primary |
 | [S12](#s12) | HSE, *COMAH technical measures: permit to work* | [Page](https://www.hse.gov.uk/comah/sragtech/techmeaspermit.htm) | Primary |
+| [S13](#s13) | W3C, *Web Content Accessibility Guidelines (WCAG) 2.2* | [Recommendation](https://www.w3.org/TR/WCAG22/) · [Understanding Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow) | Primary |
+| [S14](#s14) | NIST, *SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management* | [Page](https://pages.nist.gov/800-63-4/sp800-63b.html) · [Publication](https://csrc.nist.gov/pubs/sp/800/63/b/4/final) | Primary |
+| [S15](#s15) | US FDA, *21 CFR 11.200 Electronic signature components and controls* | [Page](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-11/subpart-C/section-11.200) · [Copy at Cornell Law School](https://www.law.cornell.edu/cfr/text/21/11.200) | Primary |
 
-- **Primary** sources (regulators, vendor documentation) back the rules. **Secondary** ones (community posts, blogs) only support them.
+- **Primary** sources (regulators, standards bodies, vendor documentation) back the rules. **Secondary** ones (community posts, blogs) only support them.
 - S9 to S11 are US rules, used as a second reference with concrete numbers. They don't decide which country's law the demo site follows.
+- S14 and S15 are US documents on digital identity and electronic signatures, used as models for the signing PIN ([DEC-030](../decisions/decision-log.md#dec-030)). They don't apply to the demo site either.
 
 ## Ground rules
 
@@ -182,6 +186,42 @@ Decided in [DEC-002](../decisions/decision-log.md#dec-002).
 | Type | Primary, regulator web page |
 | Cited on | Background reading only |
 | Link check | Opens, 15 Dec 2026 |
+
+### S13
+
+**W3C, *Web Content Accessibility Guidelines (WCAG) 2.2***
+
+| | |
+|---|---|
+| Open | [Recommendation](https://www.w3.org/TR/WCAG22/) · [Understanding Success Criterion 1.4.10 Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow) |
+| Used for | The accessibility level suggested for v1 (level AA), and the smallest screen width: content reflows at 320 CSS pixels, while data tables that need two dimensions may scroll sideways (1.4.10) |
+| Type | Primary, web standard (W3C Recommendation). WCAG 3.0 is still a draft, so 2.2 is the current one |
+| Cited on | FSD sections 5.4 and 8 |
+| Link check | Opens, 18 Dec 2026 |
+
+### S14
+
+**NIST, *SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management***
+
+| | |
+|---|---|
+| Open | [Page](https://pages.nist.gov/800-63-4/sp800-63b.html) · [Publication](https://csrc.nist.gov/pubs/sp/800/63/b/4/final) |
+| Used for | The signing PIN's rules, borrowed as a benchmark: a PIN should be at least six characters and may be all digits, common ones such as 123456 are refused, and wrong tries in a row are limited to no more than 10 (§3.2.10). That section is written for PINs that unlock a device, so the app uses it as a guide, not as a rule it must meet |
+| Type | Primary, US government standard (NIST Special Publication, revision 4) |
+| Cited on | [Decision log](../decisions/decision-log.md#dec-030) (DEC-030) · FSD sections 3.2 and 8 |
+| Link check | Opens, 19 Dec 2026 |
+
+### S15
+
+**US FDA, *21 CFR 11.200 Electronic signature components and controls***
+
+| | |
+|---|---|
+| Open | [Page](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-11/subpart-C/section-11.200) · [Copy at Cornell Law School](https://www.law.cornell.edu/cfr/text/21/11.200) |
+| Used for | The model for one personal component at each signature inside a signed-in session: within one continuous session, the first signing uses every component, and later ones at least one that only the person can use ((a)(1)(i)). Treating sign-in as that first, full step is our design |
+| Type | Primary, US regulation for electronic records in FDA-regulated industries. A model only: it doesn't apply to the demo site |
+| Cited on | [Decision log](../decisions/decision-log.md#dec-030) (DEC-030) · FSD section 8 |
+| Link check | Opens, 19 Dec 2026 |
 
 ## Looked at and not used
 

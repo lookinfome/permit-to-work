@@ -36,7 +36,7 @@ The data the app needs, the systems around it, where a permit sits in planning, 
 | Outside system | Direction | What flows | When |
 |---|---|---|---|
 | Work order source (mock) | In | Work orders: first load, events, daily check | v1 ([DEC-004]) |
-| Identity provider | In | Sign-in, and the password re-check for each signature | v1. Which provider is a TSD choice |
+| Identity provider | In | Sign-in, with the password. Each signature asks for the person's own signing PIN, which the app checks itself ([DEC-030]) | v1. Which provider is a TSD choice |
 | Email service | Out | Notifications | Later ([DEC-009]) |
 | Training records | In | Competence and expiry dates | Later. v1 keeps competence in the app |
 | Planning and scheduling | Out | Permit status for the work plan | Later |
@@ -113,6 +113,7 @@ SOURCE SYSTEM (mock)                      PERMIT-TO-WORK
 [DEC-023]: ../decisions/decision-log.md#dec-023 "Extension in phase 1, within a maximum time"
 [DEC-025]: ../decisions/decision-log.md#dec-025 "An authorisation is a role, a scope and a valid-until date"
 [DEC-026]: ../decisions/decision-log.md#dec-026 "Risk is scored per hazard on a 5 × 5 grid"
+[DEC-030]: ../decisions/decision-log.md#dec-030 "A personal 6-digit signing PIN at each signature"
 [N2]: 6-roles-and-rules.md#notifications-and-reverts "Rule N2"
 [OQ-8]: ../decisions/open-questions.md#oq-8 "Open question"
 [S1]: ../resources/sources.md#s1 "HSG250 · Permit-to-work systems"

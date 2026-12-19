@@ -7,9 +7,9 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | Document control | |
 |---|---|
 | App | Permit-to-work (working name) |
-| Version | 0.7 |
+| Version | 0.8 |
 | Status | Draft (stages: Draft → In review → Approved) |
-| Date | 18 Dec 2026 |
+| Date | 19 Dec 2026 |
 | Prepared by | Vivek Kumar |
 | Owner | Vivek Kumar |
 | Approved by | [Name] · [Date] |
@@ -23,6 +23,7 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | 0.5 | 16 Dec 2026 | [DEC-022] to [DEC-026]: the five questions to settle before the FSD | Vivek Kumar |
 | 0.6 | 18 Dec 2026 | [DEC-027] and [DEC-028]: devices in v1, and the shape of the FSD | Vivek Kumar |
 | 0.7 | 18 Dec 2026 | [DEC-029]: a second person approves an isolation scheme, from the FSD's first open question | Vivek Kumar |
+| 0.8 | 19 Dec 2026 | [DEC-030] and [DEC-031], from the owner's review of FSD v0.3: a signing PIN at each signature, and the screen name for isolation certificates | Vivek Kumar |
 
 ## At a glance
 
@@ -57,6 +58,8 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | [DEC-027] | Desktop first, with a layout that adapts to smaller screens | Screens | 18 Dec 2026 |
 | [DEC-028] | The FSD runs about 12 pages, with wireframes for the core screens only | Documents | 18 Dec 2026 |
 | [DEC-029] | A second person approves an isolation scheme | Isolation | 18 Dec 2026 |
+| [DEC-030] | Each signature asks for a personal 6-digit signing PIN | Roles | 19 Dec 2026 |
+| [DEC-031] | On screens, isolation certificates are listed as "Isolations" | Screens | 19 Dec 2026 |
 
 ## Decisions
 
@@ -487,6 +490,28 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 | Why | The guidance asks for the scheme to be checked by a competent person of the discipline ([S2] §77, §84). Making that a second person is our design: a check by someone other than the writer catches more mistakes, and it follows the same idea as the permit, where the authoriser isn't the issuing authority who prepared it |
 | Consequence | Certificate move C1 (Draft → Approved) refuses the person who wrote the scheme. A site needs at least two isolating authorities for each discipline it isolates, and the demo data ([OQ-8]) has them. The FSD's question Q-01 is closed |
 
+### DEC-030
+
+**Each signature asks for the person's own 6-digit signing PIN; the password is used only to sign in**
+
+| | |
+|---|---|
+| Status | Accepted, 19 Dec 2026 |
+| Options considered | The password again at each signature · a 6-digit signing PIN · a passkey (fingerprint or face, through the device) |
+| Why | The guidance asks for a suitable way to stop anyone issuing or accepting a permit without authority, and gives password-protected signatures only as an example ([S1] §51). Sign-in goes through an identity provider, so the app never sees the password: asking for it again means a full trip to the provider's sign-in page at every signature. A PIN is checked by the app itself, on the same screen. The closest public model is the US rule for electronic signatures, where later signings in one continuous session need one component that only the person can use ([S15] (a)(1)(i)); treating sign-in as the first, full step is our design. The PIN rules follow NIST's rules for PINs as a benchmark: six digits, common PINs refused, a limit on wrong tries ([S14] §3.2.10). The limit of five is our design, stricter than NIST's ten. A passkey is stronger and quicker, but it depends on the devices on site, so it waits for a later phase |
+| Consequence | Each person sets a PIN after their first sign-in and before their first signature. Five wrong PINs in a row lock signing until the person signs in again with the password and sets a new PIN. No one, the admin included, can see or set someone else's PIN; the admin can only force a new one. In the FSD: section 2.5, FR-10 and FR-41 change, FR-51 and FR-52 and screen S-14 are added, and so are new messages and AC-22. The BRD's sign-in assumption changes, in v1.1. A 6-digit PIN is easier to watch over a shoulder than a password: masked entry, each person's own session and the lock cover most of that risk. How PINs are stored, as a keyed hash with the key kept outside the database, is for the TSD |
+
+### DEC-031
+
+**On screens, isolation certificates are listed as "Isolations", and the word "certificate" is never used alone**
+
+| | |
+|---|---|
+| Status | Accepted, 19 Dec 2026 |
+| Options considered | Keep "Certificates" · "Isolations" for the menu and the list, with each record still called an isolation certificate · "Isolation" for the record too |
+| Why | A permit-to-work system can use many kinds of certificate, such as confined space entry, excavation, radiation and diving, and the same word can mean different documents at different sites, so the guidance asks for names that can't be confused ([HSG250] App 2 ¶1, ¶5–11). A menu called "Certificates" would clash as soon as a second kind of certificate, or uploaded attachments, arrive. Each record keeps the public term, isolation certificate ([HSG250] App 2 ¶8; [S2]), which safety staff and auditors know. Calling the record "Isolation" too was dropped: it would lose that term, and an isolation is also a single point on the plant |
+| Consequence | The menu and the list (S-08) are called Isolations. One record (S-09) is an isolation certificate, and its lines are isolation points, never just "isolations". Uploaded files, when they come, are attachments. The FSD's screens, wireframes, messages and notifications follow this. Its text keeps "certificate" as the short form of isolation certificate, and the certificate move numbers (C1 to C13) stay |
+
 [CS3]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS3"
 [CS4]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS4"
 [CS5]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS5"
@@ -519,6 +544,8 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 [DEC-027]: #dec-027 "Desktop first, with an adaptive layout"
 [DEC-028]: #dec-028 "The FSD runs about 12 pages, with wireframes for the core screens"
 [DEC-029]: #dec-029 "A second person approves an isolation scheme"
+[DEC-030]: #dec-030 "A personal 6-digit signing PIN at each signature"
+[DEC-031]: #dec-031 "Isolation certificates are listed as Isolations on screens"
 [HSG250]: ../resources/sources.md#s1 "Open the source entry"
 [HSG253]: ../resources/sources.md#s2 "Open the source entry"
 [I3]: ../discovery/5-gates.md#interlocks "Interlock I3"
@@ -539,4 +566,6 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 [S9]: ../resources/sources.md#s9 "OSHA 1910.147 · Lockout/tagout"
 [S10]: ../resources/sources.md#s10 "OSHA 1910.146 · Confined spaces"
 [S11]: ../resources/sources.md#s11 "OSHA 1910.252 · Hot work"
+[S14]: ../resources/sources.md#s14 "NIST SP 800-63B-4 · Authentication"
+[S15]: ../resources/sources.md#s15 "21 CFR 11.200 · Electronic signatures"
 [W1]: ../discovery/2-setup-and-planning.md#work-orders "Work order rule W1"

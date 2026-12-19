@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect width="1280" height="860" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="700" fill="#1F2937" text-anchor="start">Wireframe · Permit</text>
+<text x="30" y="64" font-size="14" font-weight="400" fill="#6B7280" text-anchor="start">One page per permit: everything on it, and the next step for this person · layout only, names made up</text>
+<rect x="30" y="84" width="1220" height="726" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.5"/>
+<rect x="30" y="84" width="1220" height="48" rx="6" fill="#E5E7EB"/>
+<text x="50" y="114" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">Permit-to-work · Demo refinery</text>
+<rect x="820" y="96" width="260" height="24" rx="4" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="832" y="113" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Search permits, isolations, work orders</text>
+<text x="1100" y="114" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start">🔔 3</text>
+<text x="1150" y="114" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">R. Mehta ▾</text>
+<rect x="30" y="132" width="170" height="678" fill="#F3F4F6"/>
+<text x="52" y="164" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">My work</text>
+<rect x="38" y="178" width="154" height="32" rx="4" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="52" y="200" font-size="14" font-weight="700" fill="#1F2937" text-anchor="start">Permits</text>
+<text x="52" y="236" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">Isolations</text>
+<text x="52" y="272" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">Work orders</text>
+<text x="52" y="308" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">Notifications</text>
+<text x="52" y="344" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">Setup</text>
+<text x="52" y="380" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">Users</text>
+<text x="220" y="170" font-size="22" font-weight="700" fill="#1F2937" text-anchor="start">PTW-0142 · Hot work</text>
+<rect x="470" y="152" width="77.2" height="24" rx="12" fill="#ffffff" stroke="#2563EB" stroke-width="1.2"/>
+<text x="508.6" y="168" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">Prepared</text>
+<rect x="555.2" y="152" width="99.4" height="24" rx="12" fill="#ffffff" stroke="#B91C1C" stroke-width="1.2"/>
+<text x="604.9000000000001" y="168" font-size="12" font-weight="700" fill="#B91C1C" text-anchor="middle">High-hazard</text>
+<rect x="662.6" y="152" width="158.6" height="24" rx="12" fill="#ffffff" stroke="#6B7280" stroke-width="1.2"/>
+<text x="741.9" y="168" font-size="12" font-weight="700" fill="#6B7280" text-anchor="middle">Work order 40017321</text>
+<circle cx="230" cy="204" r="8" fill="#2563EB" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="240" y1="204" x2="344" y2="204" stroke="#2563EB" stroke-width="1.5"/>
+<text x="220" y="230" font-size="12" font-weight="400" fill="#1F2937" text-anchor="start">Draft</text>
+<circle cx="356" cy="204" r="8" fill="#2563EB" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="366" y1="204" x2="470" y2="204" stroke="#2563EB" stroke-width="1.5"/>
+<text x="346" y="230" font-size="12" font-weight="400" fill="#1F2937" text-anchor="start">Submitted</text>
+<circle cx="482" cy="204" r="8" fill="#2563EB" stroke="#2563EB" stroke-width="1.5"/>
+<line x1="492" y1="204" x2="596" y2="204" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="472" y="230" font-size="12" font-weight="700" fill="#1F2937" text-anchor="start">Prepared</text>
+<circle cx="608" cy="204" r="8" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.5"/>
+<line x1="618" y1="204" x2="722" y2="204" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="598" y="230" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Authorised</text>
+<circle cx="734" cy="204" r="8" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.5"/>
+<line x1="744" y1="204" x2="848" y2="204" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="724" y="230" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Issued</text>
+<circle cx="860" cy="204" r="8" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.5"/>
+<line x1="870" y1="204" x2="974" y2="204" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="850" y="230" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Live</text>
+<circle cx="986" cy="204" r="8" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.5"/>
+<line x1="996" y1="204" x2="1100" y2="204" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="976" y="230" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Handed back</text>
+<circle cx="1112" cy="204" r="8" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="1102" y="230" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Closed</text>
+<rect x="220" y="252" width="690" height="64" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="236" y="278" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">Job  ▸</text>
+<text x="236" y="301" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Replace the seal on pump P-201 · Unit 2 · window 19 Dec 08:00–16:00</text>
+<rect x="220" y="326" width="690" height="64" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="236" y="352" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">People  ▸</text>
+<text x="236" y="375" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Originator T. Brandt · Issuer R. Mehta · Performer J. Okafor · Area M. Chen · 3 permit users</text>
+<rect x="220" y="400" width="690" height="64" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="236" y="426" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">Risk assessment  ▸</text>
+<text x="236" y="449" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">4 hazards · highest remaining: 6 Medium (ALARP note given)</text>
+<rect x="220" y="474" width="690" height="64" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="236" y="500" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">Checklist  ▸</text>
+<text x="236" y="523" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">18 of 18 answered · 1 No, with a note</text>
+<rect x="220" y="548" width="690" height="64" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="236" y="574" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">Isolations  ▸</text>
+<text x="236" y="597" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">ISO-0031 Process isolation certificate · Approved (needs In force before issue)</text>
+<rect x="220" y="622" width="690" height="64" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="236" y="648" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">Other permits here  ▸</text>
+<text x="236" y="671" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">PTW-0139 at the same location: to be marked at issue</text>
+<rect x="220" y="696" width="690" height="64" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="236" y="722" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">History  ▸</text>
+<text x="236" y="745" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">11 entries · who, when, why</text>
+<rect x="930" y="252" width="300" height="220" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="944" y="278" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">Your next step</text>
+<text x="944" y="304" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">You are the area authority</text>
+<rect x="944" y="320" width="272" height="32" rx="5" fill="#2563EB" stroke="#2563EB" stroke-width="1.2"/>
+<text x="1080.0" y="341" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Agree to the work</text>
+<rect x="944" y="362" width="272" height="32" rx="5" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="1080.0" y="383" font-size="13" font-weight="400" fill="#1F2937" text-anchor="middle">Ask a question</text>
+<text x="944" y="424" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Agreeing asks for your signing PIN.</text>
+<rect x="930" y="490" width="300" height="240" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="944" y="516" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">Issue gate · 7 of 10</text>
+<text x="946" y="542" font-size="15" font-weight="700" fill="#15803D" text-anchor="start">✓</text>
+<text x="970" y="542" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Site visit recorded</text>
+<text x="946" y="576" font-size="15" font-weight="700" fill="#B91C1C" text-anchor="start">✗</text>
+<text x="970" y="576" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Isolations In force</text>
+<text x="946" y="610" font-size="15" font-weight="700" fill="#B91C1C" text-anchor="start">✗</text>
+<text x="970" y="610" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Clear gas test</text>
+<text x="946" y="644" font-size="15" font-weight="700" fill="#B91C1C" text-anchor="start">✗</text>
+<text x="970" y="644" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Area authority agreed</text>
+<text x="946" y="678" font-size="15" font-weight="700" fill="#15803D" text-anchor="start">✓</text>
+<text x="970" y="678" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Checklist answered</text>
+<text x="946" y="712" font-size="12" font-weight="700" fill="#2563EB" text-anchor="start">Open the issue step for all ten checks</text>
+<text x="30" y="842" font-size="13" font-weight="700" fill="#2563EB" text-anchor="start">Narrow screen: the right-hand panels move above the sections; sections stay folded until opened.</text>
+</svg>

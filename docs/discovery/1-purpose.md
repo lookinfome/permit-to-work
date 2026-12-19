@@ -64,7 +64,7 @@ These lessons come from the case studies in [S1], paraphrased. CS is the case st
 
 Source: [S1] §51; App 3 Q16.
 
-- Password-protected electronic signatures, so nobody issues or accepts without authority.
+- Protected electronic signatures, for example by password, so nobody issues or accepts without authority. The app uses a personal signing PIN at each signature ([DEC-030]).
 - No issuing from a distance without a site visit.
 - No silent change to an issued permit: any change reaches everyone concerned.
 - A paper copy can be printed for the job site.
@@ -76,7 +76,7 @@ Source: [S1] §51; App 3 Q16.
 | Word | Plain meaning | Source |
 |---|---|---|
 | Permit | The record that lets named people do one job, at one place and time, with set precautions | [S1] §9–11 |
-| Isolation certificate | The record of a set of isolations that protects a job. It supports the permit | [S2] §75–77 |
+| Isolation certificate | The record of a set of isolations that protects a job. It supports the permit. On screens, isolation certificates are listed as Isolations, and the word "certificate" is never used alone ([DEC-031]) | [S2] §75–77 |
 | Isolation point | One place where energy or fluid is kept out, such as a locked valve or breaker | [S2] §76 |
 | In force | Every isolation point is applied and verified, so the isolation is protecting the work | our design |
 | De-isolation | Taking the isolation points off in the planned order, then restoring the plant | [S2] §184–188 |
@@ -105,6 +105,8 @@ Source: [S1] §51; App 3 Q16.
 [DEC-008]: ../decisions/decision-log.md#dec-008 "Reverts go one step back, by a dedicated role"
 [DEC-017]: ../decisions/decision-log.md#dec-017 "High-hazard is set per permit type"
 [DEC-025]: ../decisions/decision-log.md#dec-025 "An authorisation is a role, a scope and a valid-until date"
+[DEC-030]: ../decisions/decision-log.md#dec-030 "A personal 6-digit signing PIN at each signature"
+[DEC-031]: ../decisions/decision-log.md#dec-031 "Isolation certificates are listed as Isolations on screens"
 [S1]: ../resources/sources.md#s1 "HSG250 · Permit-to-work systems"
 [S2]: ../resources/sources.md#s2 "HSG253 · Safe isolation"
 [S4]: ../resources/sources.md#s4 "SAP Help · Functional Location"

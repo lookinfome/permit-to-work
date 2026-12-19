@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="830" viewBox="0 0 1280 830" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect width="1280" height="830" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="700" fill="#1F2937" text-anchor="start">Wireframe · My work</text>
+<text x="30" y="64" font-size="14" font-weight="400" fill="#6B7280" text-anchor="start">The home screen: what is waiting for this person, at their sites · layout only, names made up</text>
+<rect x="30" y="84" width="1220" height="696" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.5"/>
+<rect x="30" y="84" width="1220" height="48" rx="6" fill="#E5E7EB"/>
+<text x="50" y="114" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">Permit-to-work · Demo refinery</text>
+<rect x="820" y="96" width="260" height="24" rx="4" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="832" y="113" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Search permits, isolations, work orders</text>
+<text x="1100" y="114" font-size="15" font-weight="400" fill="#1F2937" text-anchor="start">🔔 3</text>
+<text x="1150" y="114" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">R. Mehta ▾</text>
+<rect x="30" y="132" width="170" height="648" fill="#F3F4F6"/>
+<rect x="38" y="142" width="154" height="32" rx="4" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="52" y="164" font-size="14" font-weight="700" fill="#1F2937" text-anchor="start">My work</text>
+<text x="52" y="200" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">Permits</text>
+<text x="52" y="236" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">Isolations</text>
+<text x="52" y="272" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">Work orders</text>
+<text x="52" y="308" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">Notifications</text>
+<text x="52" y="344" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">Setup</text>
+<text x="52" y="380" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">Users</text>
+<text x="220" y="168" font-size="20" font-weight="700" fill="#1F2937" text-anchor="start">My work</text>
+<rect x="330" y="151" width="158.6" height="24" rx="12" fill="#ffffff" stroke="#6B7280" stroke-width="1.2"/>
+<text x="409.3" y="167" font-size="12" font-weight="700" fill="#6B7280" text-anchor="middle">Site: Demo refinery</text>
+<rect x="490" y="151" width="106.80000000000001" height="24" rx="12" fill="#ffffff" stroke="#6B7280" stroke-width="1.2"/>
+<text x="543.4" y="167" font-size="12" font-weight="700" fill="#6B7280" text-anchor="middle">All my roles</text>
+<rect x="1090" y="148" width="140" height="32" rx="5" fill="#2563EB" stroke="#2563EB" stroke-width="1.2"/>
+<text x="1160.0" y="169" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">New permit</text>
+<rect x="220" y="196" width="1010" height="300" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="234" y="222" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">Waiting for me (4)</text>
+<rect x="234" y="236" width="980" height="30" rx="0" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="242" y="256" font-size="12" font-weight="700" fill="#6B7280" text-anchor="start">Item</text>
+<text x="372" y="256" font-size="12" font-weight="700" fill="#6B7280" text-anchor="start">Type</text>
+<text x="512" y="256" font-size="12" font-weight="700" fill="#6B7280" text-anchor="start">Location</text>
+<text x="762" y="256" font-size="12" font-weight="700" fill="#6B7280" text-anchor="start">Status</text>
+<text x="892" y="256" font-size="12" font-weight="700" fill="#6B7280" text-anchor="start">What is needed from me</text>
+<text x="1132" y="256" font-size="12" font-weight="700" fill="#6B7280" text-anchor="start">Due</text>
+<line x1="234" y1="296" x2="1214" y2="296" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="242" y="286" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">PTW-0142</text>
+<text x="372" y="286" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Hot work ●</text>
+<text x="512" y="286" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Unit 2 · pump P-201</text>
+<text x="762" y="286" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Prepared</text>
+<text x="892" y="286" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Agree to the work</text>
+<text x="1132" y="286" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">14:00</text>
+<line x1="234" y1="326" x2="1214" y2="326" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="242" y="316" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">PTW-0139</text>
+<text x="372" y="316" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Breaking cont. ●</text>
+<text x="512" y="316" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Unit 2 · line 6"-HC-114</text>
+<text x="762" y="316" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Authorised</text>
+<text x="892" y="316" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Issue: 2 checks open</text>
+<text x="1132" y="316" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">15:30</text>
+<line x1="234" y1="356" x2="1214" y2="356" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="242" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">ISO-0031</text>
+<text x="372" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Process</text>
+<text x="512" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Unit 2 · pump P-201</text>
+<text x="762" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Approved</text>
+<text x="892" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Start isolating</text>
+<text x="1132" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">today</text>
+<line x1="234" y1="386" x2="1214" y2="386" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="242" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">PTW-0131</text>
+<text x="372" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Cold work</text>
+<text x="512" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Tank farm · T-07</text>
+<text x="762" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Hand-back pending</text>
+<text x="892" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Accept the hand-back</text>
+<text x="1132" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">today</text>
+<line x1="234" y1="416" x2="1214" y2="416" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="242" y="406" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">● high-hazard</text>
+<text x="372" y="406" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start"></text>
+<text x="512" y="406" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start"></text>
+<text x="762" y="406" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start"></text>
+<text x="892" y="406" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start"></text>
+<text x="1132" y="406" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start"></text>
+<rect x="234" y="236" width="980" height="180" rx="0" fill="none" stroke="#9CA3AF" stroke-width="1.2"/>
+<rect x="220" y="514" width="600" height="250" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="234" y="540" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">My open permits</text>
+<rect x="234" y="554" width="570" height="30" rx="0" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="242" y="574" font-size="12" font-weight="700" fill="#6B7280" text-anchor="start">Permit</text>
+<text x="362" y="574" font-size="12" font-weight="700" fill="#6B7280" text-anchor="start">Status</text>
+<text x="522" y="574" font-size="12" font-weight="700" fill="#6B7280" text-anchor="start">Expires</text>
+<text x="682" y="574" font-size="12" font-weight="700" fill="#6B7280" text-anchor="start">Linked</text>
+<line x1="234" y1="614" x2="804" y2="614" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="242" y="604" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">PTW-0128</text>
+<text x="362" y="604" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Live</text>
+<text x="522" y="604" font-size="13" font-weight="700" fill="#B45309" text-anchor="start">in 45 min ⚠</text>
+<text x="682" y="604" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">ISO-0027</text>
+<line x1="234" y1="644" x2="804" y2="644" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="242" y="634" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">PTW-0125</text>
+<text x="362" y="634" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Suspended</text>
+<text x="522" y="634" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">—</text>
+<text x="682" y="634" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">ISO-0024</text>
+<line x1="234" y1="674" x2="804" y2="674" stroke="#E5E7EB" stroke-width="1.2"/>
+<text x="242" y="664" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">PTW-0120</text>
+<text x="362" y="664" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Live</text>
+<text x="522" y="664" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">18:00</text>
+<text x="682" y="664" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">none</text>
+<rect x="234" y="554" width="570" height="120" rx="0" fill="none" stroke="#9CA3AF" stroke-width="1.2"/>
+<rect x="234" y="706" width="160" height="32" rx="5" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="314.0" y="727" font-size="13" font-weight="400" fill="#1F2937" text-anchor="middle">Extend PTW-0128</text>
+<rect x="840" y="514" width="390" height="250" rx="6" fill="#ffffff" stroke="#9CA3AF" stroke-width="1.2"/>
+<text x="854" y="540" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">Notifications</text>
+<text x="856" y="568" font-size="14" font-weight="700" fill="#1F2937" text-anchor="start">PTW-0139 authorised</text>
+<text x="856" y="588" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">by L. Novak · 10 min ago</text>
+<text x="856" y="626" font-size="14" font-weight="700" fill="#1F2937" text-anchor="start">ISO-0031 approved</text>
+<text x="856" y="646" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">by S. Adeyemi · 25 min ago</text>
+<text x="856" y="684" font-size="14" font-weight="700" fill="#1F2937" text-anchor="start">PTW-0128 expires in 1 h</text>
+<text x="856" y="704" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">reminder · 1 h ago</text>
+<text x="30" y="812" font-size="13" font-weight="700" fill="#2563EB" text-anchor="start">Narrow screen: the menu folds into a button; the panels stack; each table row becomes a card.</text>
+</svg>

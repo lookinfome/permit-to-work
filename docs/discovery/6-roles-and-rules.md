@@ -31,7 +31,7 @@ In v1, permit users and the site checker don't sign in. Permit users are named o
 |---|---|---|
 | N1 | Every state change on a permit or isolation certificate raises an event, reverts included | One source for notifications and the audit trail |
 | N2 | Who gets what is set in data: (work item, change) → roles. People holding cross-referenced permits are included | [S1] case study 4 |
-| N3 | Only users with the dedicated role can revert. They sign again (re-enter their password) and give a reason | [S1] §51 |
+| N3 | Only users with the dedicated role can revert. They sign again (enter their signing PIN, [DEC-030]) and give a reason | [S1] §51 |
 | N4 | Reverts go one step back at a time, never from Closed or Cancelled ([DEC-008]) | Easy to audit; limits mistakes |
 | N5 | Signatures given after the revert point are voided but kept in the history, and those signers are told | A revert is a new move, not an erased one |
 | N6 | A revert can't leave the record showing less than what's on the plant, e.g. an isolation certificate can't go back to "planned" while its isolation points are still installed | The system must never contradict the plant |
@@ -61,7 +61,7 @@ Example notification settings (**our design**, for discussion):
 | Issuer workload | Too many permits under one person dilutes control; limit them or add people | [S1] §27–28 | Optional limit per issuer, per site (later); phase 1 sets none ([DEC-022]) |
 | Competence | Issuers know the plant's hazards; competence assessed, re-tested at intervals and recorded; refresher training before re-authorising; trainees countersigned | [S1] §38, §44–46; App 3 Q27, Q29–32; [S9] (c)(7)(iii)–(iv) | Authorisations with role, scope, valid-until date and evidence; a renewal is a new record; early withdrawal with a reason ([DEC-025]). Trainee countersignature later |
 | No self-issue | A person doesn't issue a permit to themselves | [S1] §26; App 3 Q9 | Issuer ≠ performing authority on the same permit |
-| Electronic permits | Signatures protected; site visit; changes communicated; print; fallback | [S1] §51; App 3 Q16 | Password re-check on sign; change flag; print; fallback (later) |
+| Electronic permits | Signatures protected; site visit; changes communicated; print; fallback | [S1] §51; App 3 Q16 | A personal signing PIN at each signature ([DEC-030]); change flag; print; fallback (later) |
 | Change of scope | Suspend, reassess, then revalidate or issue a new permit | [S1] §12, §19; [S2] §83–84 | [I8], [I9] |
 | Hot work | The area is inspected by the person who authorises the work. A fire watch is needed where combustibles are within 35 ft, and stays at least half an hour after the work | [S11] (a)(2)(iii)(A), (a)(2)(iii)(B), (a)(2)(iv) | Fire watch timer before hand-back (later) |
 | Confined space | Gas tested in order: oxygen, then combustible gases, then toxic. The permit lasts no longer than the task. It's cancelled when the work ends or a condition it doesn't allow arises. Cancelled permits kept at least 1 year | [S10] (d)(5)(iii), (e)(4)–(6) | Gas test records; entrant list (later) |
@@ -90,6 +90,7 @@ Example notification settings (**our design**, for discussion):
 [DEC-023]: ../decisions/decision-log.md#dec-023 "Extension in phase 1, within a maximum time"
 [DEC-024]: ../decisions/decision-log.md#dec-024 "One rule for isolation changes"
 [DEC-025]: ../decisions/decision-log.md#dec-025 "An authorisation is a role, a scope and a valid-until date"
+[DEC-030]: ../decisions/decision-log.md#dec-030 "A personal 6-digit signing PIN at each signature"
 [I8]: 5-gates.md#interlocks "Interlock I8"
 [I9]: 5-gates.md#interlocks "Interlock I9"
 [P6]: 3-permit.md#moves "Permit move P6"

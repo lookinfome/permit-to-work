@@ -30,7 +30,7 @@ WIDTH, HEIGHT = 3200, 1800
 # Status words: done, now, todo. Timeline: done, set (a confirmed date), proposed (a date still to confirm,
 # written with a ?), open (no date yet).
 
-AS_OF = "18 Dec 2026"
+AS_OF = "19 Dec 2026"
 TITLE = "Permit-to-work · where we stand"
 TAGLINE = "A demo app that lets hazardous work at an industrial site start only when it is safe"
 
@@ -47,18 +47,19 @@ NOW = ("The FSD", "how the app will behave, screen by screen")
 NOW_TASKS = [  # (task, status, when)
     ("5 key questions answered", "done", "16 Dec"),
     ("Shape agreed: desktop first, about 12 pages", "done", "18 Dec"),
-    ("Outline, with section 2 as a sample", "done", "18 Dec"),
-    ("Owner checks the outline and sample", "now", "today"),
-    ("Full draft, for review", "todo", ""),
-    ("Review and sign-off", "todo", ""),
+    ("Outline and sample, checked by the owner", "done", "18 Dec"),
+    ("Full draft, for review", "done", "18 Dec"),
+    ("First review changes: signing PIN, Isolations", "done", "19 Dec"),
+    ("Review and sign-off", "now", "by 28 Dec"),
 ]
 PATH = ["Work order", "Permit", "Isolate", "Safety checks", "Work, hand back", "Close"]
 
-NEXT_TARGET = ("FSD draft", "ready for review", "by 24 Dec")
+NEXT_TARGET = ("FSD signed off", "and the demo data agreed", "by 28 Dec")
 WIN = ("Signed off!", "BRD v1.0", "18 Dec 2026")
 BLOCKERS = []  # (what, why) · empty: "none right now"
 DECIDE_SOON = [  # (what, when)
     ("Demo data: what the demo site starts with", "by 28 Dec"),
+    ("Smallest screen and accessibility level", "with the FSD review"),
     ("Code license", "before the first line of code"),
 ]
 LATER_NOTE = "Later: a product name (today a working name)"
@@ -67,7 +68,7 @@ TIMELINE_NOTE = "target dates agreed on 18 Dec"
 TIMELINE = [  # (label lines, date, status)
     (["Discovery"], "12–13 Dec", "done"),
     (["BRD", "signed off"], "18 Dec", "done"),
-    (["FSD draft"], "24 Dec", "set"),
+    (["FSD draft"], "18 Dec", "done"),
     (["FSD", "signed off"], "28 Dec", "set"),
     (["Demo data", "agreed"], "28 Dec", "set"),
     (["TSD", "signed off"], "4 Jan 2027", "set"),

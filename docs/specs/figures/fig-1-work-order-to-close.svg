@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1740" height="870" viewBox="0 0 1740 870" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<pattern id="gs" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M 12 0 L 0 0 0 12" fill="none" stroke="#e2e4e8" stroke-width="0.6"/></pattern>
+<pattern id="gl" width="60" height="60" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="url(#gs)"/><path d="M 60 0 L 0 0 0 60" fill="none" stroke="#cdd1d6" stroke-width="0.9"/></pattern>
+<marker id="m-flow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker><marker id="m-back" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#DC2626"/></marker><marker id="m-notify" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D97706"/></marker><marker id="m-data" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#15803D"/></marker><marker id="m-depends" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1E293B"/></marker><marker id="m-startup" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6B7280"/></marker><marker id="m-relation" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563EB"/></marker>
+</defs>
+<rect width="1740" height="870" fill="#fbfbfb"/>
+<rect width="1740" height="870" fill="url(#gl)"/>
+<text x="45" y="56" font-size="22" font-weight="700" fill="#111827">From work order to closed permit</text>
+<text x="45" y="82" font-size="13" fill="#6b7280">The main path in phase 1 · each lane is a role · the issue step waits for three things (FR-19 to FR-29)</text>
+<rect x="45" y="105" width="1650" height="74" fill="#ffffff" fill-opacity="0.55" stroke="#d1d5db" stroke-width="1"/>
+<rect x="51" y="114" width="128" height="56" rx="8" fill="#F2EEFD" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="115.0" y="136.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Maintenance</text>
+<text x="115.0" y="153.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">system (mock)</text>
+<rect x="45" y="179" width="1650" height="74" fill="#ffffff" fill-opacity="0.2" stroke="#d1d5db" stroke-width="1"/>
+<rect x="51" y="188" width="128" height="56" rx="8" fill="#E6F6F4" stroke="#0F766E" stroke-width="1.6"/>
+<text x="115.0" y="218.5" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Originator</text>
+<rect x="45" y="253" width="1650" height="74" fill="#ffffff" fill-opacity="0.55" stroke="#d1d5db" stroke-width="1"/>
+<rect x="51" y="262" width="128" height="56" rx="8" fill="#E6F6F4" stroke="#0F766E" stroke-width="1.6"/>
+<text x="115.0" y="284.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Issuing</text>
+<text x="115.0" y="301.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">authority</text>
+<rect x="45" y="327" width="1650" height="74" fill="#ffffff" fill-opacity="0.2" stroke="#d1d5db" stroke-width="1"/>
+<rect x="51" y="336" width="128" height="56" rx="8" fill="#E6F6F4" stroke="#0F766E" stroke-width="1.6"/>
+<text x="115.0" y="358.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Permit</text>
+<text x="115.0" y="375.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">authoriser</text>
+<rect x="45" y="401" width="1650" height="74" fill="#ffffff" fill-opacity="0.55" stroke="#d1d5db" stroke-width="1"/>
+<rect x="51" y="410" width="128" height="56" rx="8" fill="#E6F6F4" stroke="#0F766E" stroke-width="1.6"/>
+<text x="115.0" y="432.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Isolating</text>
+<text x="115.0" y="449.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">authority</text>
+<rect x="45" y="475" width="1650" height="74" fill="#ffffff" fill-opacity="0.2" stroke="#d1d5db" stroke-width="1"/>
+<rect x="51" y="484" width="128" height="56" rx="8" fill="#E6F6F4" stroke="#0F766E" stroke-width="1.6"/>
+<text x="115.0" y="506.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Area</text>
+<text x="115.0" y="523.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">authority</text>
+<rect x="45" y="549" width="1650" height="74" fill="#ffffff" fill-opacity="0.55" stroke="#d1d5db" stroke-width="1"/>
+<rect x="51" y="558" width="128" height="56" rx="8" fill="#E6F6F4" stroke="#0F766E" stroke-width="1.6"/>
+<text x="115.0" y="580.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Performing</text>
+<text x="115.0" y="597.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">authority</text>
+<rect x="200" y="111.0" width="112" height="62" rx="8" fill="#F2EEFD" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="256.0" y="136.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Work order</text>
+<text x="256.0" y="153.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">released</text>
+<rect x="324" y="185.0" width="112" height="62" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="380.0" y="210.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Create from</text>
+<text x="380.0" y="227.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">work order</text>
+<rect x="448" y="259.0" width="112" height="62" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="504.0" y="284.5" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Prepare</text>
+<text x="504.0" y="299.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">visit, risk, checklist</text>
+<rect x="572" y="333.0" width="112" height="62" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="628.0" y="358.5" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Authorise</text>
+<text x="628.0" y="373.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">high-hazard only</text>
+<rect x="696" y="407.0" width="112" height="62" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="752.0" y="432.5" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Isolate</text>
+<text x="752.0" y="447.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">approve, prove</text>
+<rect x="696" y="481.0" width="112" height="62" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="752.0" y="506.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Agree to</text>
+<text x="752.0" y="523.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">the work</text>
+<rect x="820" y="259.0" width="112" height="62" rx="8" fill="#DCE7FD" stroke="#1D4ED8" stroke-width="2.6"/>
+<text x="876.0" y="284.5" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Issue</text>
+<text x="876.0" y="299.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">gate: 10 checks</text>
+<rect x="944" y="555.0" width="112" height="62" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="1000.0" y="580.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Accept, brief</text>
+<text x="1000.0" y="597.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">the crew</text>
+<rect x="1192" y="555.0" width="112" height="62" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="1248.0" y="580.5" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Hand back</text>
+<text x="1248.0" y="595.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">work complete</text>
+<rect x="1316" y="259.0" width="112" height="62" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="1372.0" y="276.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Accept</text>
+<text x="1372.0" y="293.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">hand-back</text>
+<text x="1372.0" y="308.0" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">links released</text>
+<rect x="1440" y="407.0" width="112" height="62" rx="8" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="1496.0" y="424.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Remove</text>
+<text x="1496.0" y="441.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">points</text>
+<text x="1496.0" y="456.0" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">reinstate plant</text>
+<rect x="1564" y="481.0" width="112" height="62" rx="8" fill="#DCE7FD" stroke="#1D4ED8" stroke-width="2.6"/>
+<text x="1620.0" y="506.5" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Close</text>
+<text x="1620.0" y="521.5" text-anchor="middle" font-size="12" font-weight="400" fill="#374151">plant accepted</text>
+<polyline points="312,142.0 380,142.0 380,185.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="386" y="172.0" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">eligible</text>
+<polyline points="436,216.0 504,216.0 504,259.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="442" y="208.0" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">submit</text>
+<polyline points="560,290.0 628,290.0 628,333.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="636" y="336.0" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">if high-hazard</text>
+<polyline points="504,321.0 504,438.0 696,438.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="600" y="430.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">certificates needed</text>
+<polyline points="470,321.0 470,512.0 696,512.0" fill="none" stroke="#D97706" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#m-notify)"/>
+<text x="583" y="504.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#D97706">asked to agree</text>
+<polyline points="684,364.0 840,364.0 840,321.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="762" y="356.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">authorised</text>
+<polyline points="808,438.0 876,438.0 876,321.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="842" y="430.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">in force</text>
+<polyline points="808,512.0 912,512.0 912,321.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="860" y="504.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">agreed</text>
+<polyline points="932,290.0 1000,290.0 1000,555.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1006" y="364.0" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">issued</text>
+<polyline points="1056,586.0 1192,586.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1124" y="578.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">live · work done</text>
+<polyline points="1248,555.0 1248,290.0 1316,290.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1254" y="442.0" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">handed back</text>
+<polyline points="1372,321.0 1372,438.0 1440,438.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1378" y="368.0" text-anchor="start" font-size="11.5" font-weight="600" fill="#2563EB">last link released</text>
+<polyline points="1552,438.0 1620,438.0 1620,481.0" fill="none" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="1586" y="430.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2563EB">reinstated</text>
+<rect x="200" y="638" width="1476" height="62" rx="8" fill="#FEF4E6" stroke="#D97706" stroke-width="1.6"/>
+<text x="938.0" y="663.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Issue gate: site visit · linked certificates In force · clear gas test if needed · other open permits marked · area authority agreed</text>
+<text x="938.0" y="680.0" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">· high-hazard authorised · issuer isn't the performing authority · every signer authorised · checklist answered (6.1)</text>
+<rect x="45" y="722" width="1650" height="116" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text x="65" y="748" text-anchor="start" font-size="12" font-weight="700" fill="#111827">Legend</text>
+<rect x="65.0" y="763" width="38" height="22" rx="4" fill="#E6F6F4" stroke="#0F766E" stroke-width="1.6"/>
+<text x="119.0" y="778" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Role (lane)</text>
+<rect x="387.0" y="763" width="38" height="22" rx="4" fill="#F2EEFD" stroke="#7C3AED" stroke-width="1.6"/>
+<text x="441.0" y="778" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Outside system</text>
+<rect x="709.0" y="763" width="38" height="22" rx="4" fill="#EAF1FE" stroke="#2563EB" stroke-width="1.6"/>
+<text x="763.0" y="778" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Step</text>
+<rect x="1031.0" y="763" width="38" height="22" rx="4" fill="#DCE7FD" stroke="#1D4ED8" stroke-width="2.6"/>
+<text x="1085.0" y="778" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Gated step</text>
+<rect x="1353.0" y="763" width="38" height="22" rx="4" fill="#FEF4E6" stroke="#D97706" stroke-width="1.6"/>
+<text x="1407.0" y="778" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Rule</text>
+<line x1="65.0" y1="810" x2="109.0" y2="810" stroke="#2563EB" stroke-width="1.8" marker-end="url(#m-flow)"/>
+<text x="119.0" y="814" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Next step</text>
+<line x1="467.5" y1="810" x2="511.5" y2="810" stroke="#D97706" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#m-notify)"/>
+<text x="521.5" y="814" text-anchor="start" font-size="12" font-weight="400" fill="#374151">Asks or tells, in the app</text>
+</svg>
