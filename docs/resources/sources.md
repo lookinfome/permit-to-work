@@ -25,10 +25,12 @@ Every public source behind the app, with its link. The other pages refer to them
 | [S13](#s13) | W3C, *Web Content Accessibility Guidelines (WCAG) 2.2* | [Recommendation](https://www.w3.org/TR/WCAG22/) · [Understanding Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow) | Primary |
 | [S14](#s14) | NIST, *SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management* | [Page](https://pages.nist.gov/800-63-4/sp800-63b.html) · [Publication](https://csrc.nist.gov/pubs/sp/800/63/b/4/final) | Primary |
 | [S15](#s15) | US FDA, *21 CFR 11.200 Electronic signature components and controls* | [Page](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-11/subpart-C/section-11.200) · [Copy at Cornell Law School](https://www.law.cornell.edu/cfr/text/21/11.200) | Primary |
+| [S16](#s16) | OSHA, *OSHA Technical Manual, Section IV Chapter 2: Petroleum Refining Process* | [Page](https://www.osha.gov/otm/section-4-safety-hazards/chapter-2) | Primary |
 
 - **Primary** sources (regulators, standards bodies, vendor documentation) back the rules. **Secondary** ones (community posts, blogs) only support them.
 - S9 to S11 are US rules, used as a second reference with concrete numbers. They don't decide which country's law the demo site follows.
 - S14 and S15 are US documents on digital identity and electronic signatures, used as models for the signing PIN ([DEC-030](../decisions/decision-log.md#dec-030)). They don't apply to the demo site either.
+- S16 is background for the demo data: the demo refinery's areas and the hazards they bring ([DEC-035](../decisions/decision-log.md#dec-035)).
 
 ## Ground rules
 
@@ -221,6 +223,18 @@ Decided in [DEC-002](../decisions/decision-log.md#dec-002).
 | Used for | The model for one personal component at each signature inside a signed-in session: within one continuous session, the first signing uses every component, and later ones at least one that only the person can use ((a)(1)(i)). Treating sign-in as that first, full step is our design |
 | Type | Primary, US regulation for electronic records in FDA-regulated industries. A model only: it doesn't apply to the demo site |
 | Cited on | [Decision log](../decisions/decision-log.md#dec-030) (DEC-030) · FSD section 8 |
+| Link check | Opens, 19 Dec 2026 |
+
+### S16
+
+**OSHA, *OSHA Technical Manual, Section IV Chapter 2: Petroleum Refining Process***
+
+| | |
+|---|---|
+| Open | [Page](https://www.osha.gov/otm/section-4-safety-hazards/chapter-2) |
+| Used for | The demo refinery's areas: its process units (section IV: crude distillation, catalytic hydrotreating, sulfur recovery) and other operations (section V: relief and flare, electric power and substations, loading, tank storage). The hazards each unit brings, for the hazard library: for example, a release in a hydrotreater can expose people to hydrogen sulfide or hydrogen (section IV, catalytic hydrotreating) |
+| Type | Primary, US regulator's technical guidance for inspectors. Background only: the rules still come from S1, S2, S9 and S11 |
+| Cited on | [Decision log](../decisions/decision-log.md#dec-035) (DEC-035) · the seed data |
 | Link check | Opens, 19 Dec 2026 |
 
 ## Looked at and not used

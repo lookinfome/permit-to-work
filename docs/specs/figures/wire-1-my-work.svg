@@ -52,13 +52,13 @@
 <text x="242" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">ISO-0031</text>
 <text x="372" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Process</text>
 <text x="512" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Unit 2 · pump P-201</text>
-<text x="762" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Approved</text>
-<text x="892" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Start isolating</text>
+<text x="762" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Isolating</text>
+<text x="892" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Verify point 4</text>
 <text x="1132" y="346" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">today</text>
 <line x1="234" y1="386" x2="1214" y2="386" stroke="#E5E7EB" stroke-width="1.2"/>
 <text x="242" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">PTW-0131</text>
 <text x="372" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Cold work</text>
-<text x="512" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Tank farm · T-07</text>
+<text x="512" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Tank farm · TK-07</text>
 <text x="762" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Hand-back pending</text>
 <text x="892" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Accept the hand-back</text>
 <text x="1132" y="376" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">today</text>
@@ -100,7 +100,7 @@
 <text x="856" y="568" font-size="14" font-weight="700" fill="#1F2937" text-anchor="start">PTW-0139 authorised</text>
 <text x="856" y="588" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">by L. Novak · 10 min ago</text>
 <text x="856" y="626" font-size="14" font-weight="700" fill="#1F2937" text-anchor="start">ISO-0031 approved</text>
-<text x="856" y="646" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">by S. Adeyemi · 25 min ago</text>
+<text x="856" y="646" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">by K. Laine · 25 min ago</text>
 <text x="856" y="684" font-size="14" font-weight="700" fill="#1F2937" text-anchor="start">PTW-0128 expires in 1 h</text>
 <text x="856" y="704" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">reminder · 1 h ago</text>
 <text x="30" y="812" font-size="13" font-weight="700" fill="#2563EB" text-anchor="start">Narrow screen: the menu folds into a button; the panels stack; each table row becomes a card.</text>

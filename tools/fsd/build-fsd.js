@@ -19,7 +19,7 @@ const ROOT = path.join(__dirname, "..", "..");
 const OUT = process.argv[2] || path.join(ROOT, "docs", "specs");
 const FIGURES = path.join(ROOT, "docs", "specs", "figures");
 const AUTHOR = "Vivek Kumar"; // shown in "Prepared by", the change history and the file properties
-const VERSION = "0.5";
+const VERSION = "0.6";
 const DATE = "19 Dec 2026";
 const APP = "Permit-to-work";
 
@@ -136,7 +136,7 @@ function cover() {
       ["Version", VERSION],
       ["Status", "In review  (stages: Draft → In review → Approved)"],
       ["Date", DATE],
-      ["Based on", "BRD v1.1 (approved; v1.0 on 18 Dec 2026, v1.1 on 19 Dec 2026) and the decision log v0.9 (DEC-001 to DEC-033)"],
+      ["Based on", "BRD v1.2 (approved; v1.0 on 18 Dec 2026, v1.1 and v1.2 on 19 Dec 2026) and the decision log v1.0 (DEC-001 to DEC-037)"],
       ["Prepared by", AUTHOR],
       ["Owner", AUTHOR],
       ["Approved by", "[Name] · [Date]"],
@@ -147,7 +147,8 @@ function cover() {
       ["0.2", "18 Dec 2026", "Q-01 settled (DEC-029): a second isolating authority approves a scheme. Notes in 2.3 and 2.5 updated", AUTHOR],
       ["0.3", "18 Dec 2026", "Full draft for review: sections 1 and 3 to 9 and both appendices written; 50 functional requirements, four flows and four wireframes. The outline's five flows became four: extension and suspension share Figure 3. Q-02 and Q-03 carry suggestions", AUTHOR],
       ["0.4", "19 Dec 2026", "The owner's first review changes. Each signature asks for a 6-digit signing PIN, not the password (DEC-030): 2.4, 2.5, FR-10 and FR-41 changed; FR-51, FR-52, screen S-14, three messages and AC-22 added. On screens, isolation certificates are listed as Isolations, and “certificate” is never used alone (DEC-031): a note in 5.1, S-04, S-08, S-09, the wireframes, messages, notifications and checklist question A.1-6", AUTHOR],
-      ["0.5", DATE, "Q-02 and Q-03 settled as suggested: screens designed for 1280 CSS pixels and up, usable down to 320 (DEC-032), and WCAG 2.2 level AA (DEC-033). Sections 5.4, 8 and 10 updated", AUTHOR],
+      ["0.5", "19 Dec 2026", "Q-02 and Q-03 settled as suggested: screens designed for 1280 CSS pixels and up, usable down to 320 (DEC-032), and WCAG 2.2 level AA (DEC-033). Sections 5.4, 8 and 10 updated", AUTHOR],
+      ["0.6", DATE, "The demo data settled (DEC-035), with three decisions on the way. Work orders come in through the app's own work order API, loaded from a seed file (DEC-034): capability 3, FR-12, FR-13, FR-17, FR-18 and AC-03 reworded; FR-14 and AC-04 kept for later; Figure 1's first lane renamed. Isolation devices are records, with temporary points (DEC-036): FR-01, FR-33, S-12, the I6 message and AC-17. The clash check lists permits in the same area or sharing an isolation device (DEC-037): FR-26, check 4 and AC-09. Also: reason lists (FR-05, FR-49), reminders (FR-11, FR-48, section 7), time and data (section 8), authorisation dates (2.1, S-13), permit type settings in Appendix A, and wireframes 1 to 4 lined up with the demo story. Section 10 closes OQ-8", AUTHOR],
     ]),
     heading2("How to read the references"),
     para([{ text: "BR, RL", bold: true }, " point to the BRD's business requirements and rules, and ", { text: "FR", bold: true }, " to this document's functional requirements (section 3). ",
@@ -159,12 +160,12 @@ function cover() {
 
 const overview = [
   heading1("1  Overview"),
-  para("The app controls hazardous work at a made-up onshore refinery (DEC-011). A permit says who may do one job, where, when and with which precautions; an isolation certificate records the isolations that make the plant safe for it. Work orders come from a mock maintenance system, which stays their owner (DEC-004). The app lets a permit be issued only when its isolations are in force and the right people have signed, and it keeps an isolation in place until every permit it protects is done."),
-  para("This FSD follows BRD v1.0, approved on 18 Dec 2026, and covers phase 1: rows 1–9, 11 and 12 of the phase plan (DEC-019, DEC-023). It says what the app does and how people use it; how it is built is for the TSD. What is out of scope is in the BRD, section 3, and isn't repeated here. The app is designed for desktop first, with a layout that adapts to smaller screens (DEC-027)."),
+  para("The app controls hazardous work at a made-up onshore refinery (DEC-011). A permit says who may do one job, where, when and with which precautions; an isolation certificate records the isolations that make the plant safe for it. Work orders belong to a maintenance system, which stays their owner (DEC-004); in phase 1 they come in through the app's own work order API, and the demo loads them from a seed file (DEC-034). The app lets a permit be issued only when its isolations are in force and the right people have signed, and it keeps an isolation in place until every permit it protects is done."),
+  para("This FSD follows BRD v1.2, approved on 19 Dec 2026, and covers phase 1: rows 1–9, 11 and 12 of the phase plan (DEC-019, DEC-023). It says what the app does and how people use it; how it is built is for the TSD. What is out of scope is in the BRD, section 3, and isn't repeated here. The app is designed for desktop first, with a layout that adapts to smaller screens (DEC-027)."),
   table([600, 2600, 4426, 1400], ["#", "Phase 1 capability", "What people get", "FRs"], [
-    ["1", "Setup data", "Sites, equipment, permit types, checklists and hazards kept current by the admin", "FR-01 to FR-06"],
+    ["1", "Setup data", "Sites, equipment and isolation devices, permit types, checklists and hazards kept current by the admin", "FR-01 to FR-06"],
     ["2", "Users and authorisations", "Only authorised people sign, within their scope and dates, each with their own PIN", "FR-07 to FR-11, FR-51, FR-52"],
-    ["3", "Work order sync", "Planned work arrives once and stays in step", "FR-12 to FR-18"],
+    ["3", "Work orders", "Planned work comes in through the app's work order API and stays read-only; a maintenance system connects later", "FR-12 to FR-18"],
     ["4", "Permit lifecycle", "From request to close, with risk scored per hazard", "FR-19 to FR-30"],
     ["5", "Isolation certificates", "Isolations planned, applied, proved and removed point by point", "FR-31 to FR-36"],
     ["6", "Links and gates", "Permits and isolations hold each other", "FR-37 to FR-40"],
@@ -190,10 +191,10 @@ const roles = [
     ["Isolating authority (IsoA)", "Yes", "A site and isolation disciplines: electrical, mechanical, process", "A date", "S1 Table 1; S9 (e)(3)"],
     ["Revert role (Rev)", "Yes", "A site", "A date", "DEC-008"],
     ["Admin", "Yes", "The whole app", "No end date", "Our design"],
-    ["Permit user", "No: named on the permit and briefed by the performing authority", "Not authorised in the app", "None", "S1 §40; DEC-020"],
+    ["Permit user", "No: kept as a person who doesn't sign in, named on the permit and briefed by the performing authority", "Not authorised in the app", "None", "S1 §40; DEC-020"],
     ["Site checker", "No: joins when gas test records are built (capability 20)", "Not in v1", "None", "S1 Table 1; DEC-020"],
   ], { boldFirst: true, size: 18 }),
-  note("An authorisation is a role, its scope and a valid-until date, recorded by the admin with the training and the date the person was assessed (DEC-025; S1 §46)."),
+  note("An authorisation is a role, its scope and a valid-until date, recorded by the admin with the training and the date the person was assessed (DEC-025; S1 §46). The form suggests a valid-until date 12 months after the date assessed, which the admin can change (DEC-035)."),
 
   heading2("2.2  What each role can do on a permit"),
   para([{ text: "✓", bold: true }, " allowed  ·  ", { text: "—", bold: true }, " not allowed  ·  a number points to a note under the table. The columns use the short names from 2.1."]),
@@ -239,7 +240,7 @@ const roles = [
 
   heading2("2.4  Setup and authorisations"),
   table([4826, 1400, 2800], ["Action", "Admin", "Everyone else"], [
-    ["Keep setup data current: sites, locations, equipment, permit types, checklists, disciplines, hazards (BR-13)", Y, N],
+    ["Keep setup data current: sites, locations, equipment, isolation devices, permit types, checklists, disciplines, hazards, reasons (BR-13)", Y, N],
     ["Record, renew and withdraw authorisations, with the evidence (DEC-025)", "✓ 11", N],
     ["Set who is told about each change (N2)", Y, N],
     ["Force a new signing PIN, for example when one may be known to someone else (FR-52)", Y, "Their own PIN only"],
@@ -257,15 +258,15 @@ const roles = [
 
 const requirements = [
   heading1("3  Functional requirements"),
-  para("One behaviour per line. From names the BRD requirement or rule each FR serves, and the decision or source behind it. Must is tested in section 9; Should is built if time allows (our design). BR-15 (clash check) and BR-16 (email) are Won't for v1, so no FR covers them."),
+  para("One behaviour per line. From names the BRD requirement or rule each FR serves, and the decision or source behind it. Must is tested in section 9; Should is built if time allows (our design); Later keeps its number for a later phase (DEC-034). BR-15 (clash check) and BR-16 (email) are Won't for v1, so no FR covers them."),
 
   heading2("3.1  Setup data"),
   frs([
-    ["FR-01", "The admin keeps sites, areas (each with its area authority), functional locations and equipment as a tree. A permit names one site and one location", "BR-13; S4, S5; S1 §35", "Must"],
-    ["FR-02", "The admin keeps permit types: name, colour, high-hazard or not, the certificate disciplines it needs, its checklist, whether it needs a gas test and how long a test stays valid, its maximum total time, and how early reminders go. v1 has four types", "BR-13; RL-05, RL-06; DEC-021 to DEC-023", "Must"],
+    ["FR-01", "The admin keeps sites, areas (each with its area authority), functional locations and equipment as a tree, and the isolation devices (valves, drains, vents, breakers) under the equipment each one isolates, with its discipline. A permit names one site and one location", "BR-13; S4, S5; S1 §35; DEC-036", "Must"],
+    ["FR-02", "The admin keeps permit types: name, colour, high-hazard or not, the certificate disciplines it needs, its checklist, whether it needs a gas test and how long a test stays valid, its maximum total time, and how early reminders go. v1 has four types; the demo's settings are in Appendix A", "BR-13; RL-05, RL-06; DEC-021 to DEC-023, DEC-035", "Must"],
     ["FR-03", "The admin keeps a Yes / No / NA checklist for each permit type (Appendix A). A permit keeps the questions it was answered against, even if the template changes later (our design)", "BR-13; S1 App 4", "Must"],
     ["FR-04", "The admin keeps a hazard library: each hazard with its usual controls, each control tagged with its level in the hierarchy, and usual scores before and after the controls", "BR-03, BR-13; DEC-026; S6", "Must"],
-    ["FR-05", "The admin keeps the isolation disciplines, the reason lists (suspend, reject, withdraw, revert, permit from scratch) and the notification rules", "BR-13; N2", "Must"],
+    ["FR-05", "The admin keeps the isolation disciplines, the reason lists (suspend, reject, withdraw, revert, permit from scratch) and the notification rules. Each reason list ends with “Other”, which needs a note. The app also has reasons of its own, such as “Expired without extension”, that people can't pick", "BR-13; N2; DEC-035", "Must"],
     ["FR-06", "A ready check per site shows what is missing before go-live: an area authority, a checklist for each permit type, an issuing authority with a valid authorisation, the first work order load", "BR-13; our design", "Should"],
   ]),
 
@@ -275,21 +276,21 @@ const requirements = [
     ["FR-08", "A renewal is a new record. An early withdrawal needs a reason. Every record stays in the history", "BR-04, BR-12; RL-15; S1 §38, §44", "Must"],
     ["FR-09", "An admin can't record, renew or withdraw their own authorisation", "RL-15", "Must"],
     ["FR-10", "At every signature the app checks the signer's authorisation (role, scope, date) and separation (2.5), and asks for the signer's signing PIN (FR-51). An expired or withdrawn authorisation blocks new signatures only", "BR-04; RL-04, RL-15; S1 §51; DEC-030", "Must"],
-    ["FR-11", "The holder and the admin are reminded a set time before an authorisation expires", "BR-11; DEC-025", "Must"],
+    ["FR-11", "The holder and the admin are reminded 30 days before an authorisation expires", "BR-11; DEC-025, DEC-035", "Must"],
     ["FR-51", "After their first sign-in and before their first signature, each person sets a 6-digit signing PIN (S-14). A PIN of one repeated digit, a run such as 123456 or 654321, or one on the list of common PINs is refused. Changing it needs a fresh sign-in with the password. No one, the admin included, can see or set someone else's PIN", "BR-04; DEC-030; S14 §3.2.10", "Must"],
     ["FR-52", "Five wrong PINs in a row lock signing for that person, and nothing is signed. The person unlocks it by signing in again with the password and setting a new PIN. The admin can force a new PIN. Each lock, change and forced reset is kept in the history", "BR-04, BR-12; DEC-030; S14 §3.2.10", "Must"],
   ]),
   note("FR-51 and FR-52 came with v0.4, so they are numbered after FR-50."),
 
-  heading2("3.3  Work order sync"),
+  heading2("3.3  Work orders"),
   frs([
-    ["FR-12", "The app loads every work order once from the mock maintenance system, then takes its events as they come: created, released, changed, completed, cancelled", "BR-02; DEC-004", "Must"],
-    ["FR-13", "Each update carries a version number. An older version, or the same update twice, has no effect", "BR-02; W5", "Must"],
-    ["FR-14", "A daily check compares both sides and fixes what a missed event left behind. Each fix is recorded", "BR-02; W6", "Must"],
+    ["FR-12", "Work orders come into the app through its own work order API: each is created, then updated as it is released, changed, completed or cancelled. The demo loads them from a seed file through the same API. A maintenance system connects later, through integration middleware", "BR-02; DEC-004, DEC-034", "Must"],
+    ["FR-13", "Each update through the API carries a version number. An older version, or the same update twice, has no effect", "BR-02; W5", "Must"],
+    ["FR-14", "A daily check compares the app with the maintenance system and fixes what a missed event left behind. Each fix is recorded. Comes with the integration, when a maintenance system is connected", "BR-02; W6; DEC-034", "Later"],
     ["FR-15", "A work order copy is read-only in the app", "BR-02; W1", "Must"],
     ["FR-16", "Only a released work order that isn't completed, closed or cancelled can start a permit. One work order can start several permits", "BR-01; RL-01, RL-02", "Must"],
-    ["FR-17", "When a work order changes at source after its permit is issued, the permit is flagged “work order changed” for the issuing authority. The permit's own fields don't change", "BR-02; W4; DEC-006; S1 §51", "Must"],
-    ["FR-18", "When a work order is cancelled at source, a Draft permit from it can't be submitted. A permit further on isn't changed: the issuing and area authorities are told, to reject, suspend or hand it back", "RL-08; W3", "Must"],
+    ["FR-17", "When an update through the API changes a work order after its permit is issued, the permit is flagged “work order changed” for the issuing authority. The permit's own fields don't change", "BR-02; W4; DEC-006; S1 §51", "Must"],
+    ["FR-18", "When an update through the API cancels a work order, a Draft permit from it can't be submitted. A permit further on isn't changed: the issuing and area authorities are told, to reject, suspend or hand it back", "RL-08; W3", "Must"],
   ]),
 
   heading2("3.4  Permit lifecycle"),
@@ -301,7 +302,7 @@ const requirements = [
     ["FR-23", "Each permit move (P1 to P14) is allowed only from its own status, and only to the roles in 2.2", "BR-12; S1 Fig 1", "Must"],
     ["FR-24", "Issue is refused until every check of the issue gate passes. The issue step shows each check, passed or not, and what is missing (6.1)", "BR-06, BR-17, BR-18", "Must"],
     ["FR-25", "Where the permit type needs one, the issuing authority records the gas test on the permit: time, result (clear or not clear) and who tested", "BR-17; DEC-022", "Must"],
-    ["FR-26", "At issue, the app lists every other open permit at the same location. The issuer marks each “no clash” or “cross-referenced”, with a note; a cross-reference shows on both permits", "BR-18; DEC-022", "Must"],
+    ["FR-26", "At issue, the app lists every other open permit in the same area, and every permit whose linked certificate uses one of the same isolation devices. The issuer marks each “no clash” or “cross-referenced”, with a note; a cross-reference shows on both permits", "BR-18; DEC-022, DEC-037", "Must"],
     ["FR-27", "Acceptance records that the performing authority has briefed the permit users", "P5; S1 §40", "Must"],
     ["FR-28", "Suspend records the reason and the condition the plant is left in. A suspended permit keeps its links, so its isolations stay. Revalidation needs a site check and every linked certificate In force", "BR-09; P7, P8; I2; S1 §19–20", "Must"],
     ["FR-29", "Hand back, accept hand-back and close (P10 to P12). Accepting the hand-back releases the permit's links; closing needs the close gate (I7)", "BR-08; S1 §24, §37", "Must"],
@@ -312,7 +313,7 @@ const requirements = [
   frs([
     ["FR-31", "The isolating authority writes a certificate for one discipline: its points, each on one piece of equipment, the method, the order to apply them and the removal plan", "BR-07; S2 §75–77", "Must"],
     ["FR-32", "Certificate moves C1 to C3, C8 to C11 and C13 follow 2.3. A second isolating authority approves the scheme", "BR-07; DEC-029", "Must"],
-    ["FR-33", "Each point goes Planned → Applied (lock or tag number, by whom) → Verified (by whom, how) → Removed. Prove (C3) needs every point Verified", "BR-07; S9 (d)(4), (d)(6)", "Must"],
+    ["FR-33", "Each point is an isolation device from setup, or a temporary point (a spade or blind for one job), typed in, tied to a piece of equipment and marked “not in register”. Each point goes Planned → Applied (lock or tag number, by whom) → Verified (by whom, how) → Removed. Prove (C3) needs every point Verified", "BR-07; S9 (d)(4), (d)(6); DEC-036", "Must"],
     ["FR-34", "Points come off in the planned order, by the person who applied them, or under the controlled procedure with a reason", "RL-10; S2 §184; S9 (e)(3)", "Must"],
     ["FR-35", "A leak found while points come off puts the certificate on hold. No point can be removed until the safe method is recorded and the hold is cleared", "RL-11; DEC-018; S2 §186", "Must"],
     ["FR-36", "A certificate can be cancelled only before any point is applied", "RL-09; DEC-015", "Must"],
@@ -343,8 +344,8 @@ const requirements = [
     ["FR-45", "A permit of a high-hazard type needs the permit authoriser's sign-off (P3) before issue, by someone other than the issuing authority who prepared it", "BR-05; RL-05; DEC-017", "Must"],
     ["FR-46", "A Live permit is extended only before it expires: a site check, linked certificates In force, a gas test in date if the type needs one, and a new expiry later than the current one, within the type's maximum time from issue", "BR-14; RL-14; DEC-023", "Must"],
     ["FR-47", "At a shift change, the incoming issuing or performing authority signs to take the permit on. A new performing authority records the crew briefing", "BR-14; DEC-023; S1 §23", "Must"],
-    ["FR-48", "Both authorities are reminded a set time before a permit expires", "BR-11; DEC-023", "Must"],
-    ["FR-49", "A Live permit that reaches its expiry without an extension is suspended by the app, and the issuing and performing authorities are told", "BR-10; DEC-016", "Must"],
+    ["FR-48", "Both authorities are reminded before a permit expires, by the permit type's reminder time (Appendix A)", "BR-11; DEC-023, DEC-035", "Must"],
+    ["FR-49", "A Live permit that reaches its expiry without an extension is suspended by the app, with the reason “Expired without extension”, and the issuing and performing authorities are told", "BR-10; DEC-016, DEC-035", "Must"],
     ["FR-50", "Acceptance is refused after expiry. Revalidation needs an expiry in the future, set again by the issuer within the maximum time if the old one has passed", "BR-10, BR-14; DEC-023", "Must"],
   ]),
 ];
@@ -352,7 +353,7 @@ const requirements = [
 const flowsLandscape = [
   heading1("4  User flows"),
   para("Four flows: the main path (Figure 1), an isolation certificate (Figure 2), what can happen while a permit is Live (Figure 3) and a revert (Figure 4). In Figure 1 a permit from scratch starts at the originator, with a reason; a permit that isn't high-hazard goes from Prepared straight to issue; and close needs each linked certificate reinstated, or still held by another permit (I7).", { size: 20 }),
-  picture("fig-1-work-order-to-close", 880, "Figure 1", "Swimlanes for the maintenance system and six roles, from a released work order to a closed permit, with the issue step waiting for authorisation, isolation and the area authority"),
+  picture("fig-1-work-order-to-close", 880, "Figure 1", "Swimlanes for work orders and six roles, from a released work order to a closed permit, with the issue step waiting for authorisation, isolation and the area authority"),
   caption("Figure 1 · From work order to closed permit"),
 ];
 
@@ -363,7 +364,7 @@ const flowsPortrait = [
   bullet("Release waits until no permit holds the certificate (I5). Reinstate needs every point removed in the planned order, and shared points checked (I6)."),
   picture("fig-3-while-live", 600, "Figure 3", "A Live permit with extend or hand over above it, suspend by a person or by the app at expiry, revalidate, cancel and hand back"),
   caption("Figure 3 · While a permit is Live: extend, hand over, suspend"),
-  bullet("Reminders go out a set time before expiry (section 7). The values come with the demo data (OQ-8)."),
+  bullet("Reminders go out before expiry, by the permit type's reminder time: 1 h for every type in the demo (Appendix A; DEC-035)."),
   bullet("After a changed isolation plan, revalidation records the reassessment, and a high-hazard permit needs the permit authoriser again (DEC-024)."),
   picture("fig-4-revert", 600, "Figure 4", "The revert role opens a record; if one step back is allowed, a reason and the signing PIN move it back, later signatures are voided and their signers told; otherwise it is refused"),
   caption("Figure 4 · Revert one step"),
@@ -386,7 +387,7 @@ const screens = [
     ["S-09", "Isolation certificate", "One isolation certificate: its isolation points, who did what, permits that hold it, my next step", "Everyone at the site", "Figure 8"],
     ["S-10", "Work orders", "Read-only copies, whether each can start a permit, and the changed flag", "Originator, issuing authority", "5.3"],
     ["S-11", "Notifications", "All my notifications, newest first", "Everyone", "—"],
-    ["S-12", "Setup", "Sites, locations, equipment, permit types, checklists, hazards, disciplines, reasons, notification rules, ready check", "Admin", "5.3"],
+    ["S-12", "Setup", "Sites, locations, equipment, isolation devices, permit types, checklists, hazards, disciplines, reasons, notification rules, ready check", "Admin", "5.3"],
     ["S-13", "Users and authorisations", "People, roles, scopes, dates and evidence", "Admin", "5.3"],
     ["S-14", "My signing PIN", "Set or change my PIN, from the person menu in the top bar", "Everyone who signs", "5.3"],
     ["—", "Revert", "A box on S-04 and S-09: the one step back allowed, a reason, the signing PIN", "Revert role", "Figure 4"],
@@ -410,8 +411,10 @@ const screens = [
     ["S-07 Extend or hand over", "New expiry · site checked · gas test, if the type needs one · incoming issuing or performing authority · crew briefing, for a new performing authority · signing PIN", "FR-46, FR-47; 6.3"],
     ["S-03, S-08 lists", "Number · type or discipline · location · status · expiry · people · filters: site, location, type, status, “mine”", "Only sites the person is authorised for (our design)"],
     ["S-10 Work orders", "Order number · status · description · planner group · functional location · equipment · version · last update · changed at source · permits from it", "Read-only (FR-15); S7, S8 for the status words"],
-    ["S-12 Permit type", "Name · colour · high-hazard · disciplines needed · checklist · gas test needed · gas test valid for · maximum total time · reminder before expiry", "Values for the demo come with OQ-8"],
-    ["S-13 Authorisation", "Person · role · site · permit types or disciplines · valid until · training · date assessed · status (valid, expired, withdrawn with reason)", "FR-07 to FR-09"],
+    ["S-12 Permit type", "Name · colour · high-hazard · disciplines needed · checklist · gas test needed · gas test valid for · maximum total time · reminder before expiry", "The demo's settings are in Appendix A (DEC-035)"],
+    ["S-12 Isolation device", "Tag · the equipment it isolates · functional location · discipline · kind (valve, drain, vent, breaker) · description", "A point picks one; a temporary point is typed and marked “not in register” (FR-33; DEC-036)"],
+    ["S-12 Reason", "List · text · needs a note · system only", "“Other” needs a note; system-only reasons can't be picked (FR-05)"],
+    ["S-13 Authorisation", "Person · role · site · permit types or disciplines · valid until · training · date assessed · status (valid, expired, withdrawn with reason)", "FR-07 to FR-09. Valid until is suggested as 12 months after the date assessed (DEC-035)"],
     ["S-14 My signing PIN", "New PIN · the same again, both masked · to change it, a fresh sign-in with the password first", "6 digits, weak ones refused (FR-51); locked after five wrong (FR-52)"],
   ], { boldFirst: true, size: 18 }),
 
@@ -430,7 +433,7 @@ const validations = [
     ["1", "Site visit recorded", "“Record the site visit before issue.”", "S1 §25, §51"],
     ["2", "Every linked isolation certificate In force, and the type's required disciplines linked", "“ISO-0031 is Approved, not In force.” · “Breaking containment needs a process isolation certificate. Link one.”", "I1; RL-06"],
     ["3", "Clear gas test inside the type's window, if needed", "“This permit type needs a clear gas test from the last 2 h. Record one.”", "DEC-022"],
-    ["4", "Other open permits at the location marked", "“Mark each other open permit at this location: 1 of 2 marked.”", "DEC-022; S1 §22"],
+    ["4", "Other open permits in the area, or sharing an isolation device, marked", "“Mark each other open permit listed here: 1 of 4 marked.”", "DEC-022, DEC-037; S1 §22"],
     ["5", "Area authority agreed", "“The area authority hasn't agreed yet.”", "S1 §37"],
     ["6", "High-hazard: authorised", "“Hot work needs the permit authoriser's sign-off first.”", "S1 §26"],
     ["7", "Issuer isn't the performing authority", "“You are the performing authority on this permit, so you can't issue it.”", "RL-04; S1 §26"],
@@ -444,7 +447,7 @@ const validations = [
   table([700, 3800, 4526], ["#", "Rule", "Message when it applies"], [
     ["I2", "Revalidate needs every linked certificate In force", "“ISO-0031 is Isolating. Revalidate when it is In force again.”"],
     ["I5", "Release needs no active link", "“PTW-0142 still holds this isolation certificate. Release it after the permit is handed back.”"],
-    ["I6", "Reinstate needs every point removed in the planned order, and shared points checked", "“Point 3 is still applied.” · “Remove point 2 first: the removal plan sets the order.”"],
+    ["I6", "Reinstate needs every point removed in the planned order, and shared points checked", "“Point 3 is still applied.” · “Remove point 2 first: the removal plan sets the order.” · “Point 4 is a temporary point, not in register: check other permits for it yourself.” (DEC-036)"],
     ["I7", "Close a permit only when each linked certificate is Reinstated, or held by another permit", "“ISO-0031 is De-isolating. Close after it is reinstated.”"],
     ["I8, I9", "A certificate added, removed or changed follows DEC-024", "“PTW-0128 is Live. Its issuing authority must suspend it before this change.”"],
     ["I11", "Cancel a certificate only before any point is applied", "“Point 1 is applied. This isolation certificate can now only be released and de-isolated.”"],
@@ -461,7 +464,7 @@ const validations = [
     ["Extend only before expiry, to a later time, within the maximum (DEC-023)", "“The new expiry must be later than 16:00.” · “Hot work allows 12 h from issue, until 19 Dec 20:00. For more time, hand back and prepare a new permit.”"],
     ["No acceptance after expiry", "“This permit expired before it was accepted. The issuer can withdraw it, or it can be reverted and issued again.”"],
     ["Revalidate needs a future expiry", "“The expiry has passed. Set a new one, within 19 Dec 20:00.”"],
-    ["Only an eligible work order starts a permit (RL-01)", "“Work order 40017321 is technically complete, so it can't start a permit.”"],
+    ["Only an eligible work order starts a permit (RL-01)", "“Work order 40017325 is technically complete, so it can't start a permit.”"],
     ["Cancelled at source (RL-08)", "“Work order 40017321 was cancelled at source. This draft can't be submitted.”"],
     ["From scratch (RL-03)", "“A permit without a work order needs a reason.”"],
   ], { size: 18 }),
@@ -516,7 +519,7 @@ const notifications = [
     ["Permit near its expiry", "Issuing and performing authorities (DEC-023)"],
     ["Authorisation near its expiry", "The holder, the admin (DEC-025)"],
   ], { size: 18 }),
-  note("How long before expiry each reminder goes is set per permit type and for authorisations, with the demo data (OQ-8)."),
+  note("Reminders go before a permit's expiry by its type's reminder time (1 h for every type in the demo; Appendix A), and 30 days before an authorisation ends. The daily run that sends the authorisation reminders is at 02:00 site time (DEC-035)."),
 ];
 
 const nonFunctional = [
@@ -526,30 +529,30 @@ const nonFunctional = [
     ["Signatures", "Each signature asks for the person's own 6-digit signing PIN, inside a signed-in session; the password is used only to sign in. Five wrong PINs in a row lock signing until the person signs in again and sets a new PIN. No one can read a stored PIN. A permit can't be issued without a recorded site visit", "S1 §51; DEC-030; S14, S15"],
     ["Record", "The history is only added to: nothing is edited or deleted, and a correction is a new entry with who, when and why", "BR-12; goal G-04"],
     ["Changes after issue", "An issued permit never changes silently: a change is flagged and the people on it are told", "S1 §51; W4"],
-    ["Time", "One clock per site, in the site's time zone. Expiry is checked at least once a minute (our design)", "DEC-016"],
+    ["Time", "One clock per site, in the site's time zone; both demo sites use Asia/Kolkata (IST). Times are stored in UTC and shown in the site's time, with the zone on record pages and in the history. Expiry is checked at least once a minute, and the daily run is at 02:00 site time (our design)", "DEC-016, DEC-035"],
     ["Screens", "Designed for 1280 CSS pixels wide and up, and usable down to 320, the width WCAG 2.2 uses for reflow: the same as 1280 zoomed to 400%", "DEC-027, DEC-032; S13 1.4.10"],
     ["Accessibility", "WCAG 2.2 level AA, the current W3C Recommendation; WCAG 3.0 is still a draft. Colour is never the only signal: permit types and statuses also show their names", "DEC-033; S13 1.4.1"],
     ["Browsers", "Current versions of Chrome, Edge, Firefox and Safari", "Our design"],
     ["Speed", "With the demo data, a screen opens in about 2 seconds or less (a demo target, our estimate)", "Our design"],
     ["Availability", "A demonstration: no uptime target. No fallback for downtime in v1; the site keeps paper until a later phase (capability 28)", "BRD section 7; S1 §51"],
     ["Printing", "No printed copy in v1 (capability 19). The guidance expects paper copies at the job site, so this is a known gap for a real site", "S1 §51"],
-    ["Data", "Made-up company, site and people only", "DEC-011"],
+    ["Data", "Made-up company, site and people only. The seed data holds no password or PIN: each person sets their PIN at their first signature", "DEC-011, DEC-035"],
   ], { boldFirst: true, size: 18 }),
 ];
 
 const acceptance = [
   heading1("9  Acceptance criteria"),
-  para("Each criterion is a test run on the demo refinery's data (OQ-8); together they cover every Must FR. With no live site to measure, they also prove the BRD's goals (DEC-020): G-01 by AC-05 to AC-15, G-02 by AC-16 to AC-18, G-03 by AC-09 and AC-20, G-04 by AC-19, AC-20 and AC-22, G-05 by AC-01 to AC-04."),
+  para("Each criterion is a test run on the demo data (DEC-035); together they cover every Must FR. AC-04 waits for FR-14, later (DEC-034). With no live site to measure, they also prove the BRD's goals (DEC-020): G-01 by AC-05 to AC-15, G-02 by AC-16 to AC-18, G-03 by AC-09 and AC-20, G-04 by AC-19, AC-20 and AC-22, G-05 by AC-01 to AC-03."),
   table([800, 6626, 1600], ["#", "Given · when · then", "FRs"], [
     ["AC-01", "Given a released work order, when the originator starts a permit from it, then the job, location and equipment are pre-filled and editable, the permit names its people, and the work order copy can't be edited", "FR-15, FR-16, FR-19, FR-20"],
     ["AC-02", "Given a technically complete work order, when the originator starts a permit from it, then it is refused with the reason. A permit from scratch is refused without a reason", "FR-16, FR-19"],
-    ["AC-03", "Given an issued permit, when a change event for its work order arrives twice and then an older version arrives, then the permit is flagged once, its fields don't change, and the older version has no effect", "FR-12, FR-13, FR-17"],
-    ["AC-04", "Given a cancel event that never arrived, when the daily check runs, then the copy shows cancelled, the fix is recorded, the Draft permit from it can't be submitted, and the authorities of an issued one are told", "FR-14, FR-18"],
+    ["AC-03", "Given an issued permit, when the same change to its work order arrives twice through the API and then an older version arrives, then the permit is flagged once, its fields don't change, and the older version has no effect", "FR-12, FR-13, FR-17"],
+    ["AC-04", "Later, with FR-14 (DEC-034). Given a cancel event that never arrived, when the daily check runs, then the copy shows cancelled, the fix is recorded, the Draft permit from it can't be submitted, and the authorities of an issued one are told", "FR-14, FR-18"],
     ["AC-05", "Given a hazard still scored 4 × 3 after its controls, when the issuing authority prepares, then it is refused. With 3 × 2 remaining it needs an ALARP note", "FR-21, FR-22"],
     ["AC-06", "Given a hot work permit prepared by R. Mehta, when R. Mehta tries to authorise it, then it is refused; another permit authoriser can, with their signing PIN", "FR-10, FR-23, FR-45"],
     ["AC-07", "Given a breaking containment permit whose process certificate is Approved, when the issuer opens the issue step, then check 2 fails and Issue stays off. Once the certificate is In force and the other checks pass, it issues", "FR-24, FR-38, FR-39"],
     ["AC-08", "Given a type that needs a gas test, when no clear test is inside the window, then issue is refused; after a clear test is recorded with its time and tester, the check passes", "FR-25"],
-    ["AC-09", "Given another open permit at the same location, when it is unmarked, then issue is refused; marked “cross-referenced” with a note, the cross-reference shows on both permits", "FR-26"],
+    ["AC-09", "Given another open permit in the same area, and one in another area whose certificate uses one of the same isolation devices, when either is unmarked, then issue is refused; marked “cross-referenced” with a note, the cross-reference shows on both permits", "FR-26"],
     ["AC-10", "Given an issuer whose hot work authorisation expired yesterday, when they try to sign, then it is refused, but a permit they signed before stays valid. The holder and the admin had a reminder before the date", "FR-07, FR-10, FR-11"],
     ["AC-11", "Given an admin, when they try to record their own authorisation, then it is refused. A renewal for someone else is a new record, and the old one stays in the history", "FR-08, FR-09"],
     ["AC-12", "Given an issued permit, when the performing authority accepts and records the briefing, then it is Live. After its expiry, acceptance is refused", "FR-27, FR-50"],
@@ -557,7 +560,7 @@ const acceptance = [
     ["AC-14", "Given a Live permit, when it is extended before expiry within the maximum, then the new expiry stands; past the maximum it is refused. At a shift change, the incoming authorities sign and the briefing is recorded", "FR-46, FR-47"],
     ["AC-15", "Given a Suspended permit, when the issuer revalidates while its certificate is Isolating, then it is refused; once it is In force, with a future expiry, the permit is Live again and its links never left", "FR-28, FR-50"],
     ["AC-16", "Given a certificate linked to a Live permit and an Issued high-hazard one, when a re-prove is asked, then it waits until the Live permit is suspended, and the Issued one goes back to Authorised. A scheme change sends an Authorised permit back to Prepared", "FR-38, FR-40"],
-    ["AC-17", "Given a scheme written by S. Adeyemi, when S. Adeyemi tries to approve it, then it is refused. Prove is refused until every point is verified, and cancel is refused once a point is applied", "FR-31, FR-32, FR-33, FR-36"],
+    ["AC-17", "Given a scheme written by S. Adeyemi, when S. Adeyemi tries to approve it, then it is refused. Prove is refused until every point is verified, and cancel is refused once a point is applied. A temporary point shows “not in register”", "FR-31, FR-32, FR-33, FR-36"],
     ["AC-18", "Given two permits holding one certificate, when the first is handed back, then release is still refused; the first closes while the second holds it. Once the second is handed back, points come off in order, a leak puts the certificate on hold, and the second closes after reinstatement", "FR-29, FR-34, FR-35, FR-37, FR-38"],
     ["AC-19", "Given an Issued permit, when the revert role moves it back to Authorised with a reason and the signing PIN, then the issuer's signature is void but kept, and the issuer is told. A revert from Live is refused", "FR-41, FR-42"],
     ["AC-20", "Given the runs above, then every move happened only from its own status, each is in the history with who, when and why, and each role set for it was told in the app, with the notification opening its record", "FR-23, FR-30, FR-43, FR-44"],
@@ -572,12 +575,23 @@ const questions = [
     ["Q-01", "Can the isolating authority who wrote a scheme also approve it (C1), or must a second person of the discipline approve it? Settled: a second person approves it (DEC-029)", AUTHOR, "Closed, 18 Dec 2026"],
     ["Q-02", "What is the smallest screen width supported (DEC-027)? Settled: designed for 1280 CSS pixels and up, usable down to 320, the width WCAG 2.2 uses for reflow (DEC-032)", AUTHOR, "Closed, 19 Dec 2026"],
     ["Q-03", "Which accessibility level does v1 aim for? Settled: WCAG 2.2 level AA (DEC-033)", AUTHOR, "Closed, 19 Dec 2026"],
-    ["OQ-8", "The demo data, including each permit type's gas test window, maximum time and reminder times (DEC-022, DEC-023). Tracked in the open questions page", AUTHOR, "Open, by 28 Dec"],
+    ["OQ-8", "The demo data, including each permit type's gas test window, maximum time and reminder times (DEC-022, DEC-023). Settled: two made-up sites, 15 people, 8 work orders and records already under way, in one seed data set; the permit type settings are in Appendix A (DEC-035)", AUTHOR, "Closed, 19 Dec 2026"],
   ], { boldFirst: true }),
 ];
 
 const appendices = [
-  heading1("Appendix A  Checklists by permit type"),
+  heading1("Appendix A  Permit types: settings and checklists"),
+  para("The settings for each permit type in the demo (FR-02; DEC-035). High-hazard and disciplines come from DEC-021 and FR-39, and the colours from HSG250 Table 2 (S1 §50), which names no colour for electrical work, so it stays white. The gas test time, maximum time and reminder are our design: the guidance asks for a clear time limit but gives no number (S1 App 3 Q23). A gas test counts for issue, extension or revalidation only if it was recorded within its time."),
+  table([2626, 1600, 1600, 1600, 1600], ["Setting", "Cold work", "Hot work", "Breaking containment", "Electrical work"], [
+    ["High-hazard", "No", "Yes", "Yes", "No"],
+    ["Isolation discipline needed", "—", "—", "Process", "Electrical"],
+    ["Colour", "Blue", "Red", "Black edge", "White"],
+    ["Gas test needed", "No", "Yes", "Yes", "No"],
+    ["A gas test counts for", "—", "2 h", "2 h", "—"],
+    ["Maximum total time from issue", "24 h", "12 h", "12 h", "24 h"],
+    ["Reminder before expiry", "1 h", "1 h", "1 h", "1 h"],
+    ["Checklist", "A.1 and A.5", "A.1 and A.2", "A.1 and A.3", "A.1 and A.4"],
+  ], { boldFirst: true, size: 18 }),
   para("Each question is answered Yes, No or NA, and a No needs a note (6.1, check 10). Neither guide gives a checklist per permit type: HSG250 Appendix 4 is for monitoring permits in use, and HSG253 Appendix 3 for checking isolations. So the questions every type asks adapt HSG250 Appendix 4 to preparing a permit, and each type adds its own from the sources named. The wording is ours."),
   heading2("A.1  Every permit type"),
   table([600, 6426, 2000], ["#", "Question", "Source"], [

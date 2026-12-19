@@ -13,17 +13,17 @@ The data the app needs, the systems around it, where a permit sits in planning, 
 | # | Setup data | Used for | Source | Needs first |
 |---|---|---|---|---|
 | 1 | Sites and areas | Where work happens. Each area has an area authority. A permit names one site and location; its affected locations drive the clash check | [S1] §11, §18, §22, §35, §37 | none |
-| 2 | Functional locations and equipment | What is worked on. Isolation points sit on equipment | [S4], [S5]; [S1] Fig 1 item 4 | 1 |
+| 2 | Functional locations and equipment | What is worked on. Isolation points sit on equipment. Isolation devices (valves, drains, vents, breakers) are records under the equipment they isolate ([DEC-036]) | [S4], [S5]; [S1] Fig 1 item 4 | 1 |
 | 3 | Users and roles | Who may sign what, per site. 8 roles; one person may hold several | [S1] Table 1, §30 | 1 |
 | 4 | Authorisations | A role counts only within its scope (the site, plus permit types or isolation disciplines) and until its valid-until date. Each is recorded with its evidence: the training and the date assessed. A renewal is a new record. Trainee countersignature comes later ([DEC-025]) | [S1] §9, §38, §44–46; [S9] (c)(7) | 3 |
 | 5 | Disciplines | The trade doing the work, and the isolation disciplines (mechanical, process, electrical, safety-system overrides) | [S2] §76; the trade list (IT, rigging, HVAC and so on) is our design | none |
-| 6 | Permit types | Kind of work, colour, high-hazard flag, which certificates and checklists it needs. The guidance covers hot work, cold work, breaking containment, confined space, electrical, excavation, radiation and diving. v1 has four: cold work, hot work, breaking containment and electrical ([DEC-021]). Each type also sets whether it needs a gas test and how long a test stays valid ([DEC-022]), and its maximum total time ([DEC-023]); the values come with the demo data ([OQ-8]) | [S1] §17, §48, §50 Table 2, App 2 | 5 |
+| 6 | Permit types | Kind of work, colour, high-hazard flag, which certificates and checklists it needs. The guidance covers hot work, cold work, breaking containment, confined space, electrical, excavation, radiation and diving. v1 has four: cold work, hot work, breaking containment and electrical ([DEC-021]). Each type also sets whether it needs a gas test and how long a test stays valid ([DEC-022]), and its maximum total time ([DEC-023]); the values are in [DEC-035] | [S1] §17, §48, §50 Table 2, App 2 | 5 |
 | 7 | Checklist templates | Yes / No / NA questions for each permit type | [S1] App 4; [S2] App 3 | 6 |
 | 8 | Hazards and controls | Risk assessment library: hazard → controls → remaining risk, with usual likelihood and severity scores before and after the controls. Each control is tagged with its level: elimination, substitution, engineering, administrative, PPE ([DEC-026]) | [S1] §4; [S6] | none |
 | 9 | Isolation methods | Positive, proved, non-proved; the [suggestion table](4-isolation.md#choosing-the-isolation-standard) | [S2] App 6 | 5 |
-| 10 | Reason lists | Reasons to suspend, revert, reject, or create a permit from scratch | our design | none |
+| 10 | Reason lists | Reasons to suspend, revert, reject, or create a permit from scratch. "Other" needs a note; the app also has reasons of its own that people can't pick ([DEC-035]) | our design | none |
 | 11 | Notification rules | (work item, change) → roles told | our design ([N2]) | 3 |
-| 12 | Work orders | Planned work, synced from the source system | [S1] §53, Fig 2; [S7], [S8] | 1, 2, 5 |
+| 12 | Work orders | Planned work. In phase 1, loaded from a seed file through the app's work order API; synced from a maintenance system later ([DEC-034]) | [S1] §53, Fig 2; [S7], [S8] | 1, 2, 5 |
 
 **Ready to go live** (our design): every site has an area authority, every permit type has a checklist, each site has at least one issuing authority with a valid authorisation, and the first work order load has run.
 
@@ -35,7 +35,7 @@ The data the app needs, the systems around it, where a permit sits in planning, 
 
 | Outside system | Direction | What flows | When |
 |---|---|---|---|
-| Work order source (mock) | In | Work orders: first load, events, daily check | v1 ([DEC-004]) |
+| Work orders | In | Phase 1: loaded from a seed file through the app's work order API. Later: events from a maintenance system through middleware, and the daily check | Phase 1, then later ([DEC-034]) |
 | Identity provider | In | Sign-in, with the password. Each signature asks for the person's own signing PIN, which the app checks itself ([DEC-030]) | v1. Which provider is a TSD choice |
 | Email service | Out | Notifications | Later ([DEC-009]) |
 | Training records | In | Competence and expiry dates | Later. v1 keeps competence in the app |
@@ -90,6 +90,8 @@ SOURCE SYSTEM (mock)                      PERMIT-TO-WORK
 | W8 | Pre-filled fields are an editable copy on the permit; the link stays, and changes at source are flagged ([DEC-006]) | A permit may need more detail than the work order |
 | W9 | A permit from scratch needs a reason, e.g. breakdown or no work order yet ([DEC-007]) | Some work starts before a work order exists |
 
+**In phase 1** ([DEC-034]): work orders come in through the app's own work order API, and the demo loads them from a seed file. W1 to W5 and W7 to W9 apply to every update through the API. The source system, its events and W6 (the daily check) come later, through integration middleware that calls the same API.
+
 ## Sources on this page
 
 | Source | What it is | Open |
@@ -114,8 +116,10 @@ SOURCE SYSTEM (mock)                      PERMIT-TO-WORK
 [DEC-025]: ../decisions/decision-log.md#dec-025 "An authorisation is a role, a scope and a valid-until date"
 [DEC-026]: ../decisions/decision-log.md#dec-026 "Risk is scored per hazard on a 5 × 5 grid"
 [DEC-030]: ../decisions/decision-log.md#dec-030 "A personal 6-digit signing PIN at each signature"
+[DEC-034]: ../decisions/decision-log.md#dec-034 "Work orders in phase 1: the app's API, loaded from a seed file"
+[DEC-035]: ../decisions/decision-log.md#dec-035 "The demo data"
+[DEC-036]: ../decisions/decision-log.md#dec-036 "Isolation devices are records"
 [N2]: 6-roles-and-rules.md#notifications-and-reverts "Rule N2"
-[OQ-8]: ../decisions/open-questions.md#oq-8 "Open question"
 [S1]: ../resources/sources.md#s1 "HSG250 · Permit-to-work systems"
 [S2]: ../resources/sources.md#s2 "HSG253 · Safe isolation"
 [S4]: ../resources/sources.md#s4 "SAP Help · Functional Location"

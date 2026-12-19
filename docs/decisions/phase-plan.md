@@ -2,7 +2,7 @@
 
 [Start page](../../README.md) · [Decision log](decision-log.md) · [Open questions](open-questions.md)
 
-The 28 capabilities found in discovery, and when each is built.
+The 28 capabilities found in discovery, and when each is built. Row 29 was split out of row 3 later ([DEC-034]).
 
 - **Size** is a relative estimate: S small, M medium, L large.
 - **In v1 scope** marks what [DEC-012] already names.
@@ -12,7 +12,7 @@ The 28 capabilities found in discovery, and when each is built.
 |---|---|:-:|:-:|---|
 | 1 | Setup data: sites, locations, equipment, permit types, checklists, disciplines, hazards | M | ✓ | Now |
 | 2 | Users and authorisations: role, site, permit types or disciplines, valid until ([DEC-025]) | M | ✓ | Now |
-| 3 | Work order sync: first load, events, daily check, mock source | L | ✓ | Now |
+| 3 | Work orders: the app's own work order API (version check, change and cancel handling), loaded from a seed file ([DEC-034]) | M | ✓ | Now |
 | 4 | Permit lifecycle, with signatures, history and the scored risk assessment ([DEC-026]) | L | ✓ | Now |
 | 5 | Isolation certificate and points | L | ✓ | Now |
 | 6 | [Links and gates](../discovery/5-gates.md#interlocks) ([I1]–[I12]) | M | part of 4–5 | Now. This is the core logic |
@@ -38,6 +38,7 @@ The 28 capabilities found in discovery, and when each is built.
 | 26 | Training records integration | M | | Later |
 | 27 | Planning integration | L | | Later |
 | 28 | Fallback when the system is down | M | | Later |
+| 29 | Work order integration: events from a maintenance system through middleware that calls the work order API, and the daily check ([DEC-034]) | M | | Later. Moved out of row 3 |
 
 **Phase 1** ([DEC-019], [DEC-023]): rows 1–9, 11 and 12. They make one complete path: setup → work order → permit → isolation → gates → hand-back → close, with reverts, notifications, expiry and extension. Rows 10 and 13–15 make a natural phase 2 (our suggestion).
 
@@ -60,6 +61,7 @@ The questions to settle before the FSD are answered ([DEC-022] to [DEC-026]). Th
 [DEC-023]: decision-log.md#dec-023 "Extension in phase 1, within a maximum time"
 [DEC-025]: decision-log.md#dec-025 "An authorisation is a role, a scope and a valid-until date"
 [DEC-026]: decision-log.md#dec-026 "Risk is scored per hazard on a 5 × 5 grid"
+[DEC-034]: decision-log.md#dec-034 "Work orders in phase 1: the app's API, loaded from a seed file"
 [I1]: ../discovery/5-gates.md#interlocks "Interlock I1"
 [I12]: ../discovery/5-gates.md#interlocks "Interlock I12"
 [P6]: ../discovery/3-permit.md#moves "Permit move P6"

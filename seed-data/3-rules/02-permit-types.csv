@@ -2,4 +2,4 @@ type_code,name,high_hazard,colour,gas_test,gas_test_valid,disciplines_needed,max
 COLD,Cold work,No,Blue,No,,,24h,1h
 HOT,Hot work,Yes,Red,Yes,2h,,12h,1h
 BRK,Breaking containment,Yes,Black edge,Yes,2h,PROC,12h,1h
-ELEC,Electrical work,No,Yellow,No,,ELEC,24h,1h
+ELEC,Electrical work,No,White,No,,ELEC,24h,1h

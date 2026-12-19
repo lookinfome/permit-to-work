@@ -39,7 +39,7 @@ def figure_1():
                     "The main path in phase 1 · each lane is a role · the issue step waits for three things (FR-19 to FR-29)")
     top, lane_h, box_w, box_h = 105, 74, 112, 62
     c = lanes(canvas, top, lane_h, [
-        (["Maintenance", "system (mock)"], "external"), (["Originator"], "people"), (["Issuing", "authority"], "people"),
+        (["Work orders", "via the API"], "external"), (["Originator"], "people"), (["Issuing", "authority"], "people"),
         (["Permit", "authoriser"], "people"), (["Isolating", "authority"], "people"), (["Area", "authority"], "people"),
         (["Performing", "authority"], "people")])
     col = [200 + index * 124 for index in range(12)]
@@ -291,8 +291,8 @@ def wire_1():
                ["Item", "Type", "Location", "Status", "What is needed from me", "Due"],
                [["PTW-0142", "Hot work ●", "Unit 2 · pump P-201", "Prepared", "Agree to the work", "14:00"],
                 ["PTW-0139", "Breaking cont. ●", "Unit 2 · line 6\"-HC-114", "Authorised", "Issue: 2 checks open", "15:30"],
-                ["ISO-0031", "Process", "Unit 2 · pump P-201", "Approved", "Start isolating", "today"],
-                ["PTW-0131", "Cold work", "Tank farm · T-07", "Hand-back pending", "Accept the hand-back", "today"],
+                ["ISO-0031", "Process", "Unit 2 · pump P-201", "Isolating", "Verify point 4", "today"],
+                ["PTW-0131", "Cold work", "Tank farm · TK-07", "Hand-back pending", "Accept the hand-back", "today"],
                 [("● high-hazard", MID, "400"), "", "", "", "", ""]])
     wire.panel(220, 514, 600, 250, "My open permits")
     wire.table(234, 554, [120, 160, 160, 130], ["Permit", "Status", "Expires", "Linked"],
@@ -302,7 +302,7 @@ def wire_1():
     wire.button(234, 706, "Extend PTW-0128", w=160)
     wire.panel(840, 514, 390, 250, "Notifications")
     for index, (line_1, line_2) in enumerate([("PTW-0139 authorised", "by L. Novak · 10 min ago"),
-                                              ("ISO-0031 approved", "by S. Adeyemi · 25 min ago"),
+                                              ("ISO-0031 approved", "by K. Laine · 25 min ago"),
                                               ("PTW-0128 expires in 1 h", "reminder · 1 h ago")]):
         wire.text(856, 568 + index * 58, line_1, 14, INK, "700")
         wire.text(856, 588 + index * 58, line_2, 12, MID)
@@ -317,7 +317,7 @@ def wire_2():
     x = 470
     x += wire.chip(x, 152, "Prepared", BLUE) + 8
     x += wire.chip(x, 152, "High-hazard", "#B91C1C") + 8
-    wire.chip(x, 152, "Work order 40017321")
+    wire.chip(x, 152, "Work order 40017318")
     steps = ["Draft", "Submitted", "Prepared", "Authorised", "Issued", "Live", "Handed back", "Closed"]
     for index, step in enumerate(steps):
         sx = 220 + index * 126
@@ -326,12 +326,12 @@ def wire_2():
         if index < len(steps) - 1:
             wire.add(f'<line x1="{sx + 20}" y1="204" x2="{sx + 124}" y2="204" stroke="{BLUE if index < 2 else LINE}" stroke-width="1.5"/>')
         wire.text(sx, 230, step, 12, INK if done else MID, "700" if index == 2 else "400")
-    sections = [("Job", "Replace the seal on pump P-201 · Unit 2 · window 19 Dec 08:00–16:00"),
+    sections = [("Job", "Weld repair on the P-201 suction spool · Unit 2 · window 19 Dec 08:00–16:00"),
                 ("People", "Originator T. Brandt · Issuer R. Mehta · Performer J. Okafor · Area M. Chen · 3 permit users"),
                 ("Risk assessment", "4 hazards · highest remaining: 6 Medium (ALARP note given)"),
-                ("Checklist", "18 of 18 answered · 1 No, with a note"),
-                ("Isolations", "ISO-0031 Process isolation certificate · Approved (needs In force before issue)"),
-                ("Other permits here", "PTW-0139 at the same location: to be marked at issue"),
+                ("Checklist", "19 of 19 answered · 1 No, with a note"),
+                ("Isolations", "ISO-0031 Process isolation certificate · Isolating, 3 of 4 points verified (needs In force before issue)"),
+                ("Other permits here", "PTW-0139, PTW-0145, PTW-0128 and PTW-0125, all in Unit 2: to be marked at issue"),
                 ("History", "11 entries · who, when, why")]
     for index, (name, summary) in enumerate(sections):
         y = 252 + index * 74
@@ -360,7 +360,7 @@ def wire_3():
     wire.panel(220, 190, 500, 430, "Issue gate")
     checks = [("✓", "1 Site visit recorded", ""), ("✓", "2 Linked isolations In force", "ISO-0029 In force"),
               ("✗", "3 Clear gas test", "needed for this type · none in the last 2 h"),
-              ("✗", "4 Other open permits marked", "1 of 2 marked"), ("✓", "5 Area authority agreed", "M. Chen, 09:12"),
+              ("✗", "4 Other open permits marked", "1 of 4 marked"), ("✓", "5 Area authority agreed", "M. Chen, 09:12"),
               ("✓", "6 High-hazard: authorised", "L. Novak, 09:40"), ("✓", "7 Issuer isn't the performer", ""),
               ("✓", "8 Every signer authorised", ""), ("✓", "9 Issuer limit", "none set in phase 1"),
               ("✓", "10 Checklist answered", "1 No, with a note")]
@@ -381,12 +381,13 @@ def wire_3():
     wire.text(1088, 268, "R. Mehta ▾", 13)
     wire.button(756, 296, "Record the test", w=150)
     wire.text(756, 360, "Valid for 2 h for this permit type (set in setup).", 12, MID)
-    wire.panel(740, 396, 490, 224, "Other open permits here (check 4)")
+    wire.panel(740, 396, 490, 224, "Other open permits in Unit 2 (check 4)")
     wire.table(756, 432, [110, 120, 236], ["Permit", "Status", "Mark"],
-               [["PTW-0142", "Prepared", "● No clash   ○ Cross-referenced"],
-                ["PTW-0128", "Live", "○ No clash   ○ Cross-referenced"]])
-    wire.rect(756, 530, 458, 64, "#ffffff", LINE, 4, dash=True)
-    wire.text(768, 554, "Note (needed for a cross-reference)", 12, MID)
+               [["PTW-0142", "Prepared", "○ No clash   ● Cross-referenced"],
+                ["PTW-0145", "Submitted", "○ No clash   ○ Cross-referenced"],
+                ["PTW-0128", "Live", "○ No clash   ○ Cross-referenced"],
+                ["PTW-0125", "Suspended", "○ No clash   ○ Cross-referenced"]])
+    wire.text(756, 604, "Note on PTW-0142: no hot work on P-201 until this line is closed.", 12, MID)
     wire.panel(220, 640, 1010, 150, "Sign and issue")
     wire.text(236, 690, "Expiry", 12, MID)
     wire.rect(236, 698, 200, 30, "#ffffff")
@@ -412,10 +413,10 @@ def wire_4():
     wire.panel(220, 220, 1010, 300, "Isolation points (3 of 4 verified)")
     wire.table(234, 260, [40, 170, 170, 170, 120, 160, 150],
                ["#", "Point", "Equipment", "Method", "Status", "Applied · lock no.", "Verified by"],
-               [["1", "Suction valve V-12", "P-201 suction", "Valve, locked shut", ("Verified", "#15803D", "700"), "S. Adeyemi · L-118", "K. Laine"],
-                ["2", "Discharge valve V-14", "P-201 discharge", "Valve, locked shut", ("Verified", "#15803D", "700"), "S. Adeyemi · L-119", "K. Laine"],
-                ["3", "Drain D-3", "P-201 casing", "Open to closed drain", ("Verified", "#15803D", "700"), "S. Adeyemi · L-120", "K. Laine"],
-                ["4", "Vent valve V-15", "P-201 casing", "Open to flare, locked", ("Applied", "#B45309", "700"), "J. Park · L-121", "—"]])
+               [["1", "P-201-SV", "P-201 · suction valve", "Valve, locked shut", ("Verified", "#15803D", "700"), "S. Adeyemi · L-118", "K. Laine"],
+                ["2", "P-201-DV", "P-201 · discharge valve", "Valve, locked shut", ("Verified", "#15803D", "700"), "S. Adeyemi · L-119", "K. Laine"],
+                ["3", "P-201-DR", "P-201 · casing drain", "Open to closed drain", ("Verified", "#15803D", "700"), "S. Adeyemi · L-120", "K. Laine"],
+                ["4", "P-201-VT", "P-201 · casing vent", "Open to flare, locked", ("Applied", "#B45309", "700"), "J. Park · L-121", "—"]])
     wire.button(234, 440, "Verify point 4", w=150)
     wire.button(398, 440, "Prove: all verified", disabled=True, w=180)
     wire.text(592, 461, "Prove stays off until every point is verified.", 12, MID)

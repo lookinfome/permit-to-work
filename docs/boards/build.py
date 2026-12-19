@@ -54,11 +54,10 @@ NOW_TASKS = [  # (task, status, when)
 ]
 PATH = ["Work order", "Permit", "Isolate", "Safety checks", "Work, hand back", "Close"]
 
-NEXT_TARGET = ("FSD signed off", "and the demo data agreed", "by 28 Dec")
+NEXT_TARGET = ("FSD signed off", "after the owner's review", "by 28 Dec")
 WIN = ("Signed off!", "BRD v1.0", "18 Dec 2026")
 BLOCKERS = []  # (what, why) · empty: "none right now"
 DECIDE_SOON = [  # (what, when)
-    ("Demo data: 6 of 8 parts agreed", "by 28 Dec"),
     ("Code license", "before the first line of code"),
 ]
 LATER_NOTE = "Later: a product name (today a working name)"
@@ -68,8 +67,8 @@ TIMELINE = [  # (label lines, date, status)
     (["Discovery"], "12–13 Dec", "done"),
     (["BRD", "signed off"], "18 Dec", "done"),
     (["FSD draft"], "18 Dec", "done"),
+    (["Demo data", "agreed"], "19 Dec", "done"),
     (["FSD", "signed off"], "28 Dec", "set"),
-    (["Demo data", "agreed"], "28 Dec", "set"),
     (["TSD", "signed off"], "4 Jan 2027", "set"),
     (["Build"], "set after the TSD", "open"),
     (["Phase 1", "demo"], "set after the TSD", "open"),

@@ -92,16 +92,16 @@ function cover() {
     table([2400, W - 2400], ["Item", "Detail"], [
       ["Document", "BRD"],
       ["App", "Permit-to-work (working name)"],
-      ["Version", "1.1"],
+      ["Version", "1.2"],
       ["Status", "Approved  (stages: Draft → In review → Approved)"],
       ["Date", "19 Dec 2026"],
-      ["Based on", "Discovery round 1 and the decision log v0.8 (DEC-001 to DEC-026; DEC-030 for v1.1)"],
+      ["Based on", "Discovery round 1 and the decision log v1.0 (DEC-001 to DEC-026; DEC-030 for v1.1; DEC-034 and DEC-035 for v1.2)"],
       ["Prepared by", AUTHOR],
       ["Owner", AUTHOR],
-      ["Approved by", `${AUTHOR} · 18 Dec 2026; v1.1 on 19 Dec 2026`],
+      ["Approved by", `${AUTHOR} · 18 Dec 2026; v1.1 and v1.2 on 19 Dec 2026`],
     ], { boldFirst: true }),
     heading2("Change history"),
-    table([1200, 1800, 4626, 1400], ["Version", "Date", "What changed", "By"], [["0.1", "15 Dec 2026", "First draft", AUTHOR], ["0.2", "16 Dec 2026", "The five questions for the FSD settled (DEC-022 to DEC-026): BR-03, BR-04 and BR-14 updated; BR-17, BR-18 and RL-13 to RL-16 added; scope, users, risks and glossary updated", AUTHOR], ["1.0", "18 Dec 2026", "Approved by the owner. No change to the content of 0.2", AUTHOR], ["1.1", "19 Dec 2026", "One assumption in section 7: the password is used only to sign in, and each signature asks for the person's own 6-digit signing PIN (DEC-030). Approved by the owner", AUTHOR]]),
+    table([1200, 1800, 4626, 1400], ["Version", "Date", "What changed", "By"], [["0.1", "15 Dec 2026", "First draft", AUTHOR], ["0.2", "16 Dec 2026", "The five questions for the FSD settled (DEC-022 to DEC-026): BR-03, BR-04 and BR-14 updated; BR-17, BR-18 and RL-13 to RL-16 added; scope, users, risks and glossary updated", AUTHOR], ["1.0", "18 Dec 2026", "Approved by the owner. No change to the content of 0.2", AUTHOR], ["1.1", "19 Dec 2026", "One assumption in section 7: the password is used only to sign in, and each signature asks for the person's own 6-digit signing PIN (DEC-030). Approved by the owner", AUTHOR], ["1.2", "19 Dec 2026", "Scope and section 7: in phase 1, work orders come in through the app's own work order API, loaded from a seed file; the mock maintenance system, its events and the daily check move to later (DEC-034). The risk on unset limits is closed: the demo's values are set (DEC-035). Approved by the owner", AUTHOR]]),
     heading2("How to read the references"),
     para([{ text: "S-numbers", bold: true }, " point to the sources register (docs/resources/sources.md), with the paragraph: S1 §26 is HSG250, paragraph 26. ",
           { text: "DEC-numbers", bold: true }, " point to the decision log (docs/decisions/decision-log.md), and ",
@@ -131,7 +131,7 @@ const brd = [
   table([4513, 4513], ["In scope (v1)", "Out of scope (later)"], [
     ["Setup data: sites, areas, functional locations, equipment, permit types, checklists, disciplines, hazards", "Automatic clash check by location and time"],
     ["Users and authorisations: role, site, permit types or disciplines, valid until a date (DEC-025)", "Shift overview for the incoming shift, with the live board"],
-    ["Work order sync from a mock maintenance system: first load, events, daily check", "Site-wide suspend on a general alarm; issuer workload limit"],
+    ["Work orders through the app's own work order API, with a version check and change and cancel handling, loaded from a seed file in the demo (DEC-034)", "Site-wide suspend on a general alarm; issuer workload limit"],
     ["Permit lifecycle, with signatures, history and a risk assessment scored per hazard (DEC-026)", "Live board by location"],
     ["Isolation certificates and isolation points", "Sanction to test; long-term isolation register"],
     ["Links and gates between permits and their isolations", "Isolation standard suggestion; printable permit copy"],
@@ -140,7 +140,7 @@ const brd = [
     ["High-hazard authorisation, set per permit type", "Email notifications (DEC-009)"],
     ["Expiry and extension: a live permit is extended before it expires, within a maximum time, or else suspended automatically; handover signatures at a shift change (DEC-016, DEC-023)", "Monitoring, audits, retention and archive"],
     ["Four permit types: cold work, hot work, breaking containment, electrical (DEC-021)", "Training records and planning integrations; fallback when the system is down"],
-    ["At issue: a gas test recorded where the permit type needs one, and other open permits at the location marked by the issuer (DEC-022)", ""],
+    ["At issue: a gas test recorded where the permit type needs one, and other open permits at the location marked by the issuer (DEC-022)", "Work order integration: events from a maintenance system through middleware, and the daily check (DEC-034)"],
   ]),
   para("The in-scope list is phase 1 (DEC-019, with DEC-022 and DEC-023). The first four rows of the out list are the likely phase 2; the phase plan (docs/decisions/phase-plan.md) orders the rest.", { color: MUTED, size: 20 }),
 
@@ -209,12 +209,12 @@ const brd = [
 
   heading1("7  Assumptions, constraints and risks"),
   table([1500, 3763, 3763], ["Type", "Item", "Impact · what we'll do"], [
-    ["Assumption", "Work orders come from a mock maintenance system that follows the public SAP PM status flow (S7, S8)", "If a real system differs, only the sync changes"],
+    ["Assumption", "Work orders follow the public SAP PM status flow (S7, S8). In phase 1 they come in through the app's own work order API, loaded from a seed file (DEC-034)", "A maintenance system connects later, through middleware that calls the same API"],
     ["Assumption", "Sign-in uses an identity provider, with the password. Each signature asks for the person's own 6-digit signing PIN, which the app checks (DEC-030)", "The provider is chosen in the TSD"],
     ["Constraint", "Built only from public sources, with nothing from any real product (DEC-002)", "Every rule traces to a source, or is marked our design"],
     ["Constraint", "The demo site is a made-up onshore refinery, with made-up company and people (DEC-011)", "No real organisation is named"],
     ["Constraint", "Notifications are in-app only in v1 (DEC-009)", "People see them when they open the app; email comes later"],
-    ["Risk", "Some limits aren't set yet: how long a gas test stays valid, the maximum permit time and how early reminders go out", "Picked with the demo data, before the build (OQ-8)"],
+    ["Risk", "The demo's limits (how long a gas test counts, the maximum permit time, how early reminders go out) are our design; no source gives the numbers", "Set with the demo data (DEC-035); the admin can change them in setup without a code change"],
     ["Risk", "The guidance expects a fallback if the system or the power fails (S1 §51); v1 has none", "The site keeps a paper fallback until a later phase builds one"],
   ], { boldFirst: true }),
 
@@ -237,8 +237,8 @@ const brd = [
   ], { boldFirst: true }),
 
   heading1("Approval"),
-  para("Approved on 18 Dec 2026; the v1.1 change was approved on 19 Dec 2026. The FSD builds on this version."),
-  table([1800, 2400, 2826, 2000], ["Role", "Name", "Decision", "Date"], [["Owner", AUTHOR, "Approved (v1.0) · Approved (v1.1)", "18 Dec 2026 · 19 Dec 2026"]], { boldFirst: true }),
+  para("Approved on 18 Dec 2026; the v1.1 and v1.2 changes were approved on 19 Dec 2026. The FSD builds on this version."),
+  table([1800, 2400, 2826, 2000], ["Role", "Name", "Decision", "Date"], [["Owner", AUTHOR, "Approved (v1.0) · Approved (v1.1) · Approved (v1.2)", "18 Dec 2026 · 19 Dec 2026 · 19 Dec 2026"]], { boldFirst: true }),
 ];
 
 const document = new Document({
@@ -255,7 +255,7 @@ const document = new Document({
   sections: [{
     properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 1440, bottom: 1440, left: 1440, right: 1440 } } },
     footers: { default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.RIGHT,
-      children: [new TextRun({ children: [`BRD · ${APP} · v1.1 · Page `, PageNumber.CURRENT, " of ", PageNumber.TOTAL_PAGES], color: MUTED, size: 17 })] })] }) },
+      children: [new TextRun({ children: [`BRD · ${APP} · v1.2 · Page `, PageNumber.CURRENT, " of ", PageNumber.TOTAL_PAGES], color: MUTED, size: 17 })] })] }) },
     children: brd,
   }],
 });

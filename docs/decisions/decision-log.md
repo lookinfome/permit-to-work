@@ -7,7 +7,7 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | Document control | |
 |---|---|
 | App | Permit-to-work (working name) |
-| Version | 0.9 |
+| Version | 1.0 |
 | Status | Draft (stages: Draft → In review → Approved) |
 | Date | 19 Dec 2026 |
 | Prepared by | Vivek Kumar |
@@ -25,6 +25,7 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | 0.7 | 18 Dec 2026 | [DEC-029]: a second person approves an isolation scheme, from the FSD's first open question | Vivek Kumar |
 | 0.8 | 19 Dec 2026 | [DEC-030] and [DEC-031], from the owner's review of FSD v0.3: a signing PIN at each signature, and the screen name for isolation certificates | Vivek Kumar |
 | 0.9 | 19 Dec 2026 | [DEC-032] and [DEC-033]: the FSD's questions Q-02 (smallest screen width) and Q-03 (accessibility level), settled as suggested | Vivek Kumar |
+| 1.0 | 19 Dec 2026 | [DEC-034] to [DEC-037], from the demo data question (OQ-8): work orders in phase 1, the demo data, isolation devices as records, and what "same location" means for the clash check. [DEC-004] is amended by [DEC-034] | Vivek Kumar |
 
 ## At a glance
 
@@ -63,6 +64,10 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | [DEC-031] | On screens, isolation certificates are listed as "Isolations" | Screens | 19 Dec 2026 |
 | [DEC-032] | Screens are designed for 1280 CSS pixels and up, usable down to 320 | Screens | 19 Dec 2026 |
 | [DEC-033] | v1 aims for WCAG 2.2 level AA | Screens | 19 Dec 2026 |
+| [DEC-034] | In phase 1, work orders come in through the app's own work order API, loaded from a seed file | Work orders | 19 Dec 2026 |
+| [DEC-035] | The demo data: two made-up sites, 15 people and records already under way | Scope | 19 Dec 2026 |
+| [DEC-036] | Isolation devices are records; a spade or blind for one job is a temporary point | Isolation | 19 Dec 2026 |
+| [DEC-037] | "Same location" for the clash check means the same area, or a shared isolation device | Permit | 19 Dec 2026 |
 
 ## Decisions
 
@@ -111,7 +116,7 @@ Status is Proposed, Accepted, or Replaced by DEC-xxx. A replaced decision stays 
 | Status | Accepted, 12 Dec 2026 |
 | Options considered | Created in the app · synced read-only |
 | Why | One owner per record: the source system stays in charge of its work orders |
-| Consequence | Needs a mock source system and a sync service |
+| Consequence | Needs a mock source system and a sync service. Amended by [DEC-034]: in phase 1 the work orders come in through the app's own API, loaded from a seed file; the mock, its events and the daily check come later |
 | Discovery pages | [Setup and planning](../discovery/2-setup-and-planning.md) |
 
 ### DEC-005
@@ -355,7 +360,7 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 | Status | Accepted, 16 Dec 2026 |
 | Options considered | Gas test (check 3): a signed yes or no · a recorded test inside a window set per permit type · full gas test records now. Clash (check 4): a signed yes or no · a list of other open permits at the location, each marked by the issuer · an automatic clash check. Issuer limit (check 9): none in phase 1 · a limit per site |
 | Why | Hot work, a v1 type, means heat or sparks where flammable vapour may be present ([S1] App 2 ¶2); before welding the area is inspected and precautions written down, and no welding is done in explosive air ([S11] (a)(2)(iv), (vi)(C)). A record of the result, who tested and when is the shape [S10] (d)(5), (f)(10) uses. For clashes, issuers must know what else is planned or under way and cross-reference permits ([S1] §22, Fig 1 item 2, App 3 Q11–13; [CS4]); deciding a clash automatically needs site rules no source gives. For workload, [S1] §27 names two remedies, a cap or more supervisors, so a cap can wait |
-| Consequence | Check 3: the issuing authority records the test's time, result (clear or not clear) and who tested. Each permit type says whether it needs a test and how long a test stays valid (our design; the value comes with the demo data, [OQ-8]). Issue is refused without a clear test inside that window. Readings, instruments and re-tests stay in capability 20. Check 4: at issue the app lists every other open permit at the same location; the issuer marks each "no clash" or "cross-referenced", with a note, and a cross-reference shows on both permits. The automatic check stays in capability 10. Check 9: always passes in phase 1 |
+| Consequence | Check 3: the issuing authority records the test's time, result (clear or not clear) and who tested. Each permit type says whether it needs a test and how long a test stays valid (our design; the values are in [DEC-035]). Issue is refused without a clear test inside that window. Readings, instruments and re-tests stay in capability 20. Check 4: at issue the app lists every other open permit at the same location; the issuer marks each "no clash" or "cross-referenced", with a note, and a cross-reference shows on both permits. The automatic check stays in capability 10. Check 9: always passes in phase 1 |
 | Discovery pages | [Permit](../discovery/3-permit.md#the-issue-gate) · [Setup and planning](../discovery/2-setup-and-planning.md#setup) · [Roles and rules](../discovery/6-roles-and-rules.md) |
 
 ### DEC-023
@@ -491,7 +496,7 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 | Status | Accepted, 18 Dec 2026 |
 | Options considered | The writer may approve their own scheme · a second isolating authority of the discipline approves it |
 | Why | The guidance asks for the scheme to be checked by a competent person of the discipline ([S2] §77, §84). Making that a second person is our design: a check by someone other than the writer catches more mistakes, and it follows the same idea as the permit, where the authoriser isn't the issuing authority who prepared it |
-| Consequence | Certificate move C1 (Draft → Approved) refuses the person who wrote the scheme. A site needs at least two isolating authorities for each discipline it isolates, and the demo data ([OQ-8]) has them. The FSD's question Q-01 is closed |
+| Consequence | Certificate move C1 (Draft → Approved) refuses the person who wrote the scheme. A site needs at least two isolating authorities for each discipline it isolates, and the demo data ([DEC-035]) has them. The FSD's question Q-01 is closed |
 
 ### DEC-030
 
@@ -537,6 +542,77 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 | Why | WCAG 2.2 is the current W3C Recommendation; WCAG 3.0 is still a draft ([S13]). Level A leaves out rules v1 needs, such as reflow ([S13] 1.4.10), which [DEC-032] relies on, and text contrast of at least 4.5:1 ([S13] 1.4.3); both are level AA. W3C advises against requiring level AAA for whole sites, because some content can't meet every AAA rule ([S13] 5.2.1) |
 | Consequence | Every screen is checked against level AA in the build; how is for the TSD. Colour is never the only signal: permit types and statuses also show their names ([S13] 1.4.1). The FSD's question Q-03 is closed |
 
+### DEC-034
+
+**In phase 1, work orders come in through the app's own work order API; the demo loads them from a seed file**
+
+| | |
+|---|---|
+| Status | Accepted, 19 Dec 2026. Amends [DEC-004] |
+| Options considered | A mock maintenance system with events and a daily check, as in [DEC-004] · the app's own work order API, loaded from a seed file · a seed file only, with no API |
+| Why | Phase 1 is about the permit-to-work app itself; connecting a maintenance system is a separate piece of work. The API belongs to the app, and integration middleware will call it later, so the rules behind it are built once: an older or repeated update has no effect ([W5]), a change after issue flags the permit ([W4]), and a cancel blocks a Draft permit and alerts the authorities of one further on ([W3]) |
+| Consequence | FR-13, FR-17 and FR-18 stay in phase 1 and are tested through the API. The mock maintenance system, its events and the daily check ([W6]; FR-14, AC-04) move to a later integration phase (phase plan row 29). The demo's work orders load from the seed file straight into the app. The BRD's scope line and work order assumption change in v1.2 |
+| Discovery pages | [Setup and planning](../discovery/2-setup-and-planning.md#work-orders) |
+
+### DEC-035
+
+**The demo data: two made-up sites, 15 people and records already under way**
+
+| | |
+|---|---|
+| Status | Accepted, 19 Dec 2026. Settles the open question on demo data (OQ-8) |
+| Options considered | Settled part by part, in eight parts and the values for each permit type; the choices are in the tables below |
+| Why | The build starts with the data model and its seed data. Data agreed now lets every screen and acceptance criterion be built and tested on one story, which each reload resets |
+| Consequence | The data lives in [`seed-data/`](../../seed-data/README.md), one CSV per table: samples now, full sets at a data readiness stage before the build, once the data model is approved. FSD v0.6 carries the values. The acceptance criteria run on this data |
+| Sources | [S1] §50 and Table 2 (permit colours); [S6] (levels of control); [S16] (refinery units and their hazards) |
+
+| Part | Agreed |
+|---|---|
+| 1 · Site | Two made-up sites: the demo refinery (DRF, 7 areas: crude distillation, diesel hydrotreater, sulfur recovery, tank farm, utilities, main substation, flare and relief) and a demo terminal (DTM, 3 areas: truck loading gantry, tank farm, substation), with areas drawn from [S16]. Four levels: site › area › functional location (a system) › equipment, with codes such as `DRF-U02-FED` and `P-201`. Isolation devices are records ([DEC-036]); "same location" is the same area or a shared device ([DEC-037]) |
+| 2 · Clock | Both sites on Asia/Kolkata (IST, UTC+05:30, no daylight saving). Times are stored in UTC and shown in the site's time, with the zone on record pages and in the history. The daily run, at 02:00 site time, sends the reminders |
+| 3 · People | 15 made-up people: 11 at the refinery only, 3 at the terminal only, and an admin; 4 are also authorised at the other site. Each pair a rule keeps apart has two people (issuer and performer, authoriser and issuer, writer and approver of a scheme), and a night issuer and performer take part in a handover. Permit users are people who don't sign in: two crews of 3. Seed data holds no password or PIN; each person sets a signing PIN at their first signature ([DEC-030]) |
+| 4 · Authorisations | Valid for 12 months from the assessment date; the form suggests that date, and the admin can change it. Originator and admin have no end date. One reminder, 30 days before an authorisation ends, to the holder and the admin. The demo has one inside the 30 days and one that ended yesterday |
+| 5 · Work orders | 8 work orders, each showing one case: eligible with no permit yet, two permits from one order, changed after issue, cancelled with a Draft permit, cancelled with a Live permit, completed, not yet released, and terminal work. They load through the app's API ([DEC-034]) |
+| 6 · Records under way | Every permit status and every certificate status at least once, plus about 10 records closed the week before. Each record is a list of actions: before the workflow is built, the loader sets the final status; after, it replays each action through the app's rules, so history and signatures are real and an impossible state fails at load. The replay signs without a PIN, and that path exists only in the demo's seed loader. The wireframe records are the core of the story, with a clash pair in one area, a shared-device pair across areas and a temporary point |
+| 7 · Times | A seed time is an offset (`+45m`, `-2d`) or a day plus a site clock time (`d0 08:00`, `d-1 18:00`). The story is written as if the demo opens at 10:00 site time, and every time moves with the real load time. Shifts of 06:00–18:00 and 18:00–06:00 exist only in the story; phase 1 has no shift table. A check script tests every reference and every time before anything loads |
+| 8 · Setup lists | The lists the FSD settles (checklists, risk grid, notification rules, disciplines) are copied as they are, and change together with the FSD. A hazard library of about 12 hazards, each with usual controls tagged by level ([S6]) and usual scores before and after (our design). Reason lists of 3 to 5 reasons plus "Other", which needs a note; system-only reasons, such as "Expired without extension", are used by the app and can't be picked |
+
+| Setting ([DEC-021], [DEC-022], [DEC-023]) | Cold work | Hot work | Breaking containment | Electrical work |
+|---|---|---|---|---|
+| High-hazard | No | Yes | Yes | No |
+| Isolation discipline needed | — | — | Process | Electrical |
+| Colour ([S1] §50, Table 2) | Blue | Red | Black edge | White: not in the table, so white, as [S1] §50 says |
+| Gas test needed | No | Yes | Yes | No |
+| A gas test counts for | — | 2 h | 2 h | — |
+| Maximum total time from issue | 24 h | 12 h, one shift | 12 h, one shift | 24 h |
+| Reminder before expiry | 1 h | 1 h | 1 h | 1 h |
+
+The gas test time, maximum time and reminder are our design: the guidance asks for a clear time limit but gives no number ([S1] App 3 Q23). A gas test counts for issue, extension or revalidation only if it was recorded within that time.
+
+### DEC-036
+
+**Isolation devices are records; a spade or blind fitted for one job is a temporary point**
+
+| | |
+|---|---|
+| Status | Accepted, 19 Dec 2026 |
+| Options considered | Points typed as text · devices as records · devices as records, plus temporary points |
+| Why | Before isolations come off, other permits that share those points must be checked ([I6]; [S2] §184–188). With each valve, drain, vent and breaker as a record, the app finds them; typed names such as "V-12" and "valve V-12" never match. A spade or blind fitted at a flange for one job isn't a permanent device |
+| Consequence | Setup keeps isolation devices under the equipment they isolate, with their discipline (FR-03, S-12). Each point picks a device (FR-33). A temporary point is typed, tied to a piece of equipment and marked "not in register"; the shared-point check says it can't match it. Device tags follow the equipment, such as `P-201-SV` (suction valve) and `MCC2-07` (a breaker) |
+| Discovery pages | [Isolation](../discovery/4-isolation.md#isolation-points) · [Gates](../discovery/5-gates.md#interlocks) |
+
+### DEC-037
+
+**"Same location" for the clash check means the same area, or a shared isolation device**
+
+| | |
+|---|---|
+| Status | Accepted, 19 Dec 2026 |
+| Options considered | Same equipment · same functional location (a system) · same area · same site |
+| Why | Jobs a few metres apart can endanger each other, such as hot work next to a line being opened ([S1] §22); the same equipment or system misses them, and the whole site gives the issuer too many permits to mark. Common isolations are cross-referenced ([S1] §22, §37; App 3 Q12–13), and a shared device can sit in another area: breaker `MCC2-07` is in the substation but isolates a motor in Unit 2 |
+| Consequence | At issue (FR-26, check 4), the app lists every other open permit in the same area, and every permit whose linked certificate uses one of the same isolation devices ([DEC-036]). The automatic clash check stays in capability 10 |
+| Discovery pages | [Permit](../discovery/3-permit.md#the-issue-gate) |
+
 [CS3]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS3"
 [CS4]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS4"
 [CS5]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS5"
@@ -573,15 +649,19 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 [DEC-031]: #dec-031 "Isolation certificates are listed as Isolations on screens"
 [DEC-032]: #dec-032 "Designed for 1280 CSS pixels and up, usable down to 320"
 [DEC-033]: #dec-033 "v1 aims for WCAG 2.2 level AA"
+[DEC-034]: #dec-034 "Work orders in phase 1: the app's API, loaded from a seed file"
+[DEC-035]: #dec-035 "The demo data"
+[DEC-036]: #dec-036 "Isolation devices are records"
+[DEC-037]: #dec-037 "What \"same location\" means for the clash check"
 [HSG250]: ../resources/sources.md#s1 "Open the source entry"
 [HSG253]: ../resources/sources.md#s2 "Open the source entry"
 [I3]: ../discovery/5-gates.md#interlocks "Interlock I3"
 [I4]: ../discovery/5-gates.md#interlocks "Interlock I4"
+[I6]: ../discovery/5-gates.md#interlocks "Interlock I6"
 [I8]: ../discovery/5-gates.md#interlocks "Interlock I8"
 [I9]: ../discovery/5-gates.md#interlocks "Interlock I9"
 [I11]: ../discovery/5-gates.md#interlocks "Interlock I11"
 [N5]: ../discovery/6-roles-and-rules.md#notifications-and-reverts "Rule N5"
-[OQ-8]: open-questions.md#oq-8 "Open question"
 [P5]: ../discovery/3-permit.md#moves "Permit move P5"
 [P6]: ../discovery/3-permit.md#moves "Permit move P6"
 [P7]: ../discovery/3-permit.md#moves "Permit move P7"
@@ -596,4 +676,9 @@ Which types count as high-hazard is site policy ([S1] §26; App 3 Q2), so this s
 [S13]: ../resources/sources.md#s13 "W3C · WCAG 2.2"
 [S14]: ../resources/sources.md#s14 "NIST SP 800-63B-4 · Authentication"
 [S15]: ../resources/sources.md#s15 "21 CFR 11.200 · Electronic signatures"
+[S16]: ../resources/sources.md#s16 "OSHA Technical Manual · Petroleum refining"
 [W1]: ../discovery/2-setup-and-planning.md#work-orders "Work order rule W1"
+[W3]: ../discovery/2-setup-and-planning.md#work-orders "Work order rule W3"
+[W4]: ../discovery/2-setup-and-planning.md#work-orders "Work order rule W4"
+[W5]: ../discovery/2-setup-and-planning.md#work-orders "Work order rule W5"
+[W6]: ../discovery/2-setup-and-planning.md#work-orders "Work order rule W6"

@@ -134,12 +134,11 @@ def context():
         person = box(c, 60, y, 300, 80, "people", lines, sub)
         c.arrow([(360, person.cy), (640, person.cy)], "flow", label, (500, person.cy - 7))
 
-    source = box(c, 1240, 150, 300, 80, "external", ["Work order source"], "mock maintenance system")
-    c.arrow([(1240, source.cy - 12), (960, source.cy - 12)], "flow", "work orders: load, events", (1100, source.cy - 19))
-    c.arrow([(960, source.cy + 12), (1240, source.cy + 12)], "flow", "daily check", (1100, source.cy + 29))
+    source = box(c, 1240, 150, 300, 80, "external", ["Work orders"], "seed file now; maintenance system later")
+    c.arrow([(1240, source.cy), (960, source.cy)], "flow", "through the work order API", (1100, source.cy - 7))
 
-    identity = box(c, 1240, 270, 300, 80, "external", ["Identity provider"], "sign-in and signatures")
-    c.arrow([(960, identity.cy), (1240, identity.cy)], "flow", "signs in, re-checks password", (1100, identity.cy - 7))
+    identity = box(c, 1240, 270, 300, 80, "external", ["Identity provider"], "sign-in only")
+    c.arrow([(960, identity.cy), (1240, identity.cy)], "flow", "signs in with the password", (1100, identity.cy - 7))
 
     email = box(c, 1240, 390, 300, 80, "external", ["Email service"], "later slice")
     c.arrow([(960, email.cy), (1240, email.cy)], "notify", "notifications", (1100, email.cy - 7))

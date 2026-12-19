@@ -61,7 +61,7 @@ A permit is issued only when all of these hold:
 | 1 | The issuing authority has recorded a site visit | [S1] §25, §51 | Yes |
 | 2 | Every linked isolation certificate is In force | [S1] Fig 1 item 9; [S2] Fig 3 stage 6; [S9] (d)(6) | Yes |
 | 3 | If the permit type needs one: a clear gas test, recorded by the issuing authority with its time, result and who tested, still inside the window the type sets ([DEC-022]) | [S1] App 2 ¶2, Table 1 (site checker); [S11] (a)(2)(iv); [S10] (d)(5), (f)(10) | Yes |
-| 4 | Every other open permit at the same location is marked by the issuer: no clash, or cross-referenced with a note. A cross-reference shows on both permits ([DEC-022]) | [S1] §22, §37; Fig 1 item 2; App 3 Q11–13 | Yes. The automatic clash check comes later (capability 10) |
+| 4 | Every other open permit at the same location is marked by the issuer: no clash, or cross-referenced with a note. A cross-reference shows on both permits ([DEC-022]). The same location means the same area, or a permit whose linked certificate uses one of the same isolation devices ([DEC-037]) | [S1] §22, §37; Fig 1 item 2; App 3 Q11–13 | Yes. The automatic clash check comes later (capability 10) |
 | 5 | The area authority has agreed | [S1] §37; App 3 Q14 | Yes |
 | 6 | High-hazard work: authorised by the permit authoriser | [S1] §26 | Yes |
 | 7 | The issuer isn't issuing the permit to themselves | [S1] §26; App 3 Q9 | Yes |
@@ -107,6 +107,7 @@ Decided in [DEC-008]. A revert goes one step back, by a user with the dedicated 
 [DEC-024]: ../decisions/decision-log.md#dec-024 "One rule for isolation changes"
 [DEC-025]: ../decisions/decision-log.md#dec-025 "An authorisation is a role, a scope and a valid-until date"
 [DEC-026]: ../decisions/decision-log.md#dec-026 "Risk is scored per hazard on a 5 × 5 grid"
+[DEC-037]: ../decisions/decision-log.md#dec-037 "What \"same location\" means for the clash check"
 [I3]: 5-gates.md#interlocks "Interlock I3"
 [I4]: 5-gates.md#interlocks "Interlock I4"
 [I7]: 5-gates.md#interlocks "Interlock I7"

@@ -36,32 +36,32 @@
 <text x="1072" y="280" font-size="12" font-weight="700" fill="#6B7280" text-anchor="start">Verified by</text>
 <line x1="234" y1="320" x2="1214" y2="320" stroke="#E5E7EB" stroke-width="1.2"/>
 <text x="242" y="310" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">1</text>
-<text x="282" y="310" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Suction valve V-12</text>
-<text x="452" y="310" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">P-201 suction</text>
+<text x="282" y="310" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">P-201-SV</text>
+<text x="452" y="310" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">P-201 · suction valve</text>
 <text x="622" y="310" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Valve, locked shut</text>
 <text x="792" y="310" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">Verified</text>
 <text x="912" y="310" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">S. Adeyemi · L-118</text>
 <text x="1072" y="310" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">K. Laine</text>
 <line x1="234" y1="350" x2="1214" y2="350" stroke="#E5E7EB" stroke-width="1.2"/>
 <text x="242" y="340" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">2</text>
-<text x="282" y="340" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Discharge valve V-14</text>
-<text x="452" y="340" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">P-201 discharge</text>
+<text x="282" y="340" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">P-201-DV</text>
+<text x="452" y="340" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">P-201 · discharge valve</text>
 <text x="622" y="340" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Valve, locked shut</text>
 <text x="792" y="340" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">Verified</text>
 <text x="912" y="340" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">S. Adeyemi · L-119</text>
 <text x="1072" y="340" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">K. Laine</text>
 <line x1="234" y1="380" x2="1214" y2="380" stroke="#E5E7EB" stroke-width="1.2"/>
 <text x="242" y="370" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">3</text>
-<text x="282" y="370" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Drain D-3</text>
-<text x="452" y="370" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">P-201 casing</text>
+<text x="282" y="370" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">P-201-DR</text>
+<text x="452" y="370" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">P-201 · casing drain</text>
 <text x="622" y="370" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Open to closed drain</text>
 <text x="792" y="370" font-size="13" font-weight="700" fill="#15803D" text-anchor="start">Verified</text>
 <text x="912" y="370" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">S. Adeyemi · L-120</text>
 <text x="1072" y="370" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">K. Laine</text>
 <line x1="234" y1="410" x2="1214" y2="410" stroke="#E5E7EB" stroke-width="1.2"/>
 <text x="242" y="400" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">4</text>
-<text x="282" y="400" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Vent valve V-15</text>
-<text x="452" y="400" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">P-201 casing</text>
+<text x="282" y="400" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">P-201-VT</text>
+<text x="452" y="400" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">P-201 · casing vent</text>
 <text x="622" y="400" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">Open to flare, locked</text>
 <text x="792" y="400" font-size="13" font-weight="700" fill="#B45309" text-anchor="start">Applied</text>
 <text x="912" y="400" font-size="13" font-weight="400" fill="#1F2937" text-anchor="start">J. Park · L-121</text>

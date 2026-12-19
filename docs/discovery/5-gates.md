@@ -39,7 +39,7 @@ The core logic of the app: which records link to which, and which moves wait for
 | I3 | **Sanction to test** follows the [isolation change rule](#isolation-changes), as the same plan. Never allowed where lifting points lets the hazardous fluid back in | [S2] §85; [S9] (f)(1); [DEC-024] |
 | I4 | **Re-prove** (In force → Isolating) follows the [isolation change rule](#isolation-changes), as the same plan. Re-prove means the same points applied and proved again; any change to the points is I9 | our design, from [S2] §83; [DEC-024] |
 | I5 | **Release** (start de-isolation) needs no active link: every linked permit handed back, cancelled or closed | [S1] App 3 Q15; [S2] §81; [S9] (f)(3)(ii)(D) |
-| I6 | **Reinstated** needs every point removed in the planned order, with a check of other permits that share those points, and overridden protection systems restored | [S2] §184–188 |
+| I6 | **Reinstated** needs every point removed in the planned order, with a check of other permits that share those points, and overridden protection systems restored. Shared points are found through the isolation device records; a temporary point can't be matched, and the check says so ([DEC-036]) | [S2] §184–188 |
 | I7 | **Close** a permit only when each linked certificate is Reinstated, kept as Long-term, or still held by another permit's active link | [S1] §24, §37 |
 | I8 | **Adding or removing a certificate** on a permit follows the [isolation change rule](#isolation-changes), as a changed plan | [S1] §19, §12 (change); [S2] §83–84; [DEC-024] |
 | I9 | **Changing the scheme** of an In force certificate (any change to its points): reviewed, reassessed and authorised, following the [isolation change rule](#isolation-changes), as a changed plan | [S2] §83–84; [DEC-024] |
@@ -126,6 +126,7 @@ From Handed back on, the permit's link is released, so the certificate moves on 
 [DEC-014]: ../decisions/decision-log.md#dec-014 "Handed back can be reverted only while isolations are In force"
 [DEC-015]: ../decisions/decision-log.md#dec-015 "A certificate can be cancelled only before any point is applied"
 [DEC-024]: ../decisions/decision-log.md#dec-024 "One rule for isolation changes"
+[DEC-036]: ../decisions/decision-log.md#dec-036 "Isolation devices are records"
 [N5]: 6-roles-and-rules.md#notifications-and-reverts "Rule N5"
 [N6]: 6-roles-and-rules.md#notifications-and-reverts "Rule N6"
 [P7]: 3-permit.md#moves "Permit move P7"
