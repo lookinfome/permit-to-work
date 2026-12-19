@@ -7,9 +7,9 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | Document control | |
 |---|---|
 | App | Permit-to-work (working name) |
-| Version | 1.0 |
+| Version | 1.1 |
 | Status | Draft (stages: Draft → In review → Approved) |
-| Date | 19 Dec 2026 |
+| Date | 20 Dec 2026 |
 | Prepared by | Vivek Kumar |
 | Owner | Vivek Kumar |
 | Approved by | [Name] · [Date] |
@@ -26,6 +26,7 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | 0.8 | 19 Dec 2026 | [DEC-030] and [DEC-031], from the owner's review of FSD v0.3: a signing PIN at each signature, and the screen name for isolation certificates | Vivek Kumar |
 | 0.9 | 19 Dec 2026 | [DEC-032] and [DEC-033]: the FSD's questions Q-02 (smallest screen width) and Q-03 (accessibility level), settled as suggested | Vivek Kumar |
 | 1.0 | 19 Dec 2026 | [DEC-034] to [DEC-037], from the demo data question (OQ-8): work orders in phase 1, the demo data, isolation devices as records, and what "same location" means for the clash check. [DEC-004] is amended by [DEC-034] | Vivek Kumar |
+| 1.1 | 20 Dec 2026 | [DEC-038] and [DEC-039], at the FSD's approval: the order of the next steps, and the UI/UX design track | Vivek Kumar |
 
 ## At a glance
 
@@ -68,6 +69,8 @@ What was chosen, why, and what was dropped. One entry per decision, added as the
 | [DEC-035] | The demo data: two made-up sites, 15 people and records already under way | Scope | 19 Dec 2026 |
 | [DEC-036] | Isolation devices are records; a spade or blind for one job is a temporary point | Isolation | 19 Dec 2026 |
 | [DEC-037] | "Same location" for the clash check means the same area, or a shared isolation device | Permit | 19 Dec 2026 |
+| [DEC-038] | After the FSD, the data model and ER come first; then the TSD, with the UI/UX design alongside | Documents | 20 Dec 2026 |
+| [DEC-039] | The UI/UX design is done in Figma, as its own track, from the approved data model | Screens | 20 Dec 2026 |
 
 ## Decisions
 
@@ -613,6 +616,28 @@ The gas test time, maximum time and reminder are our design: the guidance asks f
 | Consequence | At issue (FR-26, check 4), the app lists every other open permit in the same area, and every permit whose linked certificate uses one of the same isolation devices ([DEC-036]). The automatic clash check stays in capability 10 |
 | Discovery pages | [Permit](../discovery/3-permit.md#the-issue-gate) |
 
+### DEC-038
+
+**After the FSD, the data model and ER come first; then the TSD, with the UI/UX design alongside**
+
+| | |
+|---|---|
+| Status | Accepted, 20 Dec 2026 |
+| Options considered | The data model, then the UI/UX design, then the TSD · the data model, then the TSD with the UI/UX design alongside · all three at once |
+| Why | The TSD and the screen designs both need each record's real field names, so settling the data model first gives both of them names that won't move. The TSD describes the architecture and the APIs, which don't wait on finished screen designs; putting the design first would hold the TSD back. Doing all three at once would mean designing against names that are still changing (our design) |
+| Consequence | The data model and ER, with each record's rules written next to it, are settled and approved before the TSD. They include what each record's number is called, and its format (FSD Q-04). The names users see go back into the FSD and BRD, with a note in each change history. The TSD then adds the architecture and the starter APIs on top of the approved data model; its target is 4 Feb 2027. The build starts with data setup once the TSD is approved |
+
+### DEC-039
+
+**The UI/UX design is done in Figma, as its own track, from the approved data model**
+
+| | |
+|---|---|
+| Status | Accepted, 20 Dec 2026 |
+| Options considered | Design the screens in Figma alongside the TSD and the build · design the screens when the frontend starts |
+| Why | The FSD's wireframes show where things sit, not how they look ([DEC-028]); labels, layout and look are left to this design. Designing alongside the backend means the designs are ready by the time the APIs are built and tested, so the frontend starts from them |
+| Consequence | The design starts once the data model is approved, and runs alongside the TSD and the backend build. The owner approves the designs before the frontend starts, which is after the data APIs are done. A design that changes behaviour, such as a new field, step or rule, changes the FSD first, so the designs and the FSD stay in line |
+
 [CS3]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS3"
 [CS4]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS4"
 [CS5]: ../discovery/1-purpose.md#why-the-rules-matter "HSG250 case study CS5"
@@ -653,6 +678,8 @@ The gas test time, maximum time and reminder are our design: the guidance asks f
 [DEC-035]: #dec-035 "The demo data"
 [DEC-036]: #dec-036 "Isolation devices are records"
 [DEC-037]: #dec-037 "What \"same location\" means for the clash check"
+[DEC-038]: #dec-038 "After the FSD: the data model first, then the TSD"
+[DEC-039]: #dec-039 "The UI/UX design in Figma"
 [HSG250]: ../resources/sources.md#s1 "Open the source entry"
 [HSG253]: ../resources/sources.md#s2 "Open the source entry"
 [I3]: ../discovery/5-gates.md#interlocks "Interlock I3"

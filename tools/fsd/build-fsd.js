@@ -19,8 +19,8 @@ const ROOT = path.join(__dirname, "..", "..");
 const OUT = process.argv[2] || path.join(ROOT, "docs", "specs");
 const FIGURES = path.join(ROOT, "docs", "specs", "figures");
 const AUTHOR = "Vivek Kumar"; // shown in "Prepared by", the change history and the file properties
-const VERSION = "0.6";
-const DATE = "19 Dec 2026";
+const VERSION = "1.0";
+const DATE = "20 Dec 2026";
 const APP = "Permit-to-work";
 
 // ── Word ────────────────────────────────────────────────────────────────────────────
@@ -134,12 +134,12 @@ function cover() {
       ["Document", "FSD"],
       ["App", "Permit-to-work (working name)"],
       ["Version", VERSION],
-      ["Status", "In review  (stages: Draft → In review → Approved)"],
+      ["Status", "Approved  (stages: Draft → In review → Approved)"],
       ["Date", DATE],
       ["Based on", "BRD v1.2 (approved; v1.0 on 18 Dec 2026, v1.1 and v1.2 on 19 Dec 2026) and the decision log v1.0 (DEC-001 to DEC-037)"],
       ["Prepared by", AUTHOR],
       ["Owner", AUTHOR],
-      ["Approved by", "[Name] · [Date]"],
+      ["Approved by", `${AUTHOR} · 20 Dec 2026`],
     ], { boldFirst: true }),
     heading2("Change history"),
     table([1200, 1800, 4626, 1400], ["Version", "Date", "What changed", "By"], [
@@ -148,7 +148,9 @@ function cover() {
       ["0.3", "18 Dec 2026", "Full draft for review: sections 1 and 3 to 9 and both appendices written; 50 functional requirements, four flows and four wireframes. The outline's five flows became four: extension and suspension share Figure 3. Q-02 and Q-03 carry suggestions", AUTHOR],
       ["0.4", "19 Dec 2026", "The owner's first review changes. Each signature asks for a 6-digit signing PIN, not the password (DEC-030): 2.4, 2.5, FR-10 and FR-41 changed; FR-51, FR-52, screen S-14, three messages and AC-22 added. On screens, isolation certificates are listed as Isolations, and “certificate” is never used alone (DEC-031): a note in 5.1, S-04, S-08, S-09, the wireframes, messages, notifications and checklist question A.1-6", AUTHOR],
       ["0.5", "19 Dec 2026", "Q-02 and Q-03 settled as suggested: screens designed for 1280 CSS pixels and up, usable down to 320 (DEC-032), and WCAG 2.2 level AA (DEC-033). Sections 5.4, 8 and 10 updated", AUTHOR],
-      ["0.6", DATE, "The demo data settled (DEC-035), with three decisions on the way. Work orders come in through the app's own work order API, loaded from a seed file (DEC-034): capability 3, FR-12, FR-13, FR-17, FR-18 and AC-03 reworded; FR-14 and AC-04 kept for later; Figure 1's first lane renamed. Isolation devices are records, with temporary points (DEC-036): FR-01, FR-33, S-12, the I6 message and AC-17. The clash check lists permits in the same area or sharing an isolation device (DEC-037): FR-26, check 4 and AC-09. Also: reason lists (FR-05, FR-49), reminders (FR-11, FR-48, section 7), time and data (section 8), authorisation dates (2.1, S-13), permit type settings in Appendix A, and wireframes 1 to 4 lined up with the demo story. Section 10 closes OQ-8", AUTHOR],
+      ["0.6", "19 Dec 2026", "The demo data settled (DEC-035), with three decisions on the way. Work orders come in through the app's own work order API, loaded from a seed file (DEC-034): capability 3, FR-12, FR-13, FR-17, FR-18 and AC-03 reworded; FR-14 and AC-04 kept for later; Figure 1's first lane renamed. Isolation devices are records, with temporary points (DEC-036): FR-01, FR-33, S-12, the I6 message and AC-17. The clash check lists permits in the same area or sharing an isolation device (DEC-037): FR-26, check 4 and AC-09. Also: reason lists (FR-05, FR-49), reminders (FR-11, FR-48, section 7), time and data (section 8), authorisation dates (2.1, S-13), permit type settings in Appendix A, and wireframes 1 to 4 lined up with the demo story. Section 10 closes OQ-8", AUTHOR],
+      ["0.7", "20 Dec 2026", "The owner's second review. Section 10 adds Q-04: what each record's number is called, and its format, are settled in the data model after approval; the FSD and BRD are updated then", AUTHOR],
+      ["1.0", DATE, "Approved by the owner. No change to the content of 0.7", AUTHOR],
     ]),
     heading2("How to read the references"),
     para([{ text: "BR, RL", bold: true }, " point to the BRD's business requirements and rules, and ", { text: "FR", bold: true }, " to this document's functional requirements (section 3). ",
@@ -576,6 +578,7 @@ const questions = [
     ["Q-02", "What is the smallest screen width supported (DEC-027)? Settled: designed for 1280 CSS pixels and up, usable down to 320, the width WCAG 2.2 uses for reflow (DEC-032)", AUTHOR, "Closed, 19 Dec 2026"],
     ["Q-03", "Which accessibility level does v1 aim for? Settled: WCAG 2.2 level AA (DEC-033)", AUTHOR, "Closed, 19 Dec 2026"],
     ["OQ-8", "The demo data, including each permit type's gas test window, maximum time and reminder times (DEC-022, DEC-023). Settled: two made-up sites, 15 people, 8 work orders and records already under way, in one seed data set; the permit type settings are in Appendix A (DEC-035)", AUTHOR, "Closed, 19 Dec 2026"],
+    ["Q-04", "What is each record's number called, and what is its format? The screens show examples only, such as PTW-0142 and ISO-0031. To be settled in the data model, after this FSD is approved; the FSD and BRD are then updated, with a note in each change history", AUTHOR, "Open, for the data model"],
   ], { boldFirst: true }),
 ];
 
@@ -665,8 +668,8 @@ const appendices = [
   note("L Low (1–4): preparation goes ahead. M Medium (5–9): only with an ALARP note. H High (10–25): the permit can't be prepared (DEC-026)."),
 
   heading1("Approval"),
-  para("The TSD starts only after this FSD is approved."),
-  table([1800, 2400, 2826, 2000], ["Role", "Name", "Decision", "Date"], [["Owner", AUTHOR, "Approved  ·  Changes needed", "[Date]"]], { boldFirst: true }),
+  para("Approved on 20 Dec 2026. The data model and then the TSD build on this version."),
+  table([1800, 2400, 2826, 2000], ["Role", "Name", "Decision", "Date"], [["Owner", AUTHOR, "Approved", "20 Dec 2026"]], { boldFirst: true }),
 ];
 
 const PORTRAIT = { size: { width: 11906, height: 16838 }, margin: { top: 1440, bottom: 1440, left: 1440, right: 1440 } };

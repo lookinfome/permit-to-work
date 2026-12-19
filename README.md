@@ -13,21 +13,21 @@ New to the project? Read this page, then take [the 15-minute path](#the-15-minut
 *The project board. It changes in the same commit as the work it shows. Open it for the full size.*
 
 ```
-Discovery ✓ ──▶ BRD ✓ ──▶ FSD ◀ now ──▶ TSD ──▶ Build ──▶ Present
+Discovery ✓ ──▶ BRD ✓ ──▶ FSD ✓ ──▶ Data model ◀ now ──▶ TSD ──▶ Build ──▶ Present
 ```
 
-Each step starts only after the one before it is approved. Planning documents come first; the code starts at Build.
+Each step starts only after the one before it is approved. Planning documents come first; the code starts at Build. The data model comes before the TSD ([DEC-038](docs/decisions/decision-log.md#dec-038)), and the UI/UX design, in Figma, runs alongside the TSD and the build ([DEC-039](docs/decisions/decision-log.md#dec-039)).
 
 | | |
 |---|---|
-| Stage | FSD: the BRD was approved on 18 Dec 2026, and the full FSD draft is in review, in the shape set by [DEC-027](docs/decisions/decision-log.md#dec-027) and [DEC-028](docs/decisions/decision-log.md#dec-028) |
-| Settled | [37 decisions](docs/decisions/decision-log.md), including the business goals, the v1 permit types, the five questions for the FSD, the FSD's shape, who approves an isolation scheme, the signing PIN, the screen name for isolations, the smallest screen width, the accessibility level and the demo data ([DEC-035](docs/decisions/decision-log.md#dec-035)) |
+| Stage | Data model: the FSD was approved on 20 Dec 2026, after the BRD on 18 Dec. The data model and ER come next, before the TSD ([DEC-038](docs/decisions/decision-log.md#dec-038)) |
+| Settled | [39 decisions](docs/decisions/decision-log.md), including the business goals, the v1 permit types, the five questions for the FSD, the FSD's shape, who approves an isolation scheme, the signing PIN, the screen name for isolations, the smallest screen width, the accessibility level the demo data ([DEC-035](docs/decisions/decision-log.md#dec-035)), and the order of the next steps ([DEC-038](docs/decisions/decision-log.md#dec-038), [DEC-039](docs/decisions/decision-log.md#dec-039)) |
 | Still open | [No open questions](docs/decisions/open-questions.md) |
-| Now | [FSD v0.6](docs/specs/permit-to-work-fsd.docx) (Word), the full draft in review. It now carries the demo data: two made-up sites, 15 people and records already under way, with the settings for each permit type ([DEC-035](docs/decisions/decision-log.md#dec-035)); sample files are in [seed-data](seed-data/README.md). In phase 1, work orders come in through the app's own work order API, loaded from a seed file; a maintenance system connects later ([DEC-034](docs/decisions/decision-log.md#dec-034)). It also has the owner's first changes: a 6-digit signing PIN at each signature ([DEC-030](docs/decisions/decision-log.md#dec-030)), and isolation certificates listed as Isolations on screens ([DEC-031](docs/decisions/decision-log.md#dec-031)). It has 52 functional requirements, four flows, four wireframes, every check with its message, and 22 acceptance criteria. Its own questions are settled: screens designed for 1280 CSS pixels and up, usable down to 320 ([DEC-032](docs/decisions/decision-log.md#dec-032)), and WCAG 2.2 level AA ([DEC-033](docs/decisions/decision-log.md#dec-033)). It builds on the approved [BRD v1.2](docs/specs/permit-to-work-brd.docx) |
-| Next | FSD approval → TSD → build, each after the one before is approved. No code exists yet |
-| Targets | FSD draft ✓ 18 Dec 2026 (target 24 Dec) · demo data agreed ✓ 19 Dec 2026 (target 28 Dec) · FSD signed off by 28 Dec 2026 · TSD signed off by 4 Jan 2027. The build's dates are set after the TSD |
+| Now | The data model: each record, its fields and rules, and how the records link (an ER diagram), approved before the TSD ([DEC-038](docs/decisions/decision-log.md#dec-038)). It settles what each record's number is called, and its format (the FSD's question Q-04); the names users see then go back into the FSD and BRD. It builds on the approved [FSD v1.0](docs/specs/permit-to-work-fsd.docx) and [BRD v1.2](docs/specs/permit-to-work-brd.docx). The FSD has 52 functional requirements, four flows, four wireframes, every check with its message, and 22 acceptance criteria. It carries the demo data: two made-up sites, 15 people and records already under way ([DEC-035](docs/decisions/decision-log.md#dec-035)), with sample files in [seed-data](seed-data/README.md). In phase 1, work orders come in through the app's own work order API, loaded from a seed file; a maintenance system connects later ([DEC-034](docs/decisions/decision-log.md#dec-034)) |
+| Next | Data model approval → TSD, with the UI/UX design in Figma alongside ([DEC-039](docs/decisions/decision-log.md#dec-039)) → build, each after the one before is approved. No code exists yet |
+| Targets | FSD draft ✓ 18 Dec 2026 (target 24 Dec) · demo data agreed ✓ 19 Dec 2026 (target 28 Dec) · FSD signed off ✓ 20 Dec 2026 (target 28 Dec) · TSD signed off by 4 Feb 2027 (moved from 4 Jan on 20 Dec 2026, as the data model now comes first). The build's dates are set after the TSD |
 | Board | [The project board](docs/boards/project-board.png), shown above: where we stand, what is being worked on, the next target, blockers and the timeline, on one hand-drawn board |
-| Prepared by | Vivek Kumar · updated 19 Dec 2026 |
+| Prepared by | Vivek Kumar · updated 20 Dec 2026 |
 
 ## The app in one picture
 
@@ -68,7 +68,7 @@ permit-to-work/
 │   ├── boards/        the project board: where we stand, on one hand-drawn board
 │   ├── discovery/     what was learned: six pages, read in order, and their diagrams
 │   ├── decisions/     decision log, phase plan, open questions
-│   ├── specs/         project documents in Word: the BRD (approved) and the FSD now, then the TSD;
+│   ├── specs/         project documents in Word: the BRD and the FSD (both approved), then the TSD;
 │   │                  the FSD's figures in figures/
 │   └── resources/     the sources register, with the link to every source
 ├── seed-data/         the data the demo starts with, one CSV per table: samples for now
@@ -103,7 +103,7 @@ The code gets its own folder when the build starts.
 | 8 | [Phase plan](docs/decisions/phase-plan.md) | What is built now, next and later |
 | 9 | [Open questions](docs/decisions/open-questions.md) | What is not settled yet |
 | 10 | [BRD](docs/specs/permit-to-work-brd.docx) (Word) | Why the app is built and what it must do: goals, scope, users, requirements and rules |
-| 11 | [FSD](docs/specs/permit-to-work-fsd.docx) (Word) | How the app behaves: roles, flows, screens and rules. v0.5 is the full draft, in review |
+| 11 | [FSD](docs/specs/permit-to-work-fsd.docx) (Word) | How the app behaves: roles, flows, screens and rules. v1.0, approved |
 
 Keep [Sources](docs/resources/sources.md) open beside them: it has the link to every document the rules come from.
 
@@ -153,14 +153,14 @@ The full rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 | The BRD (Word) | Node.js and npm | `cd tools/brd && npm install && node build-brd.js` |
 | The FSD's figures (SVG and PNG) | Python 3.9 or later, and Google Chrome for the PNGs | `python3 tools/fsd/figures.py` |
 | The FSD (Word), after its figures | Node.js and npm | `cd tools/fsd && npm install && node build-fsd.js` |
-| The project board (SVG and PNG) | Python 3.9 or later, Google Chrome for the PNG, and macOS for the handwriting fonts. With Pillow, the PNG is made smaller | `python3 docs/boards/build.py` (add `whiteboard` for the whiteboard look) |
+| The project board (SVG and PNG) | Python 3.9 or later, Google Chrome for the PNG, and macOS for the handwriting fonts. With Pillow, the PNG is made smaller | `python3 docs/boards/build.py` (add `glass`, `cork`, `chalkboard` or `whiteboard` for another look) |
 
 The BRD's text lives in [tools/brd/build-brd.js](tools/brd/build-brd.js), and the FSD's in [tools/fsd/build-fsd.js](tools/fsd/build-fsd.js), so a new version is an edit there, then a build. The FSD's flows and wireframes come from [tools/fsd/figures.py](tools/fsd/figures.py). The diagrams work the same way, from [build.py](docs/discovery/diagrams/build.py). The board's status lives at the top of [docs/boards/build.py](docs/boards/build.py); its counts of decisions, questions and sources are read from `docs/`.
 
 ## Where to help next
 
-- **The current step:** the [FSD](docs/specs/permit-to-work-fsd.docx), built on the approved [BRD v1.1](docs/specs/permit-to-work-brd.docx). Its progress is on the [project board](docs/boards/project-board.png).
-- **The one open question:** [the demo data](docs/decisions/open-questions.md#oq-8), to settle before the build.
+- **The current step:** the data model, built on the approved [FSD v1.0](docs/specs/permit-to-work-fsd.docx) and [BRD v1.2](docs/specs/permit-to-work-brd.docx) ([DEC-038](docs/decisions/decision-log.md#dec-038)). Its progress is on the [project board](docs/boards/project-board.png).
+- **Open questions:** [none right now](docs/decisions/open-questions.md).
 - **Found a rule without a source, a wrong paragraph number or a broken link?** Open an issue.
 
 ## License and credits
