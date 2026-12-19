@@ -1,0 +1,6 @@
+type_code,order,question
+ALL,1,Is the scope of the work clear on the permit?
+ALL,2,Is the risk assessment for this job done and attached?
+ALL,3,Is every hazard found listed?
+ALL,4,"Are the precautions listed, with any isolations named?"
+ALL,6,Are the isolation certificates the job needs linked?

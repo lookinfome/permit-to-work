@@ -58,7 +58,7 @@ NEXT_TARGET = ("FSD signed off", "and the demo data agreed", "by 28 Dec")
 WIN = ("Signed off!", "BRD v1.0", "18 Dec 2026")
 BLOCKERS = []  # (what, why) · empty: "none right now"
 DECIDE_SOON = [  # (what, when)
-    ("Demo data: what the demo site starts with", "by 28 Dec"),
+    ("Demo data: 6 of 8 parts agreed", "by 28 Dec"),
     ("Code license", "before the first line of code"),
 ]
 LATER_NOTE = "Later: a product name (today a working name)"

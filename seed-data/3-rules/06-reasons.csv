@@ -1,0 +1,6 @@
+list,reason_code,text
+From scratch,SCR-BRK,Breakdown: work can't wait for a work order
+From scratch,SCR-NOWO,No work order yet
+Suspend,SUS-ALARM,General alarm on site
+Reject,REJ-INC,The request is incomplete
+Revert,REV-REWORK,Rework needed

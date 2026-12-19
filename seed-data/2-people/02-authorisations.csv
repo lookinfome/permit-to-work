@@ -1,0 +1,6 @@
+person_code,role,site_code,scope,training,assessed,valid_until,demo_case
+E1001,Issuing authority,DRF,COLD; HOT; BRK; ELEC,Permit issuer course,-65d,+300d,In date
+E1005,Permit authoriser,DRF,HOT; BRK,Permit authoriser course,-165d,+200d,In date
+E1006,Isolating authority,DRF,PROC,Process isolation course,-1d,+364d,Just renewed
+E1007,Isolating authority,DRF,PROC; ELEC,Process and electrical isolation courses,-345d,+20d,Reminder due: ends within 30 days
+E1003,Issuing authority,DRF,HOT,Permit issuer course,-366d,-1d,Expired yesterday: signing refused (AC-10)

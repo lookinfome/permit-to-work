@@ -1,0 +1,6 @@
+event,who_is_told,timing
+Permit submitted,Issuing authority named on it,At once
+Permit prepared,Area authority; permit authoriser if high-hazard,At once
+Permit suspended by the app at expiry,Issuing authority; performing authority,At once
+Permit near its expiry,Issuing authority; performing authority,"Before expiry, by the permit type's reminder time"
+Authorisation near its expiry,The holder; the admin,30d before

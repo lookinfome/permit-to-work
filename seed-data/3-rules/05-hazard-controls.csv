@@ -1,0 +1,6 @@
+hazard_code,control
+FLAM,Gas test before work starts and at set times
+FLAM,Fire watch during hot work and after it ends
+TOXIC,Personal gas monitor worn
+PRESS,"Line drained, vented and proved at zero pressure"
+SHOCK,Electrical isolation proved dead before work

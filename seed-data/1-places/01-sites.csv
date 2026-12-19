@@ -1,0 +1,3 @@
+site_code,name,kind,description
+DRF,Demo refinery,Refinery,"Crude oil refinery: process units, tank farm, utilities, flare and a main substation"
+DTM,Demo terminal,Fuel terminal,Storage tanks and a road loading gantry

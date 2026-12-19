@@ -1,0 +1,5 @@
+permit_no,cert_no,link_status,since
+PTW-0142,ISO-0031,active,-90m
+PTW-0139,ISO-0029,active,-1d
+PTW-0128,ISO-0027,active,-5h
+PTW-0125,ISO-0024,active,-2d

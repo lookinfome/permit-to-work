@@ -1,0 +1,6 @@
+device_tag,floc_code,isolates,discipline_code,kind,description
+P-201-SV,DRF-U02-FED,P-201,PROC,Valve,P-201 suction valve
+P-201-DV,DRF-U02-FED,P-201,PROC,Valve,P-201 discharge valve
+P-201-DR,DRF-U02-FED,P-201,PROC,Drain,P-201 casing drain
+P-201-VT,DRF-U02-FED,P-201,PROC,Vent,P-201 casing vent
+MCC2-07,DRF-SUB-MCC2,PM-201,ELEC,Breaker,"Breaker feeding PM-201, in MCC 2"

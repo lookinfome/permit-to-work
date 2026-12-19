@@ -1,0 +1,6 @@
+permit_no,type_code,status,floc_code,equipment_tag,wo_number,scratch_reason,job,originator,issuing_authority,performing_authority,area_authority,permit_authoriser,planned_start,planned_end,expires,demo_case
+PTW-0142,HOT,Prepared,DRF-U02-FED,P-201,40017318,,Weld repair on the P-201 suction spool,E1004,E1001,E1002,E1003,,-1h,+7h,,Waiting for the area authority to agree
+PTW-0139,BRK,Authorised,DRF-U02-FED,"6""-HC-114",,SCR-BRK,"Replace the leaking flange gasket on line 6""-HC-114",E1004,E1001,E1002,E1003,E1005,+30m,+6h,,From scratch; issue gate has 2 checks open
+PTW-0131,COLD,Hand-back pending,DRF-TKF-PRD,TK-07,40017310,,Clear the roof drain on TK-07,E1004,E1001,E1002,E1003,,-6h,+2h,+18h,Waiting for the issuer to accept the hand-back
+PTW-0128,ELEC,Live,DRF-U02-FED,PM-201,,SCR-NOWO,Test the insulation of motor PM-201 and reconnect it,E1004,E1001,E1002,E1003,,-5h,+1h,+45m,Expires in 45 min: extend it
+PTW-0125,BRK,Suspended,DRF-U02-FED,V-201,,SCR-BRK,Replace the V-201 level gauge glass,E1004,E1001,E1002,E1003,E1005,-1d,-2h,-1h,Suspended at a general alarm; its isolation stays

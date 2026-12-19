@@ -1,0 +1,6 @@
+equipment_tag,floc_code,type,description
+P-201,DRF-U02-FED,Pump,Feed pump
+PM-201,DRF-U02-FED,Motor,Motor driving P-201
+V-201,DRF-U02-FED,Vessel,Feed surge drum
+"6""-HC-114",DRF-U02-FED,Line,"6-inch hydrocarbon line, P-201 discharge to E-201"
+TK-07,DRF-TKF-PRD,Tank,Diesel product tank

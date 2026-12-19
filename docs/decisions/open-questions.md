@@ -6,9 +6,9 @@ What discovery has not settled yet. Each suggestion is a starting point, not a d
 
 | # | Question | Kind | Settle before |
 |---|---|---|---|
-| [OQ-8](#oq-8) | Demo data | Not discussed yet | Build |
+| [OQ-8](#oq-8) | Demo data | Under discussion: 6 of 8 parts agreed | Build |
 
-## Not discussed yet
+## Under discussion
 
 ### OQ-8
 
@@ -20,6 +20,19 @@ What discovery has not settled yet. Each suggestion is a starting point, not a d
 | Why it matters | The build starts with the data model and its seed data |
 | Suggestion | One made-up refinery that can play the [shared isolation example](../discovery/5-gates.md#shared-isolation-two-permits-one-certificate) from start to end, plus one work order that is changed and one that is cancelled at source |
 | Settle before | Build |
+
+**Agreed so far** (19 Dec 2026). The question stays open until every part is agreed; then the answer gets its DEC number. Sample files: [seed-data](../../seed-data/README.md).
+
+| Part | Agreed |
+|---|---|
+| 1 · Site | Two made-up sites: the demo refinery (DRF, 7 areas) and a demo terminal (DTM, 3 areas). Four levels: site › area › functional location (a system) › equipment, with codes such as `DRF-U02-FED` and `P-201`. Isolation devices (valves, drains, vents, breakers) are records; a spade or blind fitted for one job is a temporary point, typed in and marked "not in register". "Same location" for the clash check means the same area, or sharing an isolation device through a linked certificate |
+| 2 · Clock | Both sites on Asia/Kolkata (IST, UTC+05:30, no daylight saving). Times are stored in UTC and shown in the site's time, with the zone on record pages and in the history. The daily run is at 02:00 site time |
+| 3 · People | 15 made-up people: 11 at the refinery only, 3 at the terminal only, and an admin; 4 are also authorised at the other site. Permit users are person rows that don't sign in (two crews of 3). Seed data holds no password or PIN: each person sets a signing PIN at their first signature |
+| 4 · Authorisations | Valid for 12 months from the assessment date; originator and admin have no end date. One reminder, 30 days before expiry, to the holder and the admin. The demo has one inside the 30 days and one that expired yesterday |
+| 5 · Work orders | 8 work orders, each showing one case: eligible, two permits from one, changed after issue, cancelled with a Draft permit, cancelled with a Live permit, completed, not yet released, terminal work. Phase 1 loads them from the seed file into the app and keeps the app's own work order API, with its version rule and its change and cancel handling. The mock source system, events and the daily check move to a later integration phase; this becomes DEC-034, amending [DEC-004] |
+| 6 · Records under way | Every permit status and every certificate status at least once, plus about 10 records closed the week before. Each record is a list of actions: before the workflow is built, the loader sets the final status; after, it replays each action through the app's rules, so history and signatures are real. The wireframe records are the core of the story, with a clash pair in one area, a shared-device pair across areas and a temporary point |
+
+Still to discuss: 7 · times tied to the clock (a shift start, "today 08:00"); 8 · the setup lists (reasons, hazards and controls, checklists, notification rules); and the values for each permit type.
 
 ## Settled
 
@@ -44,6 +57,7 @@ Questions 1–7 were answered on 13 Dec 2026, 8–9 on 15 Dec 2026, 10–14 on 1
 | 15 | Who approves an isolation scheme? (was the FSD's Q-01) | A second isolating authority authorised for that discipline, never the person who wrote it | [DEC-029] |
 
 [C13]: ../discovery/4-isolation.md#moves "Certificate move C13"
+[DEC-004]: decision-log.md#dec-004 "Work orders are read-only, synced from a mock source"
 [DEC-011]: decision-log.md#dec-011 "The demo site is an onshore refinery"
 [DEC-013]: decision-log.md#dec-013 "A Live permit is never reverted, only suspended"
 [DEC-014]: decision-log.md#dec-014 "Handed back can be reverted only while isolations are In force"

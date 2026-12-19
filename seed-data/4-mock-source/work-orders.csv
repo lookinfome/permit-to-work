@@ -1,0 +1,6 @@
+wo_number,version,status,floc_code,equipment_tag,short_text,planned_start,planned_end,demo_case
+40017318,1,Released,DRF-U02-FED,P-201,Weld repair on the P-201 suction spool,-1h,+7h,Eligible: PTW-0142 comes from it
+40017310,2,Released,DRF-TKF-PRD,TK-07,Clear the roof drain on TK-07,-6h,+2h,Changed at source after issue: permit flagged for review (W4)
+40017321,3,Cancelled,DRF-U02-RXN,,Inspect reactor section instruments,+24h,+32h,Cancelled at source: its draft permit can't be submitted (FR-18)
+40017325,2,Completed,DRF-U02-FED,V-201,Recalibrate the V-201 level gauge,-3d,-2d,Completed: can't start a permit (AC-02)
+40017330,1,Created,DRF-U02-SEP,,Replace recycle gas compressor filter,+48h,+54h,Not released yet: not eligible (W2)

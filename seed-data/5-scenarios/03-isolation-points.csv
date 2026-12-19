@@ -1,0 +1,6 @@
+cert_no,point_no,device_tag,method,status,applied_by,lock_no,verified_by
+ISO-0031,1,P-201-SV,"Valve, locked shut",Verified,E1006,L-118,E1007
+ISO-0031,2,P-201-DV,"Valve, locked shut",Verified,E1006,L-119,E1007
+ISO-0031,3,P-201-DR,Open to closed drain,Verified,E1006,L-120,E1007
+ISO-0031,4,P-201-VT,"Open to flare, locked",Applied,E1008,L-121,
+ISO-0027,1,MCC2-07,"Breaker racked out, locked",Verified,E1008,L-104,E1007

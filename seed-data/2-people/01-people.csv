@@ -1,0 +1,16 @@
+person_code,first_name,last_name,email,home_site,job_title
+E1001,Ravi,Mehta,ravi.mehta@example.com,DRF,"Shift supervisor, days"
+E1002,Joseph,Okafor,joseph.okafor@example.com,DRF,"Mechanical team lead, days"
+E1003,Mei,Chen,mei.chen@example.com,DRF,Area operations lead
+E1004,Tobias,Brandt,tobias.brandt@example.com,DRF,Maintenance planner
+E1005,Lena,Novak,lena.novak@example.com,DRF,Operations manager
+E1006,Samuel,Adeyemi,samuel.adeyemi@example.com,DRF,Process technician
+E1007,Kari,Laine,kari.laine@example.com,DRF,Senior process technician
+E1008,Jin,Park,jin.park@example.com,DRF,Electrical technician
+E1009,Arjun,Rao,arjun.rao@example.com,DRF,"Shift supervisor, nights"
+E1010,Grace,Mwangi,grace.mwangi@example.com,DRF,"Mechanical team lead, nights"
+E1011,Daniel,Ortiz,daniel.ortiz@example.com,DRF,Permit coordinator
+E1012,Priya,Nair,priya.nair@example.com,DRF,Permit system administrator
+E1013,Hassan,Qureshi,hassan.qureshi@example.com,DTM,Terminal supervisor
+E1014,Ana,Silva,ana.silva@example.com,DTM,Terminal maintenance lead
+E1015,Meera,Iyer,meera.iyer@example.com,DTM,Terminal operations lead

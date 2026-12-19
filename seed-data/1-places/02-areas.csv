@@ -1,0 +1,6 @@
+area_code,site_code,short_name,name,kind
+DRF-U01,DRF,Unit 1,Crude distillation,Process unit
+DRF-U02,DRF,Unit 2,Diesel hydrotreater,Process unit
+DRF-TKF,DRF,Tank farm,Tank farm,Storage
+DRF-SUB,DRF,Main substation,Main substation,Electrical
+DTM-LDG,DTM,Loading gantry,Truck loading gantry,Loading

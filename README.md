@@ -71,6 +71,7 @@ permit-to-work/
 │   ├── specs/         project documents in Word: the BRD (approved) and the FSD now, then the TSD;
 │   │                  the FSD's figures in figures/
 │   └── resources/     the sources register, with the link to every source
+├── seed-data/         the data the demo starts with, one CSV per table: samples for now
 └── tools/             the diagram style, and the BRD and FSD builders (the FSD's figures too)
 ```
 
